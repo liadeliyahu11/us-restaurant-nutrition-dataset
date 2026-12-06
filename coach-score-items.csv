@@ -693,17 +693,34 @@ Raising Cane's,Texas Toast (1 slice),150,3,16,8,1,210,49,low-calorie low-carb,cu
 Raising Cane's,Chicken Finger Sandwich,680,34,52,36,2,1510,47,high-protein,curated,no
 Raising Cane's,Coleslaw (Regular),200,1,12,17,2,250,39,low-calorie low-carb,curated,no
 Raising Cane's,Cane's Sauce,190,0,4,19,0,280,29,low-calorie low-carb,curated,no
-In-N-Out Burger,French Fries,395,7,54,18,2,245,54,low-calorie,curated,no
-In-N-Out Burger,Hamburger,390,16,39,19,3,650,53,low-calorie,curated,no
-In-N-Out Burger,Protein Style Burger (Lettuce Wrap),240,13,11,17,3,370,53,low-calorie low-carb,curated,no
-In-N-Out Burger,Grilled Cheese,380,16,39,18,3,720,52,low-calorie,curated,no
-In-N-Out Burger,Chocolate Shake,590,9,83,29,0,350,51,,curated,no
-In-N-Out Burger,Vanilla Shake,580,9,78,31,0,350,50,,curated,no
-In-N-Out Burger,Cheeseburger,480,22,39,27,3,1000,48,glp1-friendly,curated,no
-In-N-Out Burger,Double-Double,670,37,39,41,3,1440,48,high-protein,curated,no
-In-N-Out Burger,3x3 (Triple Meat Triple Cheese),860,53,39,56,3,1880,48,high-protein,curated,no
-In-N-Out Burger,Protein Style Double-Double,520,33,11,39,3,1160,46,high-protein low-carb glp1-friendly,curated,no
+In-N-Out Burger,Milk (10 oz),160,10,16,7,0,160,64,low-calorie low-carb,official,yes
+In-N-Out Burger,French Fries,360,6,49,15,6,150,58,low-calorie high-fiber,official,yes
+In-N-Out Burger,Hamburger (Mustard & Ketchup Instead of Spread),300,16,38,10,2,610,55,low-calorie,official,yes
+In-N-Out Burger,Chocolate Shake (15 oz),610,16,74,30,0,370,54,,official,yes
+In-N-Out Burger,Hamburger w/ Onion,360,16,38,16,2,670,53,low-calorie,official,yes
+In-N-Out Burger,Hot Cocoa with Marshmallows (8 oz),180,2,33,3,2,240,53,low-calorie,official,yes
+In-N-Out Burger,Strawberry Shake (15 oz),610,15,74,30,0,350,53,,official,yes
+In-N-Out Burger,Vanilla Shake (15 oz),590,16,66,31,0,360,53,,official,yes
+In-N-Out Burger,Hot Cocoa (8 oz),160,2,33,3,2,240,52,low-calorie,official,yes
+In-N-Out Burger,Hamburger Protein Style,210,12,9,14,2,390,51,low-calorie low-carb,official,yes
+In-N-Out Burger,"7UP (Medium, with Ice)",180,0,48,0,0,65,50,low-calorie,official,yes
+In-N-Out Burger,"Barq's Root Beer (Medium, with Ice)",190,0,50,0,0,85,50,low-calorie,official,yes
+In-N-Out Burger,"Cherry Coke (Medium, with Ice)",190,0,52,0,0,50,50,low-calorie,official,yes
+In-N-Out Burger,"Coca-Cola (Medium, with Ice)",180,0,50,0,0,50,50,low-calorie,official,yes
+In-N-Out Burger,Coffee (15 oz),0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+In-N-Out Burger,"Dr Pepper (Medium, with Ice)",180,0,49,0,0,55,50,low-calorie,official,yes
+In-N-Out Burger,"Signature Pink Lemonade (Medium, with Ice)",200,0,48,0,0,30,50,low-calorie,official,yes
+In-N-Out Burger,"Sweet Iced Tea (Medium, with Ice)",110,0,30,0,0,0,50,low-calorie,official,yes
+In-N-Out Burger,"Unsweetened Iced Tea (Medium, with Ice)",0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+In-N-Out Burger,Cheeseburger (Mustard & Ketchup Instead of Spread),380,20,39,15,2,1020,48,low-calorie,official,yes
 In-N-Out Burger,Animal Style Fries,750,18,58,52,2,1050,45,,curated,no
+In-N-Out Burger,Cheeseburger w/ Onion,430,20,40,21,2,1080,45,,official,yes
+In-N-Out Burger,Double-Double (Mustard & Ketchup Instead of Spread),550,34,41,27,2,1600,45,high-protein,official,yes
+In-N-Out Burger,Double-Double w/ Onion,610,34,42,34,2,1670,43,high-protein,official,yes
+In-N-Out Burger,Cheeseburger Protein Style,280,16,11,19,2,800,40,low-calorie low-carb,official,yes
+In-N-Out Burger,Double-Double Protein Style,460,30,12,32,2,1390,39,high-protein low-carb,official,yes
+In-N-Out Burger,"Lite Pink Lemonade (Medium, with Ice)",10,0,4,0,0,35,25,low-calorie low-carb,official,yes
+In-N-Out Burger,"Diet Coke (Medium, with Ice)",0,0,0,0,0,60,0,low-calorie low-carb,official,yes
 Whataburger,Garden Salad with Grilled Chicken,230,28,9,9,3,640,66,high-protein low-calorie low-carb glp1-friendly,curated,no
 Whataburger,Apple & Cranberry Chicken Salad,400,30,28,19,4,820,59,high-protein low-calorie glp1-friendly,curated,no
 Whataburger,Grilled Chicken Sandwich,430,33,44,13,3,1110,55,high-protein glp1-friendly,curated,no

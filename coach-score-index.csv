@@ -11,21 +11,21 @@ rank,chain,slug,category,items_scored,avg_coach_score,best_item,best_item_score,
 10,Wendy's,wendys,fast-food,12,52,Grilled Chicken Sandwich,63,480,28,58,0
 11,Whataburger,whataburger,fast-food,11,52,Garden Salad with Grilled Chicken,66,477,25,64,0
 12,Burger King,burger-king,fast-food,12,51,Garden Side Salad,65,465,21,42,0
-13,In-N-Out Burger,in-n-out,fast-food,11,50,French Fries,54,532,21,27,0
-14,Taco Bell,taco-bell,fast-food,10,50,Crunchy Taco,52,424,16,20,0
-15,Blaze Pizza,blaze-pizza,fast-casual,10,49,S'more Dough,54,645,28,60,0
-16,Dairy Queen,dairy-queen,fast-food,11,49,Small Vanilla Cone,57,506,21,36,0
-17,Jack in the Box,jack-in-the-box,fast-food,12,49,Grilled Chicken Salad,61,466,22,33,0
-18,MOD Pizza,mod-pizza,fast-casual,10,49,Lucy Sunshine Pizza (11-inch),52,559,21,40,0
-19,Noodles & Company,noodles-and-company,fast-casual,11,49,Zucchini Pesto with Grilled Chicken (Regular),59,543,24,55,0
-20,Qdoba Mexican Eats,qdoba,fast-casual,11,49,Grilled Chicken Protein Bowl (no rice),62,571,31,64,0
-21,Zaxby's,zaxbys,fast-food,10,49,Grilled House Zalad,62,449,23,60,0
-22,Del Taco,del-taco,fast-food,11,48,Grilled Chicken Taco (2 pc),55,369,14,9,0
-23,Denny's,dennys,casual-dining,11,48,Wild Alaska Salmon,64,608,31,73,0
-24,Jersey Mike's,jersey-mikes,fast-casual,10,48,"#7 Turkey & Provolone (Regular, on wheat)",52,539,30,80,0
-25,Sonic Drive-In,sonic,fast-food,11,48,Grilled Chicken Sandwich,55,480,18,36,0
-26,Chipotle Mexican Grill,chipotle,fast-casual,79,47,Supergreens Salad Mix,100,246,8,11,67
-27,Firehouse Subs,firehouse-subs,fast-casual,11,47,Side Salad,63,480,23,55,0
+13,Taco Bell,taco-bell,fast-food,10,50,Crunchy Taco,52,424,16,20,0
+14,Blaze Pizza,blaze-pizza,fast-casual,10,49,S'more Dough,54,645,28,60,0
+15,Dairy Queen,dairy-queen,fast-food,11,49,Small Vanilla Cone,57,506,21,36,0
+16,Jack in the Box,jack-in-the-box,fast-food,12,49,Grilled Chicken Salad,61,466,22,33,0
+17,MOD Pizza,mod-pizza,fast-casual,10,49,Lucy Sunshine Pizza (11-inch),52,559,21,40,0
+18,Noodles & Company,noodles-and-company,fast-casual,11,49,Zucchini Pesto with Grilled Chicken (Regular),59,543,24,55,0
+19,Qdoba Mexican Eats,qdoba,fast-casual,11,49,Grilled Chicken Protein Bowl (no rice),62,571,31,64,0
+20,Zaxby's,zaxbys,fast-food,10,49,Grilled House Zalad,62,449,23,60,0
+21,Del Taco,del-taco,fast-food,11,48,Grilled Chicken Taco (2 pc),55,369,14,9,0
+22,Denny's,dennys,casual-dining,11,48,Wild Alaska Salmon,64,608,31,73,0
+23,Jersey Mike's,jersey-mikes,fast-casual,10,48,"#7 Turkey & Provolone (Regular, on wheat)",52,539,30,80,0
+24,Sonic Drive-In,sonic,fast-food,11,48,Grilled Chicken Sandwich,55,480,18,36,0
+25,Chipotle Mexican Grill,chipotle,fast-casual,79,47,Supergreens Salad Mix,100,246,8,11,67
+26,Firehouse Subs,firehouse-subs,fast-casual,11,47,Side Salad,63,480,23,55,0
+27,In-N-Out Burger,in-n-out,fast-food,28,47,Milk (10 oz),64,294,10,11,27
 28,Raising Cane's,raising-canes,fast-food,10,47,Crinkle-Cut Fries (Regular),54,570,22,50,0
 29,The Cheesecake Factory,cheesecake-factory,casual-dining,567,47,Fresh Mushrooms,100,752,25,41,561
 30,Panda Express,panda-express,fast-food,10,46,Grilled Teriyaki Chicken,71,324,16,20,0

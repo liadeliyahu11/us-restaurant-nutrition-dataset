@@ -1,8 +1,8 @@
-# US Restaurant Chains Nutrition & Coach Score Dataset (50 Chains, 2,042 Items)
+# US Restaurant Chains Nutrition & Coach Score Dataset (50 Chains, 2,059 Items)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Open, structured nutritional quality dataset covering **2,042 menu items across 50 major US restaurant chains**, with every dish scored from **0 to 100** using one transparent, reproducible **Coach Score** nutrient-density formula.
+Open, structured nutritional quality dataset covering **2,059 menu items across 50 major US restaurant chains**, with every dish scored from **0 to 100** using one transparent, reproducible **Coach Score** nutrient-density formula.
 
 - **Canonical Dataset Page & Live Explorer:** [https://caloaiapp.com/coach-score-index](https://caloaiapp.com/coach-score-index)
 - **Maintainer:** [Snackly](https://caloaiapp.com) (`support@caloaiapp.com`)
@@ -15,7 +15,7 @@ Open, structured nutritional quality dataset covering **2,042 menu items across 
 | File | Rows | Description |
 |---|---:|---|
 | `coach-score-index.csv` | 50 | Per-chain summary rankings: category, item counts, official verified counts, average Coach Score, average calories, average protein, % high-protein items, and top-scoring item. |
-| `coach-score-items.csv` | 2,042 | Item-level nutrition records across all 50 chains: calories, protein, carbs, fat, fiber, sodium, Coach Score (0–100), dietary tags, and per-row provenance (`source`, `verified`). |
+| `coach-score-items.csv` | 2,059 | Item-level nutrition records across all 50 chains: calories, protein, carbs, fat, fiber, sodium, Coach Score (0–100), dietary tags, and per-row provenance (`source`, `verified`). |
 
 ---
 
@@ -27,7 +27,7 @@ Transparency matters more than clean-looking leaderboards. Every row in `coach-s
 
 | `source` Value | `verified` | Rows | Share | Description |
 |---|---|---:|---:|---|
-| `official` | `yes` | **1,518** | 71.4% | Extracted directly from official published chain nutrition guides (PDF/web) |
+| `official` | `yes` | **1,545** | 71.4% | Extracted directly from official published chain nutrition guides (PDF/web) |
 | `curated` | `no` | **514** | 28.1% | Curated core-menu entries for chains without a machine-readable full guide (plus core combo/summary items) |
 | `openfoodfacts` | `no` | **10** | 0.5% | Supplemented from Open Food Facts (`Cracker Barrel`: 5 items, `Red Lobster`: 5 items) |
 
@@ -35,7 +35,7 @@ Transparency matters more than clean-looking leaderboards. Every row in `coach-s
 
 **Read `items_scored` and `verified_items` before comparing two chains' averages:**
 
-- **7 Complete-Menu Chains (`>= 40` items scored, 1,518 official items):**
+- **7 Complete-Menu Chains (`>= 40` items scored, 1,545 official items):**
   - **The Cheesecake Factory** — 567 items (561 `official`, 6 `curated`)
   - **Panera Bread** — 324 items (315 `official`, 9 `curated`)
   - **Culver's** — 222 items (217 `official`, 5 `curated`)
@@ -45,7 +45,7 @@ Transparency matters more than clean-looking leaderboards. Every row in `coach-s
   - **Five Guys** — 46 items (35 `official`, 11 `curated`)
 - **43 Curated-Sample Chains (`10`–`17` items scored):** Core flagship entrées, sides, and salads sampled per chain.
 
-Because complete published menus include desserts, milkshakes, sauces, sides, and retail dressing bottles that curated core-menu samples omit, **the 8 complete-menu chains average a 42.9 Coach Score versus 48.0 for the 42 sampled chains**. Compare chain averages *within* each coverage group, or filter `coach-score-items.csv` to `verified == "yes"` for strictly official published data.
+Because complete published menus include desserts, milkshakes, sauces, sides, and retail dressing bottles that curated core-menu samples omit, **the 9 complete-menu chains average a 42.9 Coach Score versus 48.0 for the 41 sampled chains**. Compare chain averages *within* each coverage group, or filter `coach-score-items.csv` to `verified == "yes"` for strictly official published data.
 
 ---
 
@@ -68,7 +68,7 @@ Because complete published menus include desserts, milkshakes, sauces, sides, an
 | `pct_items_high_protein` | integer | Percentage (`0`–`100`) of scored items tagged `high-protein` (`>= 25g` protein). |
 | `verified_items` | integer | Count of items for this chain sourced directly from official published chain nutrition guides. |
 
-### 2. `coach-score-items.csv` (2,042 rows, 12 columns)
+### 2. `coach-score-items.csv` (2,059 rows, 12 columns)
 
 | Column | Type | Description |
 |---|---|---|
@@ -82,8 +82,8 @@ Because complete published menus include desserts, milkshakes, sauces, sides, an
 | `sodium_mg` | number | Sodium in milligrams (`0`–`7080`; mean `919.1`, median `630.0`). |
 | `coach_score` | integer | Nutrient-density Coach Score (`0`–`100`; mean `45.3`, median `49.0`). |
 | `tags` | string | Space-delimited dietary tags (may be empty for 207 items). Values & counts: `low-calorie` (951; ≤400 kcal), `high-protein` (606; ≥25g protein), `low-carb` (504; ≤20g carbs), `high-fiber` (442; ≥5g fiber), `glp1-friendly` (137; 230–600 kcal, ≥20g protein, fiber-bearing). |
-| `source` | string | Data provenance: `official` (1,518), `curated` (514), or `openfoodfacts` (10). |
-| `verified` | string | `yes` if sourced directly from an official published chain nutrition guide (1,518 rows), otherwise `no` (530 rows). |
+| `source` | string | Data provenance: `official` (1,545), `curated` (514), or `openfoodfacts` (10). |
+| `verified` | string | `yes` if sourced directly from an official published chain nutrition guide (1,545 rows), otherwise `no` (530 rows). |
 
 ---
 
@@ -167,13 +167,13 @@ kaggle datasets version -p . -m "Refresh chain nutrition guides and Coach Scores
 If you use this dataset in an article, notebook, app, or research paper, please credit Snackly and link to the canonical index:
 
 **Plain text:**
-> Snackly (2026). *The Coach Score Index: Nutritional Quality Scores for 2,042 Menu Items Across 50 US Restaurant Chains* [Dataset, CC BY 4.0]. Available at https://caloaiapp.com/coach-score-index
+> Snackly (2026). *The Coach Score Index: Nutritional Quality Scores for 2,059 Menu Items Across 50 US Restaurant Chains* [Dataset, CC BY 4.0]. Available at https://caloaiapp.com/coach-score-index
 
 **BibTeX:**
 ```bibtex
 @dataset{snackly_coach_score_index_2026,
   author       = {Eliyahu, Liad and {Snackly}},
-  title        = {The Coach Score Index: Nutritional Quality Scores for 2,042 Menu Items Across 50 US Restaurant Chains},
+  title        = {The Coach Score Index: Nutritional Quality Scores for 2,059 Menu Items Across 50 US Restaurant Chains},
   year         = {2026},
   publisher    = {Snackly},
   license      = {CC-BY-4.0},

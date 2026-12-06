@@ -1,8 +1,8 @@
 {
   "title": "US Restaurant Chains Nutrition & Coach Score",
   "id": "YOUR_KAGGLE_USERNAME/us-restaurant-chains-nutrition-coach-score",
-  "subtitle": "Macros, sodium, and 0-100 Coach Scores for 2,042 items across 50 US chains.",
-  "description": "Open, reproducible nutrition dataset of 2,042 menu items across 50 major US restaurant chains, published by Snackly (https://caloaiapp.com/coach-score-index) under CC BY 4.0.\n\nEach dish includes calories, protein (g), carbohydrates (g), fat (g), fiber (g), sodium (mg), dietary tags (low-calorie, high-protein, low-carb, high-fiber, glp1-friendly), per-row provenance (source and verified status), and a deterministic 0-100 Coach Score measuring nutrient density per calorie.\n\nProvenance transparency: 1,518 of the 2,042 items (71.4%) come directly from official published chain nutrition guides across 8 complete-menu chains (The Cheesecake Factory, Panera Bread, Culver's, Popeyes Louisiana Kitchen, Chipotle Mexican Grill, Sweetgreen, and Five Guys). The remaining 530 items are curated core-menu samples (514) and Open Food Facts supplements (10) covering 43 additional US chains. Because complete menus include desserts, sauces, and dressings omitted from core samples, complete-menu chains average a 42.9 Coach Score versus 48.0 for sampled chains; filter verified == 'yes' for strictly official published records.\n\nCanonical source & live explorer: https://caloaiapp.com/coach-score-index\n\nDisclaimer: General nutrition information compiled from published guides and curated references, not medical advice.",
+  "subtitle": "Macros, sodium, and 0-100 Coach Scores for 2,059 items across 50 US chains.",
+  "description": "Open, reproducible nutrition dataset of 2,059 menu items across 50 major US restaurant chains, published by Snackly (https://caloaiapp.com/coach-score-index) under CC BY 4.0.\n\nEach dish includes calories, protein (g), carbohydrates (g), fat (g), fiber (g), sodium (mg), dietary tags (low-calorie, high-protein, low-carb, high-fiber, glp1-friendly), per-row provenance (source and verified status), and a deterministic 0-100 Coach Score measuring nutrient density per calorie.\n\nProvenance transparency: 1,545 of the 2,059 items (71.4%) come directly from official published chain nutrition guides across 9 complete-menu chains (The Cheesecake Factory, Panera Bread, Culver's, Popeyes Louisiana Kitchen, Chipotle Mexican Grill, Sweetgreen, and Five Guys). The remaining 530 items are curated core-menu samples (514) and Open Food Facts supplements (10) covering 43 additional US chains. Because complete menus include desserts, sauces, and dressings omitted from core samples, complete-menu chains average a 42.9 Coach Score versus 48.0 for sampled chains; filter verified == 'yes' for strictly official published records.\n\nCanonical source & live explorer: https://caloaiapp.com/coach-score-index\n\nDisclaimer: General nutrition information compiled from published guides and curated references, not medical advice.",
   "isPrivate": false,
   "licenses": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "path": "coach-score-items.csv",
-      "description": "All 2,042 scored menu items across 50 US restaurant chains with full macronutrients, fiber, sodium, 0-100 Coach Score, dietary tags, and per-row source provenance.",
+      "description": "All 2,059 scored menu items across 50 US restaurant chains with full macronutrients, fiber, sodium, 0-100 Coach Score, dietary tags, and per-row source provenance.",
       "schema": {
         "fields": [
           {
