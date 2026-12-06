@@ -1,0 +1,2043 @@
+chain,item,calories,protein_g,carbs_g,fat_g,fiber_g,sodium_mg,coach_score,tags,source,verified
+Chipotle Mexican Grill,Supergreens Salad Mix,15,1,3,0,2,15,100,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Romaine Lettuce (tacos),5,0,1,0,1,0,100,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Romaine Lettuce,5,0,1,0,1,0,100,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Chicken,180,32,0,7,0,310,87,high-protein low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Pinto Beans,130,8,21,1.5,8,210,78,low-calorie high-fiber,official,yes
+Chipotle Mexican Grill,Black Beans,130,8,22,1.5,7,210,75,low-calorie high-fiber,official,yes
+Chipotle Mexican Grill,Steak,150,21,1,6,1,330,75,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Organic Milk,110,8,12,2.5,0,125,67,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Mandarins,35,1,9,0,1,0,66,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Barbacoa,170,24,2,7,1,530,65,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Chicken Burrito Bowl (no rice),410,46,16,17,7,1150,64,high-protein high-fiber low-carb glp1-friendly,curated,no
+Chipotle Mexican Grill,Organic Chocolate Milk,160,9,24,3,1,220,62,low-calorie,official,yes
+Chipotle Mexican Grill,Steak Burrito Bowl,700,47,57,24,10,1350,62,high-protein high-fiber,curated,no
+Chipotle Mexican Grill,Carnitas,210,23,0,12,0,450,61,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Chicken Burrito Bowl (full),665,49,57,22,10,1480,61,high-protein high-fiber,curated,no
+Chipotle Mexican Grill,Chicken Salad Bowl,480,45,24,22,8,1300,59,high-protein high-fiber glp1-friendly,curated,no
+Chipotle Mexican Grill,Cilantro-Lime Brown Rice,210,4,36,6,2,190,58,low-calorie,official,yes
+Chipotle Mexican Grill,Crispy Corn Tortilla,70,1,10,3,1,0,57,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Chips,140,2,18,6,2,95,57,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Chips (regular),540,7,73,25,7,390,55,high-fiber,official,yes
+Chipotle Mexican Grill,Chips (large),810,11,110,38,11,590,55,high-fiber,official,yes
+Chipotle Mexican Grill,Barbacoa Burrito,880,48,91,32,12,2010,55,high-protein high-fiber,curated,no
+Chipotle Mexican Grill,Carnitas Burrito,940,47,91,39,11,1880,55,high-protein high-fiber,curated,no
+Chipotle Mexican Grill,Chicken Tacos (3),585,39,42,27,5,1290,55,high-protein high-fiber glp1-friendly,curated,no
+Chipotle Mexican Grill,Chips and Guacamole,770,10,77,47,13,630,52,high-fiber,curated,no
+Chipotle Mexican Grill,Chicken Quesadilla,970,55,70,47,4,1990,52,high-protein,curated,no
+Chipotle Mexican Grill,Flour Tortilla (burrito),320,8,50,9,3,600,50,low-calorie,official,yes
+Chipotle Mexican Grill,Cilantro-Lime White Rice,210,4,40,4,1,350,50,low-calorie,official,yes
+Chipotle Mexican Grill,Barq's Root Beer,280,0,85,0,0,130,50,low-calorie,official,yes
+Chipotle Mexican Grill,Coca-Cola Classic,260,0,70,0,0,85,50,low-calorie,official,yes
+Chipotle Mexican Grill,Coca Cola Life,170,0,44,0,0,70,50,low-calorie,official,yes
+Chipotle Mexican Grill,Pibb Xtra,260,0,70,0,0,75,50,low-calorie,official,yes
+Chipotle Mexican Grill,Sprite,260,0,70,0,0,120,50,low-calorie,official,yes
+Chipotle Mexican Grill,Fanta Orange,290,0,80,0,0,80,50,low-calorie,official,yes
+Chipotle Mexican Grill,Minute Maid Lemonade,280,0,75,0,0,95,50,low-calorie,official,yes
+Chipotle Mexican Grill,Powerade Mountain Berry Blast,280,0,75,0,0,95,50,low-calorie,official,yes
+Chipotle Mexican Grill,Mello Yello,290,0,80,0,0,100,50,low-calorie,official,yes
+Chipotle Mexican Grill,Lemonade - Blue Sky,300,0,78,0,0,95,50,low-calorie,official,yes
+Chipotle Mexican Grill,Mango Orange - Blue Sky,300,0,75,0,0,80,50,low-calorie,official,yes
+Chipotle Mexican Grill,Chipotle Iced Tea,10,0,3,0,0,0,50,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Chipotle Sweet Iced Tea,150,0,45,0,0,0,50,low-calorie,official,yes
+Chipotle Mexican Grill,Tractor Berry Agua Fresca,200,0,50,0,0,10,50,low-calorie,official,yes
+Chipotle Mexican Grill,Tractor Watermelon Limeade,230,0,56,0,0,5,50,low-calorie,official,yes
+Chipotle Mexican Grill,Tractor Lemonade,170,0,43,0,0,10,50,low-calorie,official,yes
+Chipotle Mexican Grill,Tractor Mandarin Agua Fresca,190,0,47,0,0,0,50,low-calorie,official,yes
+Chipotle Mexican Grill,Flour Tortilla (taco),170,5,27,5,1,320,50,low-calorie,official,yes
+Chipotle Mexican Grill,Organic Apple Juice,100,0,25,0,0,10,50,low-calorie,official,yes
+Chipotle Mexican Grill,Pepsi,280,0,77,0,0,55,50,low-calorie,official,yes
+Chipotle Mexican Grill,Mountain Dew,300,0,80,0,0,95,50,low-calorie,official,yes
+Chipotle Mexican Grill,Tropicana Lemonade,280,0,74,0,0,290,50,low-calorie,official,yes
+Chipotle Mexican Grill,Sierra Mist,280,0,74,0,0,55,50,low-calorie,official,yes
+Chipotle Mexican Grill,Mug Root Beer,280,0,72,0,0,40,50,low-calorie,official,yes
+Chipotle Mexican Grill,Lipton Raspberry Brisk Iced Tea,220,0,58,0,0,70,50,low-calorie,official,yes
+Chipotle Mexican Grill,Dr. Pepper,280,0,73,0,0,110,50,low-calorie,official,yes
+Chipotle Mexican Grill,Crush Orange,300,0,79,0,0,130,50,low-calorie,official,yes
+Chipotle Mexican Grill,Sofritas Burrito Bowl,630,22,68,26,13,1560,50,high-fiber,curated,no
+Chipotle Mexican Grill,Cheese,110,6,1,8,0,190,47,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Sour Cream,110,2,2,9,0,30,43,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Side of Guacamole,230,3,8,22,7,375,41,low-calorie high-fiber low-carb,curated,no
+Chipotle Mexican Grill,Queso Blanco (entreé),120,5,4,9,0,250,40,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Queso Blanco (side),240,10,7,18,0,490,40,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Roasted Chili-Corn Salsa,80,3,16,1.5,3,330,39,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Guacamole (topping/side),230,2,8,22,6,370,39,low-calorie high-fiber low-carb,official,yes
+Chipotle Mexican Grill,Guacamole (large),460,4,16,44,12,740,39,high-fiber low-carb,official,yes
+Chipotle Mexican Grill,Guacamole,110,1,3,11,3,190,37,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Sofritas,150,8,9,10,3,560,35,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Queso Blanco,240,12,6,18,0,780,30,low-calorie low-carb,curated,no
+Chipotle Mexican Grill,Chipotle-Honey Vinaigrette,220,1,18,16,1,850,15,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Fajita Vegetables,20,1,5,0,1,150,12,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Fresh Tomato Salsa,25,0,4,0,1,550,0,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Tomatillo-Green Chili Salsa,15,0,4,0,0,260,0,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Tomatillo-Red Chili Salsa,30,0,4,0,1,500,0,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Coca-Cola Zero,0,0,0,0,0,75,0,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Diet Coke,0,0,0,0,0,75,0,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,"Diet Coke, Caffeine Free",0,0,0,0,0,90,0,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Diet Pepsi,0,0,0,0,0,70,0,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Diet Mountain Dew,0,0,0,0,0,110,0,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Diet Dr. Pepper,0,0,0,0,0,110,0,low-calorie low-carb,official,yes
+Chipotle Mexican Grill,Sobe Yumberry Pomegranate,0,0,0,0,0,85,0,low-calorie low-carb,official,yes
+Chick-fil-A,Grilled Nuggets (12 ct),200,38,2,4,0,700,72,high-protein low-calorie low-carb,curated,no
+Chick-fil-A,Greek Yogurt Parfait,270,13,43,6,2,95,64,low-calorie,curated,no
+Chick-fil-A,Grilled Chicken Cool Wrap,350,37,29,13,6,1020,62,high-protein low-calorie high-fiber glp1-friendly,curated,no
+Chick-fil-A,Grilled Chicken Sandwich Meal (w/ fruit),490,39,60,12,5,1060,61,high-protein high-fiber glp1-friendly,curated,no
+Chick-fil-A,Grilled Chicken Sandwich,390,37,36,12,3,1050,59,high-protein low-calorie glp1-friendly,curated,no
+Chick-fil-A,Market Salad,340,28,27,14,4,840,59,high-protein low-calorie glp1-friendly,curated,no
+Chick-fil-A,Waffle Potato Fries (Medium),420,5,46,24,5,380,52,high-fiber,curated,no
+Chick-fil-A,Cobb Salad with Nuggets,630,44,24,38,5,1770,46,high-protein high-fiber,curated,no
+Chick-fil-A,Original Chicken Sandwich,440,29,40,19,1,1400,44,high-protein,curated,no
+Chick-fil-A,Spicy Chicken Sandwich,450,29,42,19,2,1620,41,high-protein,curated,no
+Chick-fil-A,Chicken Nuggets (12 ct),380,28,16,22,1,1260,41,high-protein low-calorie low-carb,curated,no
+Chick-fil-A,Chicken Biscuit,460,18,45,23,2,1310,40,,curated,no
+McDonald's,Apple Slices,15,0,4,0,1,0,70,low-calorie low-carb,curated,no
+McDonald's,Grilled Chicken Sandwich,380,35,36,10,3,920,61,high-protein low-calorie glp1-friendly,curated,no
+McDonald's,Southwest Grilled Chicken Salad,350,37,22,12,6,1070,61,high-protein low-calorie high-fiber glp1-friendly,curated,no
+McDonald's,Medium French Fries,320,5,43,15,4,260,56,low-calorie,curated,no
+McDonald's,McFlurry with Oreo (Regular),510,12,80,16,1,350,56,,curated,no
+McDonald's,Filet-O-Fish,390,16,38,19,2,580,54,low-calorie,curated,no
+McDonald's,Quarter Pounder with Cheese,520,30,42,26,2,1140,51,high-protein,curated,no
+McDonald's,Big Mac,550,25,45,30,3,1010,50,high-protein glp1-friendly,curated,no
+McDonald's,Egg McMuffin,310,17,30,13,2,770,50,low-calorie,curated,no
+McDonald's,McChicken,400,14,39,22,2,660,49,low-calorie,curated,no
+McDonald's,6 pc Chicken McNuggets,250,15,14,15,0,500,49,low-calorie low-carb,curated,no
+McDonald's,Double Cheeseburger,450,25,34,24,2,1120,46,high-protein,curated,no
+Starbucks,Grande Caffe Latte (Nonfat),130,13,19,0,0,170,72,low-calorie low-carb,curated,no
+Starbucks,Grande Matcha Green Tea Latte (Nonfat),190,12,35,0,1,170,67,low-calorie,curated,no
+Starbucks,Grande Iced Shaken Espresso (Unmodified),100,6,14,2,0,85,65,low-calorie low-carb,curated,no
+Starbucks,Protein Cold Brew (Grande),210,13,28,4,0,130,65,low-calorie,curated,no
+Starbucks,Grilled Chicken & Hummus Protein Box,300,24,25,12,4,680,61,low-calorie glp1-friendly,curated,no
+Starbucks,"Turkey Bacon, Cheddar & Egg White Sandwich",230,17,28,5,2,560,57,low-calorie,curated,no
+Starbucks,Grande Pink Drink,140,1,25,3,1,65,54,low-calorie,curated,no
+Starbucks,Grande Caramel Frappuccino,380,5,54,16,0,260,52,low-calorie,curated,no
+Starbucks,Butter Croissant,260,5,32,12,1,300,52,low-calorie,curated,no
+Starbucks,"Spinach, Feta & Egg White Wrap",290,20,34,8,3,840,51,low-calorie glp1-friendly,curated,no
+Starbucks,Egg White & Roasted Red Pepper Egg Bites,170,13,11,8,0,470,49,low-calorie low-carb,curated,no
+Starbucks,Chocolate Cake Pop,170,2,22,9,0,100,49,low-calorie,curated,no
+Subway,"6"" Oven Roasted Chicken Sub",270,20,39,4,5,580,63,low-calorie high-fiber glp1-friendly,curated,no
+Subway,"6"" Veggie Delite Sub",200,8,39,2,5,310,62,low-calorie high-fiber,curated,no
+Subway,"6"" Turkey Breast Sub",270,18,40,3,5,720,56,low-calorie high-fiber,curated,no
+Subway,"6"" Chicken Teriyaki Sub",330,24,46,5,5,920,55,low-calorie high-fiber glp1-friendly,curated,no
+Subway,"6"" Steak & Cheese Sub",350,24,40,10,5,950,54,low-calorie high-fiber glp1-friendly,curated,no
+Subway,"6"" Meatball Marinara Sub",480,22,52,20,7,1060,53,high-fiber glp1-friendly,curated,no
+Subway,Chicken & Bacon Ranch Footlong,880,52,82,36,8,2140,53,high-protein high-fiber,curated,no
+Subway,Cookies (3 pack),600,6,84,27,2,420,52,,curated,no
+Subway,Turkey Breast Salad (no dressing),110,12,11,2,4,530,50,low-calorie low-carb,curated,no
+Subway,"6"" Italian BMT Sub",360,17,41,14,5,1240,42,low-calorie high-fiber,curated,no
+Sweetgreen,Kale Caesar (with chicken),510,42,22,28,4,720,64,high-protein glp1-friendly,curated,no
+Sweetgreen,Buffalo Chicken Bowl,545,40,42,22,7,1210,60,high-protein high-fiber glp1-friendly,curated,no
+Sweetgreen,Miso Glazed Salmon,880,34,77,48,12,1092,57,high-protein high-fiber,official,yes
+Sweetgreen,Guacamole Greens,575,29,33,35,14,1020,56,high-protein high-fiber glp1-friendly,official,yes
+Sweetgreen,Crispy Rice Bowl,680,33,61,31,8,1225,56,high-protein high-fiber,official,yes
+Sweetgreen,Harvest Bowl,760,40,60,42,10,1265,56,high-protein high-fiber,official,yes
+Sweetgreen,Fish Taco,765,34,44,50,15,1090,56,high-protein high-fiber,official,yes
+Sweetgreen,Shroomami Bowl,570,16,60,30,8,680,56,high-fiber,curated,no
+Sweetgreen,Hot Honey Chicken Plate,710,42,55,34,6,1350,56,high-protein high-fiber,curated,no
+Sweetgreen,Chicken Avocado Ranch,755,28,59,43,14,1165,55,high-protein high-fiber,official,yes
+Sweetgreen,Sourdough Chocolate Chip Cookie,240,3,32,11,3,200,55,low-calorie,official,yes
+Sweetgreen,Garden Cobb,620,38,26,40,6,990,55,high-protein high-fiber,curated,no
+Sweetgreen,Siete Sea Salt Potato Chips,210,3,27,10,2,180,54,low-calorie,official,yes
+Sweetgreen,Chicken Sesame Crunch,615,35,54,29,9,1433,53,high-protein high-fiber,official,yes
+Sweetgreen,Caramelized Garlic Steak,770,34,82,32,8,1655,52,high-protein high-fiber,official,yes
+Sweetgreen,SG X Siete: Green Goddess Ranch Potato Chips,220,3,23,13,3,220,52,low-calorie,official,yes
+Sweetgreen,Hu Cashews + Vanilla Bean Hunks,170,4,10,12,2,75,51,low-calorie low-carb,official,yes
+Sweetgreen,Kale Caesar,510,41,14,33,6,1379,50,high-protein high-fiber low-carb glp1-friendly,official,yes
+Sweetgreen,BBQ Chicken Salad,585,27,40,30,9,1395,49,high-protein high-fiber glp1-friendly,official,yes
+Sweetgreen,Chicken Pesto Parm,510,38,30,24,6,1561,49,high-protein high-fiber glp1-friendly,official,yes
+Sweetgreen,Hu Salty Dark Chocolate Bar,380,6,28,28,6,200,49,low-calorie high-fiber,official,yes
+Sweetgreen,Crispy Rice Treat,190,2,23,10,0,80,49,low-calorie,official,yes
+Sweetgreen,Olive Oil Tortilla,320,8,51,9,0,610,47,low-calorie,official,yes
+Sweetgreen,Shroomami,665,20,51,45,11,1250,46,high-fiber,official,yes
+Sweetgreen,Steak Mezze,755,34,76,38,3,1767,46,high-protein,official,yes
+Sweetgreen,Rosemary Focaccia,230,8,34,7,0,530,46,low-calorie,official,yes
+Sweetgreen,Hummus + Focaccia,290,10,37,11,0,660,46,low-calorie,official,yes
+Sweetgreen,Alice Waters' Peach & Goat Cheese Salad,445,17,22,31,3,815,45,,official,yes
+Sweetgreen,Super Green Goddess,465,12,36,31,13,1100,44,high-fiber,official,yes
+Sweetgreen,Fishwife Niçoise Salad,615,29,35,37,6,1555,44,high-protein high-fiber,official,yes
+Sweetgreen,Hot Honey Chicken,845,49,66,38,7,2710,43,high-protein high-fiber,official,yes
+Sweetgreen,Cali Chicken Club,1255,49,76,86,12,2718,43,high-protein high-fiber,official,yes
+Sweetgreen,Classic Chicken Caesar,990,47,64,60,2,2484,42,high-protein,official,yes
+Sweetgreen,Buffalo Chicken,580,37,30,35,8,1935,41,high-protein high-fiber glp1-friendly,official,yes
+Sweetgreen,Steak Honey Crunch,605,32,43,33,5,1825,41,high-protein high-fiber,official,yes
+Sweetgreen,Hummus Crunch,505,21,42,26,10,1688,40,high-fiber glp1-friendly,official,yes
+Sweetgreen,Chicken Jalapeño Ranch,1320,41,110,78,5,3462,37,high-protein high-fiber,official,yes
+Sweetgreen,Saucy KBBQ Chicken,1195,37,130,60,4,3825,34,high-protein,official,yes
+Sweetgreen,Pesto Vinaigrette Bottle,1100,0,0,90,0,1600,34,low-carb,official,yes
+Sweetgreen,Spicy Cashew Dressing Bottle,1700,30,40,150,10,3700,31,high-protein high-fiber,official,yes
+Sweetgreen,Citrus Sesame Vinaigrette Bottle,130,1,8,11,0,270,29,low-calorie low-carb,official,yes
+Sweetgreen,Balsamic Vinaigrette Bottle,2100,0,50,220,0,2900,28,,official,yes
+Sweetgreen,Hot Honey Mustard Sauce Bottle,1700,0,90,140,0,3500,28,,official,yes
+Sweetgreen,Roasted Sweet Potatoes + Hot Honey Mustard,350,2,37,20,4,1170,26,low-calorie,official,yes
+Sweetgreen,Roasted Sweet Potatoes + Green Goddess Ranch,360,3,29,25,4,1170,25,low-calorie,official,yes
+Sweetgreen,Green Goddess Ranch Dressing Bottle,1800,10,10,190,0,3500,24,low-carb,official,yes
+Sweetgreen,Miso Sesame Ginger Dressing Bottle,1900,10,20,200,0,3900,23,low-carb,official,yes
+Sweetgreen,Caesar Dressing Bottle,1600,10,10,170,0,3500,22,low-carb,official,yes
+Sweetgreen,Lime Cilantro Jalapeno Sauce Bottle,140,0,2,15,0,380,14,low-calorie low-carb,official,yes
+Sweetgreen,Honey BBQ Sauce Bottle,550,3,60,0,3,3200,5,,official,yes
+Sweetgreen,Sweetgreen Hot Sauce Bottle,100,10,20,0,10,1700,0,low-calorie high-fiber low-carb,official,yes
+Panera Bread,Premium OJ 11.5 fl oz,160,0,37,0,32,5,100,low-calorie high-fiber,official,yes
+Panera Bread,Cafe Blend Dark Roast Coffee - 16 fl oz,5,1,0,0,0,10,90,low-calorie low-carb,official,yes
+Panera Bread,Cafe Blend Dark Roast Coffee - 20 fl oz,5,1,0,0,0,10,90,low-calorie low-carb,official,yes
+Panera Bread,Cafe Blend Light Roast Coffee - 16 fl oz,5,1,0,0,0,10,90,low-calorie low-carb,official,yes
+Panera Bread,Cafe Blend Light Roast Coffee - 20 fl oz,5,1,0,0,0,10,90,low-calorie low-carb,official,yes
+Panera Bread,Hazelnut Flavored Coffee - 16 fl oz,5,1,0,0,0,10,90,low-calorie low-carb,official,yes
+Panera Bread,Hazelnut Flavored Coffee - 20 fl oz,5,1,0,0,0,10,90,low-calorie low-carb,official,yes
+Panera Bread,Cafe Blend Iced Coffee - 20 fl oz - no ice,5,1,0,0,0,10,90,low-calorie low-carb,official,yes
+Panera Bread,Egg Whites,30,6,1,0,0,100,77,low-calorie low-carb,official,yes
+Panera Bread,Whole Grain Lahvash,170,12,25,4,9,310,75,low-calorie high-fiber,official,yes
+Panera Bread,Side - Apple,80,0,22,0,5,0,69,low-calorie high-fiber,official,yes
+Panera Bread,Greek Yogurt with Berries,250,16,29,9,2,80,68,low-calorie,official,yes
+Panera Bread,Caffe Latte - 20 fl oz,160,10,15,6,0,135,66,low-calorie low-carb,official,yes
+Panera Bread,Cappuccino - 20 fl oz,160,10,15,6,0,135,66,low-calorie low-carb,official,yes
+Panera Bread,Iced Caffe Latte - 20 fl oz,160,10,15,6,0,135,66,low-calorie low-carb,official,yes
+Panera Bread,Kids Organic White Milk,110,8,13,2.5,0,130,66,low-calorie low-carb,official,yes
+Panera Bread,Cinnamon Crunch Topping without,230,7,49,3,6,170,65,low-calorie high-fiber,official,yes
+Panera Bread,Caffe Latte - 16 fl oz,130,8,12,5,0,110,65,low-calorie low-carb,official,yes
+Panera Bread,Cappuccino - 16 fl oz,130,8,12,5,0,110,65,low-calorie low-carb,official,yes
+Panera Bread,Café Blend Iced Coffee - 30 fl oz - no ice,10,1,0,0,0,20,65,low-calorie low-carb,official,yes
+Panera Bread,Summer Fruit Cup,60,1,15,0,2,15,64,low-calorie low-carb,official,yes
+Panera Bread,Banana,90,1,23,0,3,0,63,low-calorie,official,yes
+Panera Bread,Scrambled Egg,90,8,1,7,0,90,62,low-calorie low-carb,official,yes
+Panera Bread,Strawberry Poppyseed Salad - Whole,270,5,41,12,8,260,62,low-calorie high-fiber,official,yes
+Panera Bread,Hard Boiled Eggs,150,13,1,11,0,125,62,low-calorie low-carb,official,yes
+Panera Bread,Chai Tea Latte - 20 fl oz,280,12,42,7,0,160,61,low-calorie,official,yes
+Panera Bread,Chai Tea Latte - 16 fl oz,230,10,33,6,0,130,61,low-calorie,official,yes
+Panera Bread,Iced Chai Tea Latte - 20 fl oz,230,10,33,6,0,135,61,low-calorie,official,yes
+Panera Bread,Kids Organic Chocolate Milk,150,8,23,2.5,0,180,61,low-calorie,official,yes
+Panera Bread,Strawberry Poppyseed Salad - Half,140,2,20,6,4,130,61,low-calorie low-carb,official,yes
+Panera Bread,Steel Cut Oatmeal with Blueberries,290,7,52,6,5,210,61,low-calorie high-fiber,curated,no
+Panera Bread,Power Chicken Hummus Bowl,460,33,33,22,7,880,61,high-protein high-fiber glp1-friendly,curated,no
+Panera Bread,Iced Madagascar Vanilla Latte - 20 fl oz,280,11,35,10,0,150,60,low-calorie,official,yes
+Panera Bread,Iced Mocha Latte - 20 fl oz,380,13,57,11,2,190,60,low-calorie,official,yes
+Panera Bread,Cinnamon Crunch Bagel,430,13,78,7,3,460,59,,official,yes
+Panera Bread,Signature Hot Chocolate - 16 fl oz,340,10,53,10,2,160,59,low-calorie,official,yes
+Panera Bread,Signature Hot Chocolate - 20 fl oz,420,13,68,11,2,200,59,,official,yes
+Panera Bread,Madagascar Vanilla Latte - 16 fl oz,250,9,32,9,0,120,59,low-calorie,official,yes
+Panera Bread,Madagascar Vanilla Latte - 20 fl oz,300,11,41,10,0,150,59,low-calorie,official,yes
+Panera Bread,Mocha Latte - 16 fl oz,340,10,54,10,2,170,59,low-calorie,official,yes
+Panera Bread,Mocha Latte - 20 fl oz,430,13,69,11,2,210,59,,official,yes
+Panera Bread,Asian Sesame Chicken Salad (Half),280,18,23,13,3,520,59,low-calorie,curated,no
+Panera Bread,Classic Avo Toast,260,6,33,11,5,320,58,low-calorie high-fiber,official,yes
+Panera Bread,Iced Caramel Latte - 20 fl oz,350,11,53,10,0,280,58,low-calorie,official,yes
+Panera Bread,Turkey & Cheddar Wrap,460,32,38,22,12,1160,58,high-protein high-fiber glp1-friendly,official,yes
+Panera Bread,Classic White Loaf,190,6,32,3.5,3,290,57,low-calorie,official,yes
+Panera Bread,Breakfast Portion - Classic White Miche,190,6,32,3.5,3,290,57,low-calorie,official,yes
+Panera Bread,Egg & Cheese on Artisan Ciabatta,430,20,51,16,2,680,57,,official,yes
+Panera Bread,Steak & Wake on Ciabatta,520,32,53,20,2,1000,57,high-protein,official,yes
+Panera Bread,Caramel Latte - 16 fl oz,320,9,50,9,0,250,57,low-calorie,official,yes
+Panera Bread,Caramel Latte - 20 fl oz,400,11,64,10,0,320,57,low-calorie,official,yes
+Panera Bread,Green Goddess Chicken Wrap,460,32,46,18,14,1340,57,high-protein high-fiber glp1-friendly,official,yes
+Panera Bread,Muffie - Chocolate Chip,340,5,51,13,3,200,56,low-calorie,official,yes
+Panera Bread,Cookie - Oatmeal Raisin with Berries,340,4,55,12,3,190,56,low-calorie,official,yes
+Panera Bread,Pastry - Cherry,330,6,53,11,2,300,56,low-calorie,official,yes
+Panera Bread,Frontega Chicken Wrap,450,30,37,22,12,1170,56,high-protein high-fiber glp1-friendly,official,yes
+Panera Bread,"Bacon, Egg & Cheese on Artisan Ciabatta",470,23,51,20,2,830,55,,official,yes
+Panera Bread,Cafe Frozen Java - 20 fl oz,440,8,73,13,0,190,55,,official,yes
+Panera Bread,Frozen Signature Hot Chocolate,610,9,87,26,4,180,55,,official,yes
+Panera Bread,Snickerdoodle Frozen Coffee - 20 fl oz,440,8,71,13,0,280,55,,official,yes
+Panera Bread,Cookie - Chocolate Coconut Macaroon,190,3,23,10,3,95,55,low-calorie,official,yes
+Panera Bread,Spicy Fiesta Chicken on Ciabatta - Half,470,26,56,16,3,990,55,high-protein glp1-friendly,official,yes
+Panera Bread,Spicy Fiesta Chicken on Ciabatta - Whole,940,51,112,32,6,1970,55,high-protein high-fiber,official,yes
+Panera Bread,Asiago Cheese Bagel,350,14,55,9,3,660,54,low-calorie,official,yes
+Panera Bread,Egg & Cheese on Croissant,440,19,33,25,2,590,54,,official,yes
+Panera Bread,Rocky Road Frozen Coffee - 20 fl oz,450,8,72,14,0,270,54,,official,yes
+Panera Bread,Tropical Green Smoothie - 16 fl oz,200,1,48,0,2,60,54,low-calorie,official,yes
+Panera Bread,Muffin - Blueberry,530,7,75,22,2,410,54,,official,yes
+Panera Bread,Brownie,520,7,70,24,4,230,54,,official,yes
+Panera Bread,Cookie - Coconut Macaroon,180,3,24,9,2,105,54,low-calorie,official,yes
+Panera Bread,Cinnamon Roll,580,7,97,18,2,420,54,,official,yes
+Panera Bread,Pastry - Almond,470,10,54,24,3,280,54,,official,yes
+Panera Bread,Salad Stuffer - Strawberry Poppyseed,380,10,66,9,5,640,54,low-calorie high-fiber,official,yes
+Panera Bread,Bread Portion - Croissant,260,6,32,12,2,330,53,low-calorie,official,yes
+Panera Bread,Artisan Ciabatta,150,5,30,1.5,1,260,53,low-calorie,official,yes
+Panera Bread,Breakfast Portion - Artisan Ciabatta,250,8,49,2,2,430,53,low-calorie,official,yes
+Panera Bread,"Ham, Egg & Cheese on Ciabatta",460,25,51,17,2,1000,53,high-protein,official,yes
+Panera Bread,Sweet Cream Cold Foam,80,1,13,3,0,10,53,low-calorie low-carb,official,yes
+Panera Bread,Pastry - Chocolate Croissant,410,7,51,20,2,330,53,,official,yes
+Panera Bread,Ciabatta Cheesesteak on Ciabatta- Half,580,26,58,27,3,1040,53,high-protein glp1-friendly,official,yes
+Panera Bread,Asiago Bagel Stack Sandwich - Spicy Steak,630,39,62,26,4,1480,53,high-protein,official,yes
+Panera Bread,Blueberry Bagel,290,10,60,1.5,3,570,52,low-calorie,official,yes
+Panera Bread,"Bacon, Egg & Cheese on Croissant",480,22,33,29,2,730,52,,official,yes
+Panera Bread,Pastry - Asiago Croissant Twists 2 -Pack,210,7,16,13,1,250,52,low-calorie low-carb,official,yes
+Panera Bread,Cookie - Dubai Style Chocolate Pistachio,220,4,25,13,2,65,52,low-calorie,official,yes
+Panera Bread,Ciabatta Cheesesteak on Ciabatta- Whole,1160,52,117,54,5,2090,52,high-protein high-fiber,official,yes
+Panera Bread,Toasted Caprese Focaccia - Half,370,15,48,13,2,740,52,low-calorie,official,yes
+Panera Bread,Toasted Caprese Focaccia - Whole,740,30,97,27,4,1480,52,high-protein,official,yes
+Panera Bread,Chicken Caesar Wrap,480,32,41,22,14,1510,52,high-protein high-fiber glp1-friendly,official,yes
+Panera Bread,Asiago Everything Bagel,370,15,55,9,3,800,51,low-calorie,official,yes
+Panera Bread,Bread Portion - Italian Style Roll,230,8,42,3,1,440,51,low-calorie,official,yes
+Panera Bread,Tomato Basil Miche,150,5,30,0.5,2,320,51,low-calorie,official,yes
+Panera Bread,Breakfast Portion - Tomato Basil Miche,160,6,33,0.5,2,350,51,low-calorie,official,yes
+Panera Bread,Green Goddess Avo Toast,310,8,36,15,5,550,51,low-calorie high-fiber,official,yes
+Panera Bread,Rocky Road Iced Coffee - 20 fl oz,210,1,41,4,0,105,51,low-calorie,official,yes
+Panera Bread,Rocky Road Iced Coffee - 30 fl oz,230,1,46,4,0,125,51,low-calorie,official,yes
+Panera Bread,Snickerdoodle Iced Coffee - 20 fl oz,190,1,40,3,0,110,51,low-calorie,official,yes
+Panera Bread,Snickerdoodle Iced Coffee - 30 fl oz,220,1,45,3,0,130,51,low-calorie,official,yes
+Panera Bread,Cookie - Candy,410,4,58,19,1,310,51,,official,yes
+Panera Bread,Cookie - Chocolate Chipper,390,4,52,18,1,330,51,low-calorie,official,yes
+Panera Bread,Pastry - Pecan Braid,450,7,51,25,3,160,51,,official,yes
+Panera Bread,Cookie - Petite Chocolate Chipper,100,1,13,4.5,0,85,51,low-calorie low-carb,official,yes
+Panera Bread,Chocolate Chip Cookie,390,4,54,18,1,350,51,low-calorie,curated,no
+Panera Bread,Cinnamon Swirl Raisin Bagel,300,8,65,1.5,3,590,50,low-calorie,official,yes
+Panera Bread,Sesame Bagel,310,8,61,3.5,3,600,50,low-calorie,official,yes
+Panera Bread,Country Rustic Sourdough,140,5,30,0.5,1,290,50,low-calorie,official,yes
+Panera Bread,Sourdough Soup Bowl,650,21,136,2.5,5,1340,50,high-fiber,official,yes
+Panera Bread,Italian Style Roll,150,5,28,2,1,300,50,low-calorie,official,yes
+Panera Bread,Additional Shot of Espresso,5,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Agave Lemonade - 20 fl oz,210,0,52,0,0,15,50,low-calorie,official,yes
+Panera Bread,Agave Lemonade - 30 fl oz,320,0,78,0,0,20,50,low-calorie,official,yes
+Panera Bread,British Breakfast Tea - 16 fl oz,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Bubly Sparkling Water 12 fl oz - Lime,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Canada Dry Ginger Ale - 20 fl oz,230,0,60,0,0,85,50,low-calorie,official,yes
+Panera Bread,Canada Dry Ginger Ale - 30 fl oz,340,0,90,0,0,125,50,low-calorie,official,yes
+Panera Bread,Cherry Lime Fresca - 20 fl oz with ice,180,0,43,0,0,15,50,low-calorie,official,yes
+Panera Bread,Cherry Lime Fresca - 30 fl oz with ice,280,0,69,0,0,25,50,low-calorie,official,yes
+Panera Bread,Blue Packet Sweetener,5,0,1,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Pink Packet Sweetener,5,0,1,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Sugar,10,0,3,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Turbinado Cane Sugar Packet,20,0,4,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Yellow Packet Sweetener,5,0,1,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Coke - 20 fl oz,240,0,67,0,0,65,50,low-calorie,official,yes
+Panera Bread,Coke - 30 fl oz,370,0,100,0,0,95,50,low-calorie,official,yes
+Panera Bread,Coke 20 fl oz Bottle,250,0,68,0,0,80,50,low-calorie,official,yes
+Panera Bread,Dr Pepper - 20 fl oz bottle,250,0,66,0,0,100,50,low-calorie,official,yes
+Panera Bread,Dr. Pepper - 20 fl oz,240,0,65,0,0,75,50,low-calorie,official,yes
+Panera Bread,Dr. Pepper - 30 fl oz,360,0,98,0,0,110,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Coke - 20 fl oz with Ice,150,0,42,0,0,40,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Coke - 30 fl oz with Ice,230,0,63,0,0,60,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Dr. Pepper - 20 fl oz with Ice,150,0,41,0,0,45,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Dr. Pepper - 30 fl oz with Ice,220,0,61,0,0,70,50,low-calorie,official,yes
+Panera Bread,Naturally Flavored Herbal Tea - 20 fl oz,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Flavored Iced Green Tea - 20 fl oz with,80,0,21,0,0,20,50,low-calorie,official,yes
+Panera Bread,Flavored Iced Green Tea - 30 fl oz with,120,0,29,0,0,30,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Pepsi - 20 fl oz with Ice,160,0,43,0,0,35,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Pepsi - 30 fl oz with Ice,240,0,65,0,0,50,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Pibb Xtra - 20 fl oz with Ice,150,0,39,0,0,55,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Pibb Xtra - 30 fl oz with Ice,230,0,58,0,0,85,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Sprite - 20 fl oz with Ice,140,0,38,0,0,70,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Sprite - 30 fl oz with Ice,210,0,57,0,0,105,50,low-calorie,official,yes
+Panera Bread,Drive Thru - Sweet Tea - 30 fl oz with Ice,190,0,50,0,0,25,50,low-calorie,official,yes
+Panera Bread,Fanta Orange - 20 fl oz,250,0,66,0,0,65,50,low-calorie,official,yes
+Panera Bread,Fanta Orange - 30 fl oz,370,0,99,0,0,100,50,low-calorie,official,yes
+Panera Bread,Honey Ginseng Green Tea - 16 fl oz,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Hot Tea - 16 fl oz,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Kids Organic Apple juice,100,0,24,0,0,10,50,low-calorie,official,yes
+Panera Bread,Lipton Brisk Raspberry Tea - 20 fl oz,120,0,30,0,0,80,50,low-calorie,official,yes
+Panera Bread,Lipton Brisk Raspberry Tea - 30 fl oz,170,0,45,0,0,120,50,low-calorie,official,yes
+Panera Bread,Mountain Dew - 12 fl oz can,170,0,46,0,0,60,50,low-calorie,official,yes
+Panera Bread,Mountain Dew - 20 fl oz,280,0,73,0,0,85,50,low-calorie,official,yes
+Panera Bread,Mountain Dew- 20 fl oz bottle,290,0,77,0,0,105,50,low-calorie,official,yes
+Panera Bread,Mountain Dew - 30 fl oz,420,0,110,0,0,130,50,,official,yes
+Panera Bread,Mug Root Beer - 20 fl oz,240,0,64,0,0,95,50,low-calorie,official,yes
+Panera Bread,Mug Root Beer - 30 fl oz,360,0,96,0,0,140,50,low-calorie,official,yes
+Panera Bread,Orange Ginger Mint Tea - 16 fl oz,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Panera Bread,Pepsi - 20 fl oz,250,0,69,0,0,50,50,low-calorie,official,yes
+Panera Bread,Pepsi - 20 fl oz bottle,250,0,69,0,0,55,50,low-calorie,official,yes
+Panera Bread,Pepsi - 30 fl oz,380,0,103,0,0,80,50,low-calorie,official,yes
+Panera Bread,Pepsi 12 fl oz can,150,0,41,0,0,30,50,low-calorie,official,yes
+Panera Bread,Pibb Xtra - 20 fl oz,240,0,61,0,0,90,50,low-calorie,official,yes
+Panera Bread,Pibb Xtra - 30 fl oz,370,0,92,0,0,135,50,low-calorie,official,yes
+Panera Bread,Sprite - 20 fl oz,230,0,61,0,0,115,50,low-calorie,official,yes
+Panera Bread,Sprite - 30 fl oz,340,0,91,0,0,170,50,low-calorie,official,yes
+Panera Bread,Sprite 20 fl oz Bottle,230,0,64,0,0,110,50,low-calorie,official,yes
+Panera Bread,Starry Lemon Lime - 20 fl oz,250,0,68,0,0,55,50,low-calorie,official,yes
+Panera Bread,Starry Lemon Lime - 30 fl oz,370,0,97,0,0,85,50,low-calorie,official,yes
+Panera Bread,Starry Lemon Lime 12 fl oz Can,150,0,39,0,0,35,50,low-calorie,official,yes
+Panera Bread,Starry Lemon Lime 20 fl oz bottle,250,0,68,0,0,55,50,low-calorie,official,yes
+Panera Bread,Sweet Iced Tea - 20 fl oz,170,0,45,0,0,15,50,low-calorie,official,yes
+Panera Bread,Sweet Iced Tea - 30 fl oz,260,0,68,0,0,25,50,low-calorie,official,yes
+Panera Bread,Tropicana Fruit Punch - 20 fl oz,290,0,78,0,0,55,50,low-calorie,official,yes
+Panera Bread,Tropicana Fruit Punch - 30 fl oz,420,0,113,0,0,85,50,,official,yes
+Panera Bread,Tropicana Lemonade - 20 fl oz,250,0,67,0,0,260,50,low-calorie,official,yes
+Panera Bread,Tropicana Lemonade - 30 fl oz,380,0,100,0,0,390,50,low-calorie,official,yes
+Panera Bread,Wild Cherry Pepsi 20 fl oz,260,0,70,0,0,55,50,low-calorie,official,yes
+Panera Bread,Wild Cherry Pepsi 30 fl oz,390,0,106,0,0,80,50,low-calorie,official,yes
+Panera Bread,Mini Scone - Orange,180,3,25,7,1,280,50,low-calorie,official,yes
+Panera Bread,French Baguette,150,5,32,0.5,1,320,49,low-calorie,official,yes
+Panera Bread,Cookie - Tulip Shaped Shortbread,410,4,48,23,1,200,49,,official,yes
+Panera Bread,Cookie - Kitchen Sink,810,7,100,42,3,840,49,,official,yes
+Panera Bread,Scone - Orange,540,8,77,21,2,850,49,,official,yes
+Panera Bread,Plain Bagel,280,7,59,1,3,590,48,low-calorie,official,yes
+Panera Bread,Black Pepper Focaccia,160,5,30,2.5,1,350,48,low-calorie,official,yes
+Panera Bread,Breakfast Portion - French Baguette,290,9,61,1,2,620,48,low-calorie,official,yes
+Panera Bread,"Sausage, Egg & Cheese on Croissant",620,26,33,42,2,990,48,high-protein,official,yes
+Panera Bread,French Baguette - Side Portion,190,6,41,0.5,1,410,48,low-calorie,official,yes
+Panera Bread,Mac & Cheese - Bread Bowl,1140,37,170,34,5,2490,48,high-protein high-fiber,official,yes
+Panera Bread,Vegetarian Black Bean Soup - Bread Bowl,740,26,163,3.5,17,2080,48,high-protein high-fiber,official,yes
+Panera Bread,Mediterranean Veggie Sandwich,600,20,71,26,7,1380,48,high-fiber glp1-friendly,curated,no
+Panera Bread,Bacon Turkey Bravo Sandwich,620,34,60,26,3,1610,48,high-protein,curated,no
+Panera Bread,Breakfast Portion - Black Pepper Focaccia,210,6,40,3.5,1,460,47,low-calorie,official,yes
+Panera Bread,Powerade Mountain Blast - 30 Fl oz,210,0,55,0,0,280,47,low-calorie,official,yes
+Panera Bread,Bacon Mac & Cheese - Bread Bowl,1170,39,170,38,5,2650,47,high-protein high-fiber,official,yes
+Panera Bread,Pastry - Asiago Croissant Twist,100,3,8,7,0,125,47,low-calorie low-carb,official,yes
+Panera Bread,Everything Bagel,300,8,61,2.5,3,720,46,low-calorie,official,yes
+Panera Bread,Multigrain Bagel Flat,190,6,35,2.5,0,420,46,low-calorie,official,yes
+Panera Bread,Asiago Bagel Stack - Sausage & Egg,810,33,58,50,3,1590,46,high-protein,official,yes
+Panera Bread,Ham Croissant Benny,430,21,34,24,2,970,46,,official,yes
+Panera Bread,Powerade Mountain Blast - 20 fl oz,140,0,37,0,0,190,46,low-calorie,official,yes
+Panera Bread,Salad Stuffer - Fuji Apple Chicken,700,21,74,34,4,1450,46,,official,yes
+Panera Bread,Half Turkey Avocado BLT + Half Ten Vegetable Soup,440,21,47,19,8,1340,46,high-fiber glp1-friendly,curated,no
+Panera Bread,Ultimate Garden Steak Salad - Half,400,16,26,26,4,840,45,low-calorie,official,yes
+Panera Bread,Ultimate Garden Steak Salad - Whole,800,33,53,52,7,1690,45,high-protein high-fiber,official,yes
+Panera Bread,Souffle - Four Cheese,470,14,36,30,1,830,44,,official,yes
+Panera Bread,Souffle - Spinach & Bacon,550,19,36,37,1,940,44,,official,yes
+Panera Bread,Salad Stuffer - Farmhouse Crunch Salad,790,18,69,51,7,1380,44,high-fiber,official,yes
+Panera Bread,Salad Stuffer - Shrimply Baja Salad,850,22,61,56,7,1470,44,high-fiber,official,yes
+Panera Bread,Farmhouse Crunch Salad - Half,400,9,25,31,5,600,44,low-calorie high-fiber,official,yes
+Panera Bread,Farmhouse Crunch Salad - Whole,790,18,49,61,11,1190,44,high-fiber,official,yes
+Panera Bread,Market Bowl - All-In Veggie - Half,450,7,50,24,5,850,44,high-fiber,official,yes
+Panera Bread,Market Bowl -All-In Veggie - Whole,910,14,101,49,10,1700,44,high-fiber,official,yes
+Panera Bread,Market Bowl - Carnitas Elote - Half,550,22,43,32,6,1320,44,high-fiber glp1-friendly,official,yes
+Panera Bread,Market Bowl - Carnitas Elote - Whole,1100,44,86,63,11,2650,44,high-protein high-fiber,official,yes
+Panera Bread,Broccoli Cheddar Soup - Bread Bowl,930,29,152,23,6,2350,44,high-protein high-fiber,official,yes
+Panera Bread,Half & Half - 1 fl oz,40,1,1,3.5,0,10,43,low-calorie low-carb,official,yes
+Panera Bread,Shrimply Baja Salad - Half,440,13,17,35,5,740,43,high-fiber low-carb,official,yes
+Panera Bread,Shrimply Baja Salad - Whole,880,27,34,70,10,1490,43,high-protein high-fiber,official,yes
+Panera Bread,Fuji Apple Chicken Salad - Half,350,14,24,22,3,890,41,low-calorie,official,yes
+Panera Bread,Fuji Apple Chicken Salad - Whole,710,28,49,44,5,1770,41,high-protein high-fiber,official,yes
+Panera Bread,Salad Stuffer - Southwest Chicken Ranch,800,24,65,50,6,1820,41,high-fiber,official,yes
+Panera Bread,Espresso,5,0,1,0,0,10,40,low-calorie low-carb,official,yes
+Panera Bread,Cafe Blend Iced Coffee - 20 fl oz,5,0,0,0,0,10,40,low-calorie low-carb,official,yes
+Panera Bread,Bistro French Onion - Bread Bowl,850,27,158,12,5,2550,40,high-protein high-fiber,official,yes
+Panera Bread,Spread - Hummus - Sandwich Portion,60,2,4,4.5,1,150,39,low-calorie low-carb,official,yes
+Panera Bread,Toasted Italiano on Baguette - Half,670,29,65,32,3,2060,39,high-protein,official,yes
+Panera Bread,Toasted Italiano on Baguette - Whole,1330,58,130,64,5,4110,39,high-protein high-fiber,official,yes
+Panera Bread,Dressing - Green Goddess - Half Portion,80,2,4,6,0,150,38,low-calorie low-carb,official,yes
+Panera Bread,Substitute Almondmilk - 20 fl oz,50,2,2,4.5,1,120,38,low-calorie low-carb,official,yes
+Panera Bread,Mac & Cheese- Cup,490,16,34,32,0,1150,38,,official,yes
+Panera Bread,Salad Stuffer - Ranch Parm BLT,780,21,59,51,3,1740,38,,official,yes
+Panera Bread,Southwest Chicken Ranch Salad - Whole,810,30,40,59,10,2080,38,high-protein high-fiber,official,yes
+Panera Bread,Salad Stuffer - Greek,700,12,51,50,4,1350,38,,official,yes
+Panera Bread,Mac & Cheese - Bowl,980,32,68,64,0,2300,38,high-protein,official,yes
+Panera Bread,Southwest Chicken Ranch Salad - Half,400,15,20,30,5,1040,37,low-calorie high-fiber low-carb,official,yes
+Panera Bread,Salad Stuffer - Caesar,650,16,55,41,4,1570,37,,official,yes
+Panera Bread,Plain Cream Cheese Spread - 1.5 oz,140,2,1,14,0,150,36,low-calorie low-carb,official,yes
+Panera Bread,Asian Sesame Chicken - Half,260,15,17,15,3,950,36,low-calorie low-carb,official,yes
+Panera Bread,Asian Sesame Chicken - Whole,530,29,35,31,6,1900,36,high-protein high-fiber glp1-friendly,official,yes
+Panera Bread,Salad Stuffer - Greek with Chicken,770,23,53,51,4,1960,36,,official,yes
+Panera Bread,Bacon Mac & Cheese - Bowl,1050,36,68,71,0,2620,36,high-protein,official,yes
+Panera Bread,Bacon Mac & Cheese - Cup,530,18,34,35,0,1310,36,,official,yes
+Panera Bread,Unsweetened Iced Tea - 30 fl oz,10,0,3,0,0,25,35,low-calorie low-carb,official,yes
+Panera Bread,Salad Stuffer - Caesar with Chicken,720,27,57,42,4,2190,35,high-protein,official,yes
+Panera Bread,Ranch Parm BLT Salad- Half,380,12,14,31,2,950,33,low-calorie low-carb,official,yes
+Panera Bread,Vegetarian Black Bean Soup - Bowl,140,8,41,2,18,1120,33,low-calorie high-fiber,official,yes
+Panera Bread,Ranch Parm BLT Salad- Whole,750,23,28,62,4,1900,32,,official,yes
+Panera Bread,Sauce - Garlic Aioli - Sandwich Portion,110,0,0,12,0,95,31,low-calorie low-carb,official,yes
+Panera Bread,Sauce - Mayonnaise - Sandwich Portion,130,0,0,14,0,115,31,low-calorie low-carb,official,yes
+Panera Bread,Asian Sesame Chicken - Whole (no nuts),440,26,32,23,5,1900,31,high-protein high-fiber glp1-friendly,official,yes
+Panera Bread,Caesar Salad - Half,270,7,11,22,2,700,31,low-calorie low-carb,official,yes
+Panera Bread,Caesar Salad - Whole,530,14,22,44,4,1390,31,,official,yes
+Panera Bread,Vegetarian Black Bean Soup - Cup,90,5,27,1,12,750,31,low-calorie high-fiber,official,yes
+Panera Bread,Americano - 16 fl oz,5,0,1,0,0,15,30,low-calorie low-carb,official,yes
+Panera Bread,Cafe Blend Iced Coffee - 30 fl oz,5,0,0,0,0,15,30,low-calorie low-carb,official,yes
+Panera Bread,Asian Sesame Chicken- Half (no nuts),220,13,16,12,2,950,30,low-calorie low-carb,official,yes
+Panera Bread,Broccoli Cheddar Soup (Bowl),360,16,30,21,2,1340,30,low-calorie,curated,no
+Panera Bread,Caesar with Chicken Salad - Half,340,18,14,23,2,1310,29,low-calorie low-carb,official,yes
+Panera Bread,Greek Salad - Whole,630,8,17,59,5,1400,29,high-fiber low-carb,official,yes
+Panera Bread,Frittata - Broccoli Cheddar,280,15,11,19,1,1090,28,low-calorie low-carb,official,yes
+Panera Bread,Frittata - Five Cheese & Bacon,300,17,9,22,0,1120,28,low-calorie low-carb,official,yes
+Panera Bread,Dressing Greek - Half,220,0,1,24,0,280,28,low-calorie low-carb,official,yes
+Panera Bread,Dressing Greek - Whole,440,0,1,48,0,560,28,low-carb,official,yes
+Panera Bread,Chicken & Wild Rice Soup (Bowl),260,14,30,10,3,1260,28,low-calorie,curated,no
+Panera Bread,Sauce - Chipotle Aioli - Sandwich Portion,100,0,1,11,0,140,27,low-calorie low-carb,official,yes
+Panera Bread,Caesar with Chicken Salad - Whole,670,35,27,47,4,2620,27,high-protein,official,yes
+Panera Bread,Greek Salad - Half,310,4,9,30,2,700,27,low-calorie low-carb,official,yes
+Panera Bread,Greek Salad with Chicken - Half,380,15,11,31,3,1320,26,low-calorie low-carb,official,yes
+Panera Bread,Greek Salad with Chicken - Whole,760,30,22,62,5,2630,26,high-protein high-fiber,official,yes
+Panera Bread,about 0.5 oz,90,0,1,10,0,135,26,low-calorie low-carb,official,yes
+Panera Bread,Farmhouse Ranch Dressing - Half Portion,170,1,3,17,0,340,25,low-calorie low-carb,official,yes
+Panera Bread,Dressing - Poppyseed - Whole,60,0,13,0,1,240,25,low-calorie low-carb,official,yes
+Panera Bread,Mexican Style Street Corn Chowder - Cup,220,5,27,11,2,890,25,low-calorie,official,yes
+Panera Bread,Sesame Ginger Dressing - Half Portion,170,1,6,16,0,390,24,low-calorie low-carb,official,yes
+Panera Bread,Sesame Ginger Dressing - Whole Portion,340,1,13,32,1,770,24,low-calorie low-carb,official,yes
+Panera Bread,Broccoli Cheddar - Cup,280,8,17,20,1,1010,23,low-calorie low-carb,official,yes
+Panera Bread,Broccoli Cheddar - Bowl,420,12,25,31,1,1520,22,,official,yes
+Panera Bread,Dressing - Poppyseed - Half,30,0,6,0,0,120,20,low-calorie low-carb,official,yes
+Panera Bread,Unsweetened Iced Tea - 20 fl oz,5,0,2,0,0,20,20,low-calorie low-carb,official,yes
+Panera Bread,Cream of Chicken & Wild Rice - Bowl,300,9,29,16,3,1400,20,low-calorie,official,yes
+Panera Bread,Cream of Chicken & Wild Rice - Cup,200,6,19,11,2,930,20,low-calorie low-carb,official,yes
+Panera Bread,Dressing - Caesar - Half,160,1,2,16,0,440,18,low-calorie low-carb,official,yes
+Panera Bread,Dressing - Caesar - Whole,320,3,4,33,0,880,18,low-calorie low-carb,official,yes
+Panera Bread,Sauce - Creamy Pesto - Sandwich Portion,25,1,1,2,0,105,17,low-calorie low-carb,official,yes
+Panera Bread,Asian Sesame Vinaigrette - Half Portion,80,0,5,7,0,250,16,low-calorie low-carb,official,yes
+Panera Bread,Naturally Flavored Herbal Tea - 30 fl oz,0,0,0,0,0,5,10,low-calorie low-carb,official,yes
+Panera Bread,Bistro French Onion - Bowl,300,10,33,14,1,1820,7,low-calorie,official,yes
+Panera Bread,Bistro French Onion - Cup,200,6,22,10,1,1210,6,low-calorie,official,yes
+Panera Bread,Bottled Water,0,0,0,0,0,10,0,low-calorie low-carb,official,yes
+Panera Bread,Caffeine Free Diet Pepsi - 20 fl oz,0,0,0,0,0,100,0,low-calorie low-carb,official,yes
+Panera Bread,Caffeine Free Diet Pepsi - 30 fl oz,0,0,0,0,0,140,0,low-calorie low-carb,official,yes
+Panera Bread,Coke Zero - 20 fl oz,0,0,0,0,0,65,0,low-calorie low-carb,official,yes
+Panera Bread,Coke Zero - 20 fl oz bottle,0,0,0,0,0,70,0,low-calorie low-carb,official,yes
+Panera Bread,Coke Zero - 30 fl oz,0,0,0,0,0,100,0,low-calorie low-carb,official,yes
+Panera Bread,Dasani Lemon - 12 fl oz can,0,0,0,0,0,35,0,low-calorie low-carb,official,yes
+Panera Bread,Dasani Lime - 12 fl oz can,0,0,0,0,0,35,0,low-calorie low-carb,official,yes
+Panera Bread,Decaf Coffee - 16 fl oz,0,0,0,0,0,10,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Coke - 20 fl oz,0,0,0,0,0,80,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Coke - 30 fl oz,0,0,0,0,0,120,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Dr. Pepper - 20 fl oz,0,0,0,0,0,120,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Dr. Pepper - 30 fl oz,0,0,0,0,0,180,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Mountain Dew - 20 fl oz,10,0,1,0,0,90,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Mountain Dew - 30 fl oz,10,0,1,0,0,140,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Mountain Dew - 12 fl oz can,0,0,0,0,0,50,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Pepsi - 12 fl oz can,0,0,0,0,0,40,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Pepsi - 20 fl oz,0,0,0,0,0,100,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Pepsi - 20 fl oz bottle,0,0,0,0,0,60,0,low-calorie low-carb,official,yes
+Panera Bread,Diet Pepsi - 30 fl oz,0,0,0,0,0,140,0,low-calorie low-carb,official,yes
+Panera Bread,Drive Thru - Coke Zero - 20 fl oz with Ice,0,0,0,0,0,40,0,low-calorie low-carb,official,yes
+Panera Bread,Drive Thru - Coke Zero - 30 fl oz with Ice,0,0,0,0,0,65,0,low-calorie low-carb,official,yes
+Panera Bread,Drive Thru - Diet Coke - 20 fl oz with Ice,0,0,0,0,0,50,0,low-calorie low-carb,official,yes
+Panera Bread,Drive Thru - Diet Coke - 30 fl oz with Ice,0,0,0,0,0,75,0,low-calorie low-carb,official,yes
+Panera Bread,Drive Thru - Diet Pepsi - 20 fl oz with Ice,0,0,0,0,0,65,0,low-calorie low-carb,official,yes
+Panera Bread,Drive Thru - Diet Pepsi - 30 fl oz with Ice,0,0,0,0,0,90,0,low-calorie low-carb,official,yes
+Panera Bread,Drive Thru - Pepsi Zero - 20 fl oz with Ice,0,0,0,0,0,40,0,low-calorie low-carb,official,yes
+Panera Bread,Lime Bubly Sparkling Water - 20 fl oz,0,0,0,0,0,110,0,low-calorie low-carb,official,yes
+Panera Bread,Lime Bubly Sparkling Water - 30 fl oz,5,0,0,0,0,160,0,low-calorie low-carb,official,yes
+Panera Bread,Pepsi Zero - 20 fl oz,0,0,0,0,0,65,0,low-calorie low-carb,official,yes
+Panera Bread,Pepsi Zero - 20 fl oz bottle,0,0,0,0,0,65,0,low-calorie low-carb,official,yes
+Panera Bread,Tropicana Light Lemonade - 20 fl oz,10,0,0,0,0,230,0,low-calorie low-carb,official,yes
+Panera Bread,Tropicana Light Lemonade - 30 fl oz,15,0,0,0,0,350,0,low-calorie low-carb,official,yes
+Panera Bread,Side - Pickle Spear,5,0,1,0,0,240,0,low-calorie low-carb,official,yes
+Panera Bread,Homestyle Chicken Noodle Soup - Bowl,180,14,21,4.5,0,1570,0,low-calorie,official,yes
+Panera Bread,Homestyle Chicken Noodle Soup - Cup,120,10,14,3,0,1050,0,low-calorie low-carb,official,yes
+Taco Bell,Crunchy Taco,170,8,13,10,2,310,52,low-calorie low-carb,curated,no
+Taco Bell,Power Menu Bowl (Chicken),470,26,50,18,7,1230,52,high-protein high-fiber glp1-friendly,curated,no
+Taco Bell,Chicken Soft Taco,160,12,16,6,1,470,51,low-calorie low-carb,curated,no
+Taco Bell,Chalupa Supreme (Beef),350,14,30,21,3,560,51,low-calorie,curated,no
+Taco Bell,Mexican Pizza,540,21,46,30,6,940,51,high-fiber glp1-friendly,curated,no
+Taco Bell,Nachos BellGrande,740,16,80,39,8,1050,51,high-fiber,curated,no
+Taco Bell,Veggie Power Menu Bowl,430,12,58,16,10,1020,50,high-fiber,curated,no
+Taco Bell,Crunchwrap Supreme,530,16,70,21,5,1230,47,high-fiber,curated,no
+Taco Bell,Bean Burrito,350,13,52,9,9,1080,46,low-calorie high-fiber,curated,no
+Taco Bell,Chicken Quesadilla,500,27,37,27,2,1220,46,high-protein,curated,no
+Olive Garden,Herb-Grilled Salmon,510,52,3,26,1,760,68,high-protein low-carb,curated,no
+Olive Garden,Chicken Margherita,590,56,8,37,2,1310,56,high-protein low-carb,curated,no
+Olive Garden,Grilled Chicken Flat Bread,640,43,47,31,3,1520,52,high-protein,curated,no
+Olive Garden,Chicken Alfredo,1410,74,108,75,5,2650,52,high-protein high-fiber,curated,no
+Olive Garden,House Salad (no dressing),80,3,10,3,3,280,46,low-calorie low-carb,curated,no
+Olive Garden,Tour of Italy,1520,68,106,88,6,3310,45,high-protein high-fiber,curated,no
+Olive Garden,Chicken Parmigiana,1060,60,88,48,6,3080,45,high-protein high-fiber,curated,no
+Olive Garden,Breadstick (1),140,4,24,3,1,400,41,low-calorie,curated,no
+Olive Garden,Zuppa Toscana Soup (Bowl),250,9,17,17,2,1350,10,low-calorie low-carb,curated,no
+Olive Garden,Minestrone Soup (Bowl),160,7,24,4,5,1200,5,low-calorie high-fiber,curated,no
+Panda Express,Grilled Teriyaki Chicken,300,36,8,13,0,530,71,high-protein low-calorie low-carb,curated,no
+Panda Express,Orange Chicken,490,25,51,23,0,820,54,high-protein,curated,no
+Panda Express,Chow Mein (Side),510,13,80,22,5,860,51,high-fiber,curated,no
+Panda Express,Beijing Beef,480,14,56,26,2,660,51,,curated,no
+Panda Express,Fried Rice (Side),520,12,85,16,1,850,50,,curated,no
+Panda Express,Super Greens (Side),90,6,10,3,5,420,47,low-calorie high-fiber low-carb,curated,no
+Panda Express,String Bean Chicken Breast,190,14,13,9,2,740,40,low-calorie low-carb,curated,no
+Panda Express,Mushroom Chicken,220,15,12,13,2,840,36,low-calorie low-carb,curated,no
+Panda Express,Kung Pao Chicken,290,16,14,19,2,1010,34,low-calorie low-carb,curated,no
+Panda Express,Broccoli Beef,150,9,12,7,2,690,31,low-calorie low-carb,curated,no
+Wendy's,Grilled Chicken Sandwich,370,35,36,10,2,820,63,high-protein low-calorie,curated,no
+Wendy's,Apple Pecan Chicken Salad (Full),560,38,34,30,5,1120,56,high-protein high-fiber glp1-friendly,curated,no
+Wendy's,Chocolate Frosty (Small),350,9,56,10,0,230,56,low-calorie,curated,no
+Wendy's,Jr. Hamburger,250,13,25,11,1,470,54,low-calorie,curated,no
+Wendy's,Spicy Chicken Sandwich,490,30,43,22,2,1070,53,high-protein,curated,no
+Wendy's,Medium French Fries,350,4,44,17,4,370,53,low-calorie,curated,no
+Wendy's,Parmesan Caesar Chicken Salad (Full),480,39,18,28,3,1210,52,high-protein low-carb glp1-friendly,curated,no
+Wendy's,Dave's Double,860,49,40,55,2,1540,50,high-protein,curated,no
+Wendy's,Dave's Single,590,30,39,34,2,1180,49,high-protein,curated,no
+Wendy's,Baconator,960,57,38,65,2,1800,49,high-protein,curated,no
+Wendy's,4 pc Chicken Nuggets,170,10,10,10,0,360,48,low-calorie low-carb,curated,no
+Wendy's,Chili (Large),330,23,26,15,7,1190,46,low-calorie high-fiber glp1-friendly,curated,no
+Burger King,Garden Side Salad,60,3,7,3,2,85,65,low-calorie low-carb,curated,no
+Burger King,Grilled Chicken Sandwich,430,37,38,13,2,940,61,high-protein,curated,no
+Burger King,Double Cheeseburger,370,22,27,19,1,690,54,low-calorie,curated,no
+Burger King,Whopper,660,28,49,40,2,980,51,high-protein,curated,no
+Burger King,Whopper Jr.,310,13,27,18,1,480,51,low-calorie,curated,no
+Burger King,Impossible Whopper,630,25,58,34,4,1080,51,high-protein,curated,no
+Burger King,Medium French Fries,380,5,50,18,4,490,51,low-calorie,curated,no
+Burger King,Original Chicken Sandwich,660,28,48,40,2,1170,48,high-protein,curated,no
+Burger King,Bacon King,1150,61,49,79,2,2150,47,high-protein,curated,no
+Burger King,Hershey's Sundae Pie,310,3,32,19,1,210,47,low-calorie,curated,no
+Burger King,Egg & Cheese Croissan'wich,340,13,26,21,0,690,43,low-calorie,curated,no
+Burger King,Chicken Fries (9 pc),280,16,18,17,1,780,42,low-calorie low-carb,curated,no
+Five Guys,Eggs (2),143,13,1,10,0,142,64,low-calorie low-carb,official,yes
+Five Guys,Hamburger Patty,302,16,0,17,0,50,59,low-calorie low-carb,official,yes
+Five Guys,Little Hamburger,540,27,39,30,2,380,59,high-protein,curated,no
+Five Guys,Chocolate,133,2,30,2,2,30,58,low-calorie,official,yes
+Five Guys,Hamburger,840,47,39,55,2,600,58,high-protein,curated,no
+Five Guys,Little Bacon Burger,610,30,39,35,2,590,58,high-protein,curated,no
+Five Guys,Little Five Guys Style,526,8,72,23,8,531,57,high-fiber,official,yes
+Five Guys,Regular Five Guys Style,953,15,131,41,15,962,57,high-fiber,official,yes
+Five Guys,Large Five Guys Style,1314,20,181,57,21,1327,57,high-fiber,official,yes
+Five Guys,Little Cheeseburger,610,30,40,35,2,690,57,high-protein,curated,no
+Five Guys,Cheeseburger,980,55,40,65,2,1050,57,high-protein,curated,no
+Five Guys,Bun,240,7,39,9,2,330,56,low-calorie,official,yes
+Five Guys,Regular Fries,530,8,66,23,6,530,56,high-fiber,curated,no
+Five Guys,Large Cajun Style,1328,20,184,57,21,1658,55,high-fiber,official,yes
+Five Guys,Regular Cajun Style,967,15,134,41,15,1293,54,high-fiber,official,yes
+Five Guys,Bacon Cheeseburger,1060,58,40,71,2,1310,54,high-protein,curated,no
+Five Guys,Reese’s® Peanut Butter Cup,150,3,15,8,1,98,53,low-calorie low-carb,official,yes
+Five Guys,Bulk Peanuts (1oz.),170,7,5,14,3,180,53,low-calorie low-carb,official,yes
+Five Guys,Vanilla Shake Base,670,13,84,32,0,360,52,,official,yes
+Five Guys,Cajun Fries,530,8,66,23,6,730,52,high-fiber,curated,no
+Five Guys,Candy Cane Crunch,185,0,48,0,0,2,50,low-calorie,official,yes
+Five Guys,Little Cajun Style,540,8,75,28,8,862,49,high-fiber,official,yes
+Five Guys,Veggie Sandwich,440,16,60,17,5,1040,49,high-fiber,curated,no
+Five Guys,Grilled Cheese,470,14,38,26,2,715,49,,curated,no
+Five Guys,Peanut Butter,322,9,9,29,3,218,46,low-calorie low-carb,official,yes
+Five Guys,Bacon (2 pieces) (Supplier D),73,6,0,5,0,213,43,low-calorie low-carb,official,yes
+Five Guys,Hot Dog,545,18,40,35,2,1130,42,,curated,no
+Five Guys,Whipped Cream (Supplier S),20,0,1,1.5,0,0,40,low-calorie low-carb,official,yes
+Five Guys,Whipped Cream (Supplier A),20,0,1,1.5,0,0,40,low-calorie low-carb,official,yes
+Five Guys,Malt Vinegar (1tbs),0,0,0,0,0,2,40,low-calorie low-carb,official,yes
+Five Guys,Oreo® Crème,320,0,23,25,0,48,39,low-calorie,official,yes
+Five Guys,Bacon (2 pieces) (Supplier S),70,5,0,6,0,210,35,low-calorie low-carb,official,yes
+Five Guys,Bacon (2 pieces),70,5,0,6,0,210,35,low-calorie low-carb,official,yes
+Five Guys,Mayonnaise (Supplier K),111,0,0,11,0,70,34,low-calorie low-carb,official,yes
+Five Guys,Mayonnaise (Supplier S),103,0,0,11,0,69,32,low-calorie low-carb,official,yes
+Five Guys,Hot Dog (Supplier H),280,11,1,26,0,800,27,low-calorie low-carb,official,yes
+Five Guys,Fry Sauce PC,100,0,5,9,0,240,22,low-calorie low-carb,official,yes
+Five Guys,Fry Sauce Bulk,80,0,6,6,0,294,14,low-calorie low-carb,official,yes
+Five Guys,Ketchup,30,0,5,0,0,160,7,low-calorie low-carb,official,yes
+Five Guys,Relish,16,0,4,0,0,85,7,low-calorie low-carb,official,yes
+Five Guys,A.1.® Sauce,15,0,3,0,0,280,0,low-calorie low-carb,official,yes
+Five Guys,Grilled Mushrooms,6,0,1,0,0,50,0,low-calorie low-carb,official,yes
+Five Guys,Hot Sauce,0,0,0,0,0,200,0,low-calorie low-carb,official,yes
+Five Guys,Mustard,0,0,0,0,0,55,0,low-calorie low-carb,official,yes
+Five Guys,Pickles (Supplier M),0,0,0,0,0,260,0,low-calorie low-carb,official,yes
+Five Guys,Pickles (Supplier B),0,0,0,0,0,240,0,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Orange Juice,140,2,33,0,0,20,54,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Blackened Chicken Tenders (3 pc),170,26,2,7,0,760,53,high-protein low-calorie low-carb,curated,no
+Popeyes Louisiana Kitchen,Tenders - Blackened (3 Pieces),170,28,2,6,1,860,52,high-protein low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Tenders - Blackened (5 Pieces),280,47,4,9,1,1430,52,high-protein low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Cinnamon Apple Pie,280,3,35,14,2,260,52,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Leg - Classic,190,12,9,11,0,350,52,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Breast (each),620,52,17,30,2,1780,51,high-protein low-carb,official,yes
+Popeyes Louisiana Kitchen,Cajun Rice (Lg),780,31,107,26,4,1650,50,high-protein,official,yes
+Popeyes Louisiana Kitchen,Coffee,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Coke (Reg),240,0,65,0,0,60,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Sprite (Reg),230,0,61,0,0,115,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Fanta Strawberry (Reg),260,0,72,0,0,140,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Fanta Orange (Reg),250,0,66,0,0,65,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Mountain Dew (Reg),280,0,73,0,0,85,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Pepsi (Reg),250,0,69,0,0,55,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Dr Pepper (Reg),240,0,65,0,0,75,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Sweet Tea (Reg),180,0,45,0,0,10,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Minute Maid Lemonade (Reg),270,0,71,0,0,190,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Strawberry & Cream Cheese Pie,300,4,34,17,1,290,50,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Leg (each),200,15,9,12,1,540,48,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Hash Rounds,360,3,41,20,4,450,48,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Blackened Chicken Sandwich,480,33,44,18,2,1480,48,high-protein,curated,no
+Popeyes Louisiana Kitchen,Spicy Chicken Leg,160,14,5,9,0,480,47,low-calorie low-carb,curated,no
+Popeyes Louisiana Kitchen,Classic Boneless Wings (6 Pieces),480,27,23,34,2,990,46,high-protein,official,yes
+Popeyes Louisiana Kitchen,Chicken Sandwich-classic,700,28,50,42,2,1440,45,high-protein,official,yes
+Popeyes Louisiana Kitchen,Red Beans & Rice (Reg),260,7,29,16,6,580,45,low-calorie high-fiber,official,yes
+Popeyes Louisiana Kitchen,Red Beans & Rice (Lg),640,18,73,40,13,1420,45,high-fiber,official,yes
+Popeyes Louisiana Kitchen,Cajun Rice (Reg),230,9,27,10,1,560,45,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Chicken Sandwich-spicy,700,28,50,42,2,1470,44,high-protein,official,yes
+Popeyes Louisiana Kitchen,Garlic Parmesan Rub Boneless Wings (6 Pieces),520,27,25,34,2,1230,43,high-protein,official,yes
+Popeyes Louisiana Kitchen,Homestyle Mac & Cheese (Reg),280,11,16,20,0,510,43,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Thigh (each),490,25,18,34,1,1120,42,high-protein low-carb,official,yes
+Popeyes Louisiana Kitchen,Homestyle Mac & Cheese (Lg),850,33,48,63,1,1540,42,high-protein,official,yes
+Popeyes Louisiana Kitchen,Coleslaw (Reg),160,1,12,12,2,210,42,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Coleslaw (Lg),480,3,37,37,6,620,42,high-fiber,official,yes
+Popeyes Louisiana Kitchen,Wing (each),220,14,11,15,1,630,41,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Bacon Biscuit,400,8,37,25,3,780,41,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Honey BBQ Boneless Wings (6 Pieces),660,27,72,34,2,1800,40,high-protein,official,yes
+Popeyes Louisiana Kitchen,Classic Bone-in Wings (6 Pieces),650,38,27,44,2,1780,40,high-protein,official,yes
+Popeyes Louisiana Kitchen,Cajun Fries (Reg),270,3,31,15,3,620,39,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Cajun Fries (Lg),740,9,86,41,8,1720,39,high-fiber,official,yes
+Popeyes Louisiana Kitchen,Chicken Biscuit,490,17,47,26,1,1280,39,,official,yes
+Popeyes Louisiana Kitchen,Sausage Biscuit,540,13,41,36,1,1100,39,,official,yes
+Popeyes Louisiana Kitchen,Egg Biscuit,510,13,41,29,1,1160,39,,official,yes
+Popeyes Louisiana Kitchen,Egg & Sausage Biscuit,690,20,43,45,1,1520,39,,official,yes
+Popeyes Louisiana Kitchen,Handcrafted Chicken Tenders (3 pc),410,22,26,24,1,1210,39,,curated,no
+Popeyes Louisiana Kitchen,Ghost Pepper Rub Boneless Wings (6 Pieces),520,27,25,34,2,1490,38,high-protein,official,yes
+Popeyes Louisiana Kitchen,Signature Hot Boneless Wings (6 Pieces),1020,28,46,82,2,1910,38,high-protein,official,yes
+Popeyes Louisiana Kitchen,Garlic Parmesan Rub Bone-in Wings (6 Pieces),670,38,29,44,3,2020,38,high-protein,official,yes
+Popeyes Louisiana Kitchen,Sausage & Gravy Biscuit,510,10,42,33,3,1090,38,,official,yes
+Popeyes Louisiana Kitchen,Mild Chicken Breast,380,26,16,24,1,1260,38,high-protein low-calorie low-carb,curated,no
+Popeyes Louisiana Kitchen,Tenders - Classic or Spicy (3 Pieces),390,35,25,19,1,1700,37,high-protein low-calorie,official,yes
+Popeyes Louisiana Kitchen,Tenders - Classic or Spicy (5 Pieces),650,58,41,32,2,2840,37,high-protein,official,yes
+Popeyes Louisiana Kitchen,Lemon Pepper Rub Boneless Wings (6 Pieces),520,26,26,34,2,1510,37,high-protein,official,yes
+Popeyes Louisiana Kitchen,Classic Tender Wrap,480,19,31,32,2,1260,37,,official,yes
+Popeyes Louisiana Kitchen,Spicy Tender Wrap,480,19,32,31,2,1320,37,,official,yes
+Popeyes Louisiana Kitchen,Tender - Classic,130,12,8,6,0,570,37,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Honey BBQ Bone-in Wings (6 Pieces),860,38,77,44,3,2850,36,high-protein,official,yes
+Popeyes Louisiana Kitchen,Signature Hot Bone-in Wings (6 Pieces),1150,39,48,89,4,2610,36,high-protein,official,yes
+Popeyes Louisiana Kitchen,Classic Tenderblackened Ranch Wrap,430,19,32,25,2,1340,36,,official,yes
+Popeyes Louisiana Kitchen,Biscuit,230,3,24,14,1,520,36,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Sweet & Spicy Boneless Wings (6 Pieces),720,27,79,34,2,2360,35,high-protein,official,yes
+Popeyes Louisiana Kitchen,Ghost Pepper Bone-in Wings (6 Pieces),670,38,29,44,3,2280,34,high-protein,official,yes
+Popeyes Louisiana Kitchen,Lemon Pepper Rub Bone-in Wings (6 Pieces),670,38,30,44,2,2300,34,high-protein,official,yes
+Popeyes Louisiana Kitchen,Butterfly Shrimp (8 Pieces),360,14,30,21,2,1140,34,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Buffalo Rub Boneless Wings (6 Pieces),520,26,27,34,2,1730,33,high-protein,official,yes
+Popeyes Louisiana Kitchen,Sweet & Spicy Bone-in Wings (6 Pieces),880,38,83,44,3,3140,33,high-protein,official,yes
+Popeyes Louisiana Kitchen,Buffalo Rub Bone-in Wings (6 Pieces),670,38,31,44,3,2520,31,high-protein,official,yes
+Popeyes Louisiana Kitchen,Wild Honey Mustard,110,0,5,11,0,140,31,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Mardi Gras Mustard™,90,1,4,8,1,210,29,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Buttermilk Ranch,130,0,2,14,0,200,26,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Blackened Ranch,110,0,2,11,0,230,23,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Sweet Heat®,70,0,19,0,0,290,19,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Cajun Gravy (Reg),160,10,2,12,1,820,16,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Signature Sauce,110,0,3,11,0,330,14,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Mashed Potatoes with Cajun Gravy (Reg),110,3,13,6,0,750,0,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Mashed Potatoes with Cajun Gravy (Lg),310,7,39,14,4,2190,0,low-calorie,official,yes
+Popeyes Louisiana Kitchen,Jalapeño,5,0,1,0,1,370,0,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Bayou Buffalo™,50,0,2,5,0,400,0,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Boldbq™,60,0,14,0,0,400,0,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Cocktail Sauce,35,1,9,0,1,370,0,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Diet Coke (Reg),0,0,0,0,0,80,0,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Diet Pepsi (Reg),0,0,0,0,0,95,0,low-calorie low-carb,official,yes
+Popeyes Louisiana Kitchen,Unsweetened Tea (Reg),0,0,0,0,0,10,0,low-calorie low-carb,official,yes
+Raising Cane's,Crinkle-Cut Fries (Regular),330,5,42,16,3,160,54,low-calorie,curated,no
+Raising Cane's,3 Chicken Fingers,360,26,16,21,0,780,51,high-protein low-calorie low-carb,curated,no
+Raising Cane's,The Box Combo (4 Fingers),1250,51,120,62,4,2340,50,high-protein,curated,no
+Raising Cane's,Lemonade (Regular),190,0,50,0,0,25,50,low-calorie,curated,no
+Raising Cane's,The Caniac Combo (6 Fingers),1710,73,158,88,5,3350,49,high-protein high-fiber,curated,no
+Raising Cane's,Kids Combo (2 Fingers),640,27,59,33,2,1240,49,high-protein,curated,no
+Raising Cane's,Texas Toast (1 slice),150,3,16,8,1,210,49,low-calorie low-carb,curated,no
+Raising Cane's,Chicken Finger Sandwich,680,34,52,36,2,1510,47,high-protein,curated,no
+Raising Cane's,Coleslaw (Regular),200,1,12,17,2,250,39,low-calorie low-carb,curated,no
+Raising Cane's,Cane's Sauce,190,0,4,19,0,280,29,low-calorie low-carb,curated,no
+In-N-Out Burger,French Fries,395,7,54,18,2,245,54,low-calorie,curated,no
+In-N-Out Burger,Hamburger,390,16,39,19,3,650,53,low-calorie,curated,no
+In-N-Out Burger,Protein Style Burger (Lettuce Wrap),240,13,11,17,3,370,53,low-calorie low-carb,curated,no
+In-N-Out Burger,Grilled Cheese,380,16,39,18,3,720,52,low-calorie,curated,no
+In-N-Out Burger,Chocolate Shake,590,9,83,29,0,350,51,,curated,no
+In-N-Out Burger,Vanilla Shake,580,9,78,31,0,350,50,,curated,no
+In-N-Out Burger,Cheeseburger,480,22,39,27,3,1000,48,glp1-friendly,curated,no
+In-N-Out Burger,Double-Double,670,37,39,41,3,1440,48,high-protein,curated,no
+In-N-Out Burger,3x3 (Triple Meat Triple Cheese),860,53,39,56,3,1880,48,high-protein,curated,no
+In-N-Out Burger,Protein Style Double-Double,520,33,11,39,3,1160,46,high-protein low-carb glp1-friendly,curated,no
+In-N-Out Burger,Animal Style Fries,750,18,58,52,2,1050,45,,curated,no
+Whataburger,Garden Salad with Grilled Chicken,230,28,9,9,3,640,66,high-protein low-calorie low-carb glp1-friendly,curated,no
+Whataburger,Apple & Cranberry Chicken Salad,400,30,28,19,4,820,59,high-protein low-calorie glp1-friendly,curated,no
+Whataburger,Grilled Chicken Sandwich,430,33,44,13,3,1110,55,high-protein glp1-friendly,curated,no
+Whataburger,Medium French Fries,400,5,48,22,4,320,52,low-calorie,curated,no
+Whataburger,Chocolate Chunk Cookie,230,3,31,11,1,190,52,low-calorie,curated,no
+Whataburger,Whataburger Jr.,310,16,28,15,1,640,51,low-calorie,curated,no
+Whataburger,Double Meat Whataburger,870,47,52,51,2,1520,51,high-protein,curated,no
+Whataburger,Patty Melt,710,35,52,38,2,1400,50,high-protein,curated,no
+Whataburger,Whataburger,590,27,52,30,2,1190,49,high-protein,curated,no
+Whataburger,Honey BBQ Chicken Strip Sandwich,710,34,70,33,3,1640,48,high-protein,curated,no
+Whataburger,Breakfast on a Bun (Egg & Cheese),370,16,29,22,1,900,42,low-calorie,curated,no
+Jack in the Box,Grilled Chicken Salad,250,27,12,11,3,710,61,high-protein low-calorie low-carb glp1-friendly,curated,no
+Jack in the Box,Chicken Fajita Pita,310,24,30,11,3,870,54,low-calorie glp1-friendly,curated,no
+Jack in the Box,2 Tacos,340,12,30,18,4,540,53,low-calorie,curated,no
+Jack in the Box,Jumbo Jack,520,22,42,31,2,830,50,,curated,no
+Jack in the Box,Jumbo Jack with Cheese,600,25,43,37,2,1040,48,high-protein,curated,no
+Jack in the Box,Jr. Bacon Cheeseburger,400,19,29,23,1,790,48,low-calorie,curated,no
+Jack in the Box,Ultimate Cheeseburger,900,46,43,60,2,1590,48,high-protein,curated,no
+Jack in the Box,Breakfast Jack,310,16,30,14,1,760,48,low-calorie,curated,no
+Jack in the Box,Sourdough Jack,700,30,39,47,2,1160,47,high-protein,curated,no
+Jack in the Box,Chicken Nuggets (10 pc),460,22,28,28,2,960,46,,curated,no
+Jack in the Box,Egg Roll (3 pc),400,12,42,21,4,960,43,low-calorie,curated,no
+Jack in the Box,Medium Curly Fries,400,6,48,22,4,860,41,low-calorie,curated,no
+Sonic Drive-In,Grilled Chicken Sandwich,440,31,38,17,3,1090,55,high-protein glp1-friendly,curated,no
+Sonic Drive-In,Jr. Burger,330,15,28,17,1,490,54,low-calorie,curated,no
+Sonic Drive-In,Oreo Blast (Regular),720,11,97,32,1,410,53,,curated,no
+Sonic Drive-In,Medium French Fries,350,4,42,19,3,380,50,low-calorie,curated,no
+Sonic Drive-In,Medium Cherry Limeade,170,0,45,0,0,50,50,low-calorie,curated,no
+Sonic Drive-In,Sonic Cheeseburger,630,28,43,38,2,1070,49,high-protein,curated,no
+Sonic Drive-In,Classic Chicken Strips (3 pc),370,25,20,21,1,880,49,high-protein low-calorie low-carb,curated,no
+Sonic Drive-In,SuperSONIC Bacon Double Cheeseburger,1060,50,48,73,2,1810,47,high-protein,curated,no
+Sonic Drive-In,Wacky Pack Grilled Cheese,380,13,37,21,1,830,43,low-calorie,curated,no
+Sonic Drive-In,Medium Tots,360,3,38,22,3,590,42,low-calorie,curated,no
+Sonic Drive-In,All-American Hot Dog,470,15,36,30,1,1050,40,,curated,no
+Arby's,Honest Kids® Apple Juice Drink,45,1,12,0,3,0,76,low-calorie low-carb,official,yes
+Arby's,Shamrock Farms® Lowfat White Milk,90,7,10,2,0,105,68,low-calorie low-carb,official,yes
+Arby's,1% Lowfat Milk,110,8,12,2.5,0,110,68,low-calorie low-carb,official,yes
+Arby's,Steak Nuggets (9),240,36,3,10,2,780,67,high-protein low-calorie low-carb,official,yes
+Arby's,Steak Nuggets (5),140,20,2,5,1,440,66,low-calorie low-carb,official,yes
+Arby's,1% Lowfat Chocolate Milk,140,8,22,2.5,1,130,66,low-calorie,official,yes
+Arby's,Tree Top® Applesauce,45,0,13,0,2,0,63,low-calorie low-carb,official,yes
+Arby's,Shamrock Farms® Lowfat Chocolate Milk,150,7,26,2.5,1,170,62,low-calorie,official,yes
+Arby's,Vanilla Shake - Large,870,23,129,29,1,560,57,,official,yes
+Arby's,Jamocha Shake - Small,540,12,88,16,1,320,56,,official,yes
+Arby's,Jamocha Shake - Medium,700,15,116,20,1,420,56,,official,yes
+Arby's,Jamocha Shake - Large,980,22,161,28,1,600,56,,official,yes
+Arby's,Chocolate Shake - Small,540,12,86,17,1,320,56,,official,yes
+Arby's,Chocolate Shake - Medium,700,16,113,21,1,420,56,,official,yes
+Arby's,Chocolate Shake - Large,970,22,158,29,2,590,56,,official,yes
+Arby's,Vanilla Shake - Small,480,12,70,17,0,300,56,,official,yes
+Arby's,Vanilla Shake - Medium,620,16,93,21,0,400,56,,official,yes
+Arby's,Roast Turkey Farmhouse Salad,230,24,10,10,3,760,56,low-calorie low-carb glp1-friendly,curated,no
+Arby's,Simply Orange® Juice,160,2,33,0,1,0,55,low-calorie,official,yes
+Arby's,"4"" Sesame Seed Bun",210,7,36,3.5,2,340,55,low-calorie,official,yes
+Arby's,Cherry Turnover,390,4,65,13,2,200,54,low-calorie,official,yes
+Arby's,French Toast Sticks,590,8,82,25,3,540,54,,official,yes
+Arby's,Shirley 'n Cream - Small,170,2,38,1.5,0,65,53,low-calorie,official,yes
+Arby's,Apple Turnover,430,4,65,18,2,210,53,,official,yes
+Arby's,Shirley 'n Cream - Medium,210,2,49,1.5,0,75,52,low-calorie,official,yes
+Arby's,Shirley 'n Cream - Large,300,2,71,1.5,0,105,52,low-calorie,official,yes
+Arby's,Crinkle Fries - XL,630,8,81,31,7,750,52,high-fiber,official,yes
+Arby's,Barq's® Root Beer - Small,130,0,35,0,1,60,52,low-calorie,official,yes
+Arby's,Coca-Cola® - Small,120,0,34,0,1,35,52,low-calorie,official,yes
+Arby's,Fanta® Orange - Small,130,0,35,0,1,35,52,low-calorie,official,yes
+Arby's,Hi-C® Flashin' Fruit Punch® - Small,130,0,35,0,1,45,52,low-calorie,official,yes
+Arby's,Mello Yello® - Small,140,0,38,0,1,45,52,low-calorie,official,yes
+Arby's,Sprite® - Small,120,0,33,0,1,60,52,low-calorie,official,yes
+Arby's,Barq's® Root Beer - Medium,180,0,50,0,1,85,52,low-calorie,official,yes
+Arby's,Coca-Cola® - Medium,180,0,48,0,1,50,52,low-calorie,official,yes
+Arby's,Fanta® Orange - Medium,180,0,49,0,1,45,52,low-calorie,official,yes
+Arby's,Hi-C® Flashin' Fruit Punch® - Medium,180,0,50,0,1,60,52,low-calorie,official,yes
+Arby's,Sprite® - Medium,170,0,46,0,1,90,52,low-calorie,official,yes
+Arby's,Classic Roast Beef,360,23,37,14,2,970,51,low-calorie,official,yes
+Arby's,Chicken Tenders (2),160,13,7,9,1,420,51,low-calorie low-carb,official,yes
+Arby's,Barq's® Root Beer - Large,270,0,74,0,1,125,51,low-calorie,official,yes
+Arby's,Coca-Cola® - Large,260,0,71,0,1,75,51,low-calorie,official,yes
+Arby's,Fanta® Orange - Large,270,0,73,0,1,70,51,low-calorie,official,yes
+Arby's,Hi-C® Flashin' Fruit Punch® - Large,270,0,73,0,1,90,51,low-calorie,official,yes
+Arby's,Mello Yello® - Large,290,0,80,0,1,95,51,low-calorie,official,yes
+Arby's,Sprite® - Large,250,0,68,0,1,130,51,low-calorie,official,yes
+Arby's,Barq's® Root Beer - XL,360,0,98,0,1,170,51,low-calorie,official,yes
+Arby's,Coca-Cola® - XL,350,0,94,0,1,95,51,low-calorie,official,yes
+Arby's,Fanta® Orange - XL,360,0,97,0,1,90,51,low-calorie,official,yes
+Arby's,Hi-C® Flashin' Fruit Punch® - XL,360,0,97,0,1,120,51,low-calorie,official,yes
+Arby's,Mello Yello® - XL,380,0,106,0,1,125,51,low-calorie,official,yes
+Arby's,Sprite® - XL,250,0,68,0,1,130,51,low-calorie,official,yes
+Arby's,Cheddar Cheese (Mild Slice)- 1 slice,80,5,0,6,0,120,51,low-calorie low-carb,official,yes
+Arby's,Chicken Cheesesteak Deluxe,670,50,60,27,6,2050,50,high-protein high-fiber,official,yes
+Arby's,Classic Shirley Temple - Small,120,0,31,0,0,40,50,low-calorie,official,yes
+Arby's,Classic Shirley Temple - Medium,170,0,42,0,0,50,50,low-calorie,official,yes
+Arby's,Classic Shirley Temple - Large,250,0,64,0,0,80,50,low-calorie,official,yes
+Arby's,Classic Shirley Temple - XL,330,0,84,0,0,110,50,low-calorie,official,yes
+Arby's,Bronco Berry Sauce®,60,0,15,0,0,25,50,low-calorie low-carb,official,yes
+Arby's,Nestle® Pure Life® Bottled Water,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Arby's,Strawberry Lemonade - Small,140,0,36,0,0,10,50,low-calorie,official,yes
+Arby's,Classic Lemonade - Small,110,0,29,0,0,10,50,low-calorie,official,yes
+Arby's,Minute Maid Zero Sugar Lemonade® - Small,5,0,2,0,1,35,50,low-calorie low-carb,official,yes
+Arby's,POWERADE® Mountain Berry Blast® - Small,70,0,19,0,1,100,50,low-calorie low-carb,official,yes
+Arby's,Dr Pepper® - Small,130,0,34,0,0,40,50,low-calorie,official,yes
+Arby's,Brewed Sweet Tea - Small,60,0,14,0,0,0,50,low-calorie low-carb,official,yes
+Arby's,Strawberry Lemonade - Medium,190,0,49,0,0,10,50,low-calorie,official,yes
+Arby's,Classic Lemonade - Medium,150,0,38,0,0,10,50,low-calorie,official,yes
+Arby's,Dr Pepper® - Medium,180,0,49,0,0,55,50,low-calorie,official,yes
+Arby's,Brewed Sweet Tea - Medium,70,0,19,0,0,0,50,low-calorie low-carb,official,yes
+Arby's,Strawberry Lemonade - Large,300,0,77,0,0,15,50,low-calorie,official,yes
+Arby's,Classic Lemonade - Large,400,0,103,0,0,25,50,low-calorie,official,yes
+Arby's,Dr Pepper® - Large,260,0,72,0,0,80,50,low-calorie,official,yes
+Arby's,Brewed Sweet Tea - Large,120,0,32,0,0,0,50,low-calorie,official,yes
+Arby's,Brewed Unsweet Tea - Large,5,0,1,0,0,0,50,low-calorie low-carb,official,yes
+Arby's,Strawberry Lemonade - XL,400,0,103,0,0,25,50,low-calorie,official,yes
+Arby's,Classic Lemonade - XL,320,0,84,0,0,25,50,low-calorie,official,yes
+Arby's,Dr Pepper® - XL,350,0,95,0,0,105,50,low-calorie,official,yes
+Arby's,Brewed Sweet Tea - XL,170,0,42,0,0,0,50,low-calorie,official,yes
+Arby's,Brewed Unsweet Tea - XL,5,0,2,0,0,0,50,low-calorie low-carb,official,yes
+Arby's,Tomato- 2 slices,5,0,2,0,0,0,50,low-calorie low-carb,official,yes
+Arby's,Red Onion- 2 slices,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Arby's,Ham & Swiss Sandwich,730,37,81,29,5,1760,50,high-protein high-fiber,official,yes
+Arby's,Chicken Cheesesteak,660,49,58,27,5,2040,49,high-protein high-fiber,official,yes
+Arby's,Crinkle Fries - Medium,390,5,49,19,0,460,49,low-calorie,official,yes
+Arby's,Crinkle Fries - Large,530,7,68,26,0,630,49,,official,yes
+Arby's,Crinkle Fries - Small,250,3,32,12,0,300,49,low-calorie,official,yes
+Arby's,POWERADE® Mountain Berry Blast® - Medium,100,0,27,0,1,140,49,low-calorie,official,yes
+Arby's,Super Roast Beef,440,23,43,19,3,1080,49,glp1-friendly,official,yes
+Arby's,Spicy Chicken Cheesesteak Deluxe,770,50,62,37,6,2160,48,high-protein high-fiber,official,yes
+Arby's,Roast Beef Slider,180,11,18,7,1,520,48,low-calorie low-carb,official,yes
+Arby's,POWERADE® Mountain Berry Blast® - Large,150,0,40,0,1,210,48,low-calorie,official,yes
+Arby's,POWERADE® Mountain Berry Blast® - XL,200,0,53,0,1,270,48,low-calorie,official,yes
+Arby's,Roast Turkey & Swiss Wrap,530,34,45,23,4,1530,48,high-protein glp1-friendly,curated,no
+Arby's,Chicken Cheesesteak Deluxe Half Pound,1050,88,67,50,8,3580,47,high-protein high-fiber,official,yes
+Arby's,Spicy Chicken Cheesesteak,760,49,60,37,5,2150,47,high-protein high-fiber,official,yes
+Arby's,"Ham, Egg & Cheese Sourdough",460,26,47,18,2,1290,47,high-protein,official,yes
+Arby's,Arby's Melt,330,18,39,12,2,940,47,low-calorie,official,yes
+Arby's,Chicken Cheesesteak Half Pound,1040,88,65,50,7,3570,46,high-protein high-fiber,official,yes
+Arby's,Peach Cobbler Roll (2),350,4,46,16,2,570,46,low-calorie,official,yes
+Arby's,Double Roast Beef,510,38,38,24,2,1610,46,high-protein,official,yes
+Arby's,Crispy Chicken,530,24,59,22,4,1410,46,glp1-friendly,official,yes
+Arby's,Chicken Bacon Swiss,650,35,61,30,4,1760,46,high-protein,official,yes
+Arby's,Chicken Cordon Bleu,650,35,59,30,4,1790,46,high-protein,official,yes
+Arby's,Chicken Slider,230,11,25,9,1,620,46,low-calorie,official,yes
+Arby's,Spicy Chicken Cheesesteak Deluxe Half Pound,1260,89,71,71,8,3810,45,high-protein high-fiber,official,yes
+Arby's,Peach Cobbler Roll (1),170,2,23,8,1,290,45,low-calorie,official,yes
+Arby's,"Bacon, Egg & Cheese Sourdough",470,23,46,22,2,1260,45,,official,yes
+Arby's,Roast Beef Gyro,540,24,48,29,3,1300,45,glp1-friendly,official,yes
+Arby's,Classic Crispy Chicken Sandwich,530,23,50,26,2,1260,45,,curated,no
+Arby's,Spicy Chicken Cheesesteak Half Pound,1250,88,69,71,7,3800,44,high-protein high-fiber,official,yes
+Arby's,Steak 'n Potato Bowl,770,26,50,47,6,1640,44,high-protein high-fiber,official,yes
+Arby's,Classic Beef 'n Cheddar,450,23,45,20,2,1280,44,,official,yes
+Arby's,Half Pound Roast Beef,610,48,38,30,2,2040,44,high-protein,official,yes
+Arby's,Greek Gyro,700,23,55,44,4,1370,44,,official,yes
+Arby's,Turkey Ranch & Bacon Sandwich,800,46,79,34,5,2480,44,high-protein high-fiber,official,yes
+Arby's,"Ham, Egg & Cheese Croissant",410,21,30,23,1,1040,44,,official,yes
+Arby's,Ham & Swiss Croissant,340,17,29,17,1,910,44,low-calorie,official,yes
+Arby's,Bacon & Cheese Croissant,330,14,27,19,1,740,44,low-calorie,official,yes
+Arby's,ArbyQ,420,18,65,10,3,1220,44,,official,yes
+Arby's,Deep Fried Turkey Gobbler,690,36,74,28,4,2130,43,high-protein,official,yes
+Arby's,Steak 'n Mac Bowl,680,37,47,38,3,1880,43,high-protein,official,yes
+Arby's,Angus Cheesesteak Deluxe,700,39,64,34,5,2120,43,high-protein high-fiber,official,yes
+Arby's,Ham & Swiss Melt,380,26,40,13,2,1370,43,high-protein low-calorie,official,yes
+Arby's,Potato Cakes (3),370,3,35,21,4,650,43,low-calorie,official,yes
+Arby's,Potato Cakes (4),490,4,46,28,5,860,43,high-fiber,official,yes
+Arby's,Potato Cakes (5),620,5,58,35,6,1080,43,high-fiber,official,yes
+Arby's,Potato Cakes (2),250,2,23,14,2,430,43,low-calorie,official,yes
+Arby's,Deep Fried Turkey Club,650,40,46,35,4,2030,42,high-protein,official,yes
+Arby's,Angus Cheesesteak,690,38,61,34,4,2110,42,high-protein,official,yes
+Arby's,Spicy Angus Cheesesteak Deluxe,810,39,66,44,5,2240,42,high-protein high-fiber,official,yes
+Arby's,Chicken Tenders (3),370,23,28,18,2,1190,42,low-calorie,official,yes
+Arby's,Chicken Tenders (5),610,39,47,30,3,1990,42,high-protein,official,yes
+Arby's,"Bacon, Egg & Cheese Croissant",430,18,29,26,1,1010,42,,official,yes
+Arby's,"Sausage, Egg & Cheese Sourdough",630,24,47,38,2,1450,42,,official,yes
+Arby's,Smokehouse Brisket,600,36,44,30,3,1870,42,high-protein glp1-friendly,curated,no
+Arby's,Spicy Angus Cheesesteak,800,39,64,44,4,2230,41,high-protein,official,yes
+Arby's,Ham Slider,170,11,19,6,0,600,41,low-calorie low-carb,official,yes
+Arby's,Ranch Chicken Wrap,400,16,32,23,1,1000,41,low-calorie,official,yes
+Arby's,Double Beef 'n Cheddar,630,39,48,32,2,2100,40,high-protein,official,yes
+Arby's,Curly Fries - Medium,410,5,49,22,5,940,40,high-fiber,official,yes
+Arby's,Curly Fries - Large,550,6,65,29,6,1250,40,high-fiber,official,yes
+Arby's,Curly Fries - XL,600,7,71,32,7,1360,40,high-fiber,official,yes
+Arby's,Honey Mustard Chicken Wrap,380,15,34,21,1,990,40,low-calorie,official,yes
+Arby's,Curly Fries - Small,250,3,29,13,3,570,40,low-calorie,official,yes
+Arby's,Sausage & Cheese Croissant,490,15,28,35,1,940,40,,official,yes
+Arby's,Half Pound Beef 'n Cheddar,740,49,48,39,2,2530,39,high-protein,official,yes
+Arby's,Jalapeno Bites® (8),470,8,50,27,3,1060,39,,official,yes
+Arby's,Angus Cheesesteak Half Pound,1110,66,72,63,5,3720,38,high-protein high-fiber,official,yes
+Arby's,Reuben,680,37,62,31,4,2420,38,high-protein,official,yes
+Arby's,Jalapeno Bites® (5),290,5,31,17,2,660,38,low-calorie,official,yes
+Arby's,"Sausage, Egg & Cheese Croissant",580,19,30,43,1,1200,38,,official,yes
+Arby's,Half Pound French Dip & Swiss,610,40,51,26,2,2320,38,high-protein,curated,no
+Arby's,Spicy Angus Cheesesteak Half Pound,1320,67,77,84,5,3950,37,high-protein high-fiber,official,yes
+Arby's,White Cheddar Mac 'n Cheese,470,17,40,27,1,1310,37,,official,yes
+Arby's,Mozzarella Sticks (4),440,19,37,23,2,1410,36,,official,yes
+Arby's,Mozzarella Sticks (6),650,29,56,35,3,2110,36,high-protein,official,yes
+Arby's,Minute Maid Zero Sugar Lemonade® - Medium,10,0,2,0,1,55,35,low-calorie low-carb,official,yes
+Arby's,"Ham, Egg & Cheese Wrap",400,20,31,21,1,1390,35,low-calorie,official,yes
+Arby's,Mozzarella Sticks (2),240,10,23,12,2,870,34,low-calorie,official,yes
+Arby's,Buffalo Chicken Slider,260,10,26,12,1,910,34,low-calorie,official,yes
+Arby's,Chicken Biscuit,390,13,44,18,2,1330,34,low-calorie,official,yes
+Arby's,"Bacon, Egg & Cheese Wrap",410,18,29,24,1,1330,34,,official,yes
+Arby's,"Sausage, Egg & Cheese Wrap",550,17,30,39,1,1420,34,,official,yes
+Arby's,Buffalo Chicken,530,24,59,22,4,2100,33,glp1-friendly,official,yes
+Arby's,Bacon- 3 half strips,70,5,1,5,0,250,33,low-calorie low-carb,official,yes
+Arby's,Crispy Onions- 0.5 oz,70,1,6,5,0,150,33,low-calorie low-carb,official,yes
+Arby's,Ranch Dipping Sauce,100,1,1,10,0,135,32,low-calorie low-carb,official,yes
+Arby's,Red Ranch Sauce- 0.5 oz,70,0,5,6,0,105,32,low-calorie low-carb,official,yes
+Arby's,Honey Mustard Dipping Sauce,130,0,5,13,0,160,31,low-calorie low-carb,official,yes
+Arby's,Bacon Biscuit,340,10,36,17,1,1180,31,low-calorie,official,yes
+Arby's,Sausage Biscuit,500,12,36,33,1,1450,30,,official,yes
+Arby's,"Ham, Egg & Cheese Biscuit",460,21,38,24,1,1750,30,,official,yes
+Arby's,Classic French Dip & Swiss/Au Jus,530,34,50,21,2,2540,29,high-protein,official,yes
+Arby's,"Sausage, Egg & Cheese Biscuit",630,19,39,44,1,1910,29,,official,yes
+Arby's,"Bacon, Egg & Cheese Biscuit",470,18,37,28,1,1720,28,,official,yes
+Arby's,Ham Biscuit,340,13,37,16,1,1420,26,low-calorie,official,yes
+Arby's,Sausage Gravy Biscuit-Double,960,18,95,56,3,3490,24,,official,yes
+Arby's,Horsey Sauce®,60,0,3,5,0,150,23,low-calorie low-carb,official,yes
+Arby's,Sausage Gravy Biscuit,480,9,48,28,1,1770,23,,official,yes
+Arby's,BBQ Dipping Sauce,70,0,16,0,0,290,19,low-calorie low-carb,official,yes
+Arby's,Barbeque Dipping Sauce,70,0,16,0,0,290,19,low-calorie low-carb,official,yes
+Arby's,Processed Swiss- 1 slice,40,3,0,3,0,200,19,low-calorie low-carb,official,yes
+Arby's,Horsey Ranch Dipping Sauce,120,0,1,13,0,280,18,low-calorie low-carb,official,yes
+Arby's,Coca-Cola® Zero Sugar - Small,0,0,0,0,1,35,10,low-calorie low-carb,official,yes
+Arby's,Minute Maid Zero Sugar Lemonade® - Large,10,0,4,0,1,80,10,low-calorie low-carb,official,yes
+Arby's,Minute Maid Zero Sugar Lemonade® - XL,15,0,5,0,1,105,10,low-calorie low-carb,official,yes
+Arby's,Coffee - 12 oz,0,0,0,0,0,5,10,low-calorie low-carb,official,yes
+Arby's,Marinara Sauce,20,1,4,0,1,170,2,low-calorie low-carb,official,yes
+Arby's,Arby's Sauce®,15,0,3,0,0,180,0,low-calorie low-carb,official,yes
+Arby's,Buffalo Dipping Sauce,10,0,2,1,0,720,0,low-calorie low-carb,official,yes
+Arby's,Ketchup,10,0,3,0,0,85,0,low-calorie low-carb,official,yes
+Arby's,Cheddar Cheese Sauce,50,1,4,3.5,0,370,0,low-calorie low-carb,official,yes
+Arby's,Diet Coke® - Small,0,0,0,0,1,40,0,low-calorie low-carb,official,yes
+Arby's,Diet Dr Pepper® - Small,0,0,0,0,0,65,0,low-calorie low-carb,official,yes
+Arby's,Coca-Cola® Zero Sugar - Medium,0,0,0,0,1,50,0,low-calorie low-carb,official,yes
+Arby's,Diet Coke® - Medium,0,0,0,0,1,60,0,low-calorie low-carb,official,yes
+Arby's,Diet Dr Pepper® - Medium,0,0,0,0,0,90,0,low-calorie low-carb,official,yes
+Arby's,Coca-Cola® Zero Sugar - Large,0,0,0,0,1,75,0,low-calorie low-carb,official,yes
+Arby's,Diet Dr Pepper® - Large,0,0,0,0,0,130,0,low-calorie low-carb,official,yes
+Arby's,Coca-Cola® Zero Sugar - XL,0,0,0,0,1,100,0,low-calorie low-carb,official,yes
+Arby's,Diet Dr Pepper® - XL,0,0,0,0,0,170,0,low-calorie low-carb,official,yes
+Arby's,Cheddar Cheese Sauce- 0.75 oz,25,0,2,2,0,180,0,low-calorie low-carb,official,yes
+Carl's Jr,Side Salad (no dressing),50,3,5,3,2,60,69,low-calorie low-carb,curated,no
+Carl's Jr,Charbroiled BBQ Chicken Sandwich,380,34,44,7,3,1130,55,high-protein low-calorie glp1-friendly,curated,no
+Carl's Jr,Charbroiled Chicken Club Sandwich,530,38,42,23,3,1360,53,high-protein glp1-friendly,curated,no
+Carl's Jr,Famous Star with Cheese,590,27,52,32,3,1070,51,high-protein glp1-friendly,curated,no
+Carl's Jr,Natural-Cut French Fries (Medium),430,5,53,22,5,520,51,high-fiber,curated,no
+Carl's Jr,Chocolate Chip Cookie,350,4,49,17,1,290,51,low-calorie,curated,no
+Carl's Jr,Double Western Bacon Cheeseburger,1020,53,67,58,3,1920,50,high-protein,curated,no
+Carl's Jr,Breakfast Burger,830,43,53,49,3,1580,50,high-protein,curated,no
+Carl's Jr,Western Bacon Cheeseburger,740,33,67,37,3,1530,49,high-protein,curated,no
+Carl's Jr,Hand-Breaded Chicken Tenders (3 pc),340,22,21,19,1,830,48,low-calorie,curated,no
+Carl's Jr,CrissCut Fries (Medium),450,5,50,26,5,830,43,high-fiber,curated,no
+Wingstop,Large Fries,480,5,56,26,5,440,52,high-fiber,curated,no
+Wingstop,Classic Wings - Plain (8 pc),480,44,0,32,0,1200,50,high-protein low-carb,curated,no
+Wingstop,Chicken Sandwich,590,24,52,32,2,1350,44,,curated,no
+Wingstop,Boneless Wings - Plain (8 pc),560,36,36,30,2,1720,42,high-protein,curated,no
+Wingstop,Veggie Sticks with Ranch,230,2,10,20,2,360,36,low-calorie low-carb,curated,no
+Wingstop,Cajun Fried Corn,210,5,27,10,2,670,35,low-calorie,curated,no
+Wingstop,Boneless Wings - Garlic Parmesan (8 pc),690,36,38,42,2,2460,32,high-protein,curated,no
+Wingstop,Louisiana Rub Wings (8 pc),500,44,2,34,0,2240,29,high-protein low-carb,curated,no
+Wingstop,Classic Wings - Lemon Pepper (8 pc),520,44,2,36,0,2480,25,high-protein low-carb,curated,no
+Wingstop,Classic Wings - Atomic (8 pc),500,44,4,34,0,2900,16,high-protein low-carb,curated,no
+Zaxby's,Grilled House Zalad,390,36,18,18,4,880,62,high-protein low-calorie low-carb glp1-friendly,curated,no
+Zaxby's,Grilled Chicken Sandwich,430,36,37,14,2,1060,58,high-protein,curated,no
+Zaxby's,The Zensation Zalad,630,34,56,28,6,1280,55,high-protein high-fiber,curated,no
+Zaxby's,Crinkle Fries (Regular),350,4,44,18,3,200,52,low-calorie,curated,no
+Zaxby's,Texas Toast (1 slice),150,3,16,8,1,220,48,low-calorie low-carb,curated,no
+Zaxby's,Chicken Fingerz (5 pc),540,36,30,30,1,1370,47,high-protein,curated,no
+Zaxby's,Boneless Wings Meal,910,44,76,46,4,2180,46,high-protein,curated,no
+Zaxby's,Caesar Zalad (side),230,7,14,16,2,440,43,low-calorie low-carb,curated,no
+Zaxby's,Kickin' Chicken Sandwich,680,30,50,40,2,1680,42,high-protein,curated,no
+Zaxby's,Coleslaw (Regular),180,1,14,14,2,230,41,low-calorie low-carb,curated,no
+KFC,Grilled Chicken Breast,210,38,0,7,0,710,71,high-protein low-calorie low-carb,curated,no
+KFC,Corn on the Cob,70,2,13,2,2,0,66,low-calorie low-carb,curated,no
+KFC,Original Recipe Chicken Drumstick,130,14,3,7,0,380,54,low-calorie low-carb,curated,no
+KFC,Original Recipe Chicken Breast,390,39,11,21,0,1190,50,high-protein low-calorie low-carb,curated,no
+KFC,Extra Crispy Chicken Breast,530,35,18,35,1,1160,48,high-protein low-carb,curated,no
+KFC,Coleslaw (Individual),170,1,14,12,2,180,46,low-calorie low-carb,curated,no
+KFC,Kentucky Fried Chicken Sandwich,650,28,49,38,2,1640,41,high-protein,curated,no
+KFC,Chicken Pot Pie,720,26,58,41,4,1760,41,high-protein,curated,no
+KFC,Famous Bowl,740,26,78,35,5,2260,38,high-protein high-fiber,curated,no
+KFC,Biscuit,180,4,22,8,1,530,36,low-calorie,curated,no
+KFC,Mashed Potatoes with Gravy,130,2,18,5,1,520,26,low-calorie low-carb,curated,no
+KFC,Green Beans,25,1,4,0,2,290,0,low-calorie low-carb,curated,no
+Dairy Queen,Small Vanilla Cone,230,6,36,7,0,115,57,low-calorie,curated,no
+Dairy Queen,Grilled Chicken Sandwich,370,27,34,14,2,900,56,high-protein low-calorie,curated,no
+Dairy Queen,"Blizzard (Oreo, Medium)",780,14,107,33,1,520,54,,curated,no
+Dairy Queen,Original Cheeseburger,380,20,33,18,1,810,50,low-calorie,curated,no
+Dairy Queen,FlameThrower GrillBurger (1/2 lb),870,48,42,56,2,1530,50,high-protein,curated,no
+Dairy Queen,Grillburger with Cheese (1/4 lb),510,27,39,27,2,1090,49,high-protein,curated,no
+Dairy Queen,Crispy Chicken Salad,400,24,26,22,4,1020,48,low-calorie glp1-friendly,curated,no
+Dairy Queen,Dilly Bar,240,4,24,15,0,75,48,low-calorie,curated,no
+Dairy Queen,Medium Onion Rings,470,7,49,27,2,720,45,,curated,no
+Dairy Queen,4 pc Chicken Strip Basket,990,38,92,52,5,2310,44,high-protein high-fiber,curated,no
+Dairy Queen,Hot Dog,330,11,24,21,1,810,38,low-calorie,curated,no
+Culver's,Steamed Broccoli,40,3,7,0,3,40,91,low-calorie low-carb,official,yes
+Culver's,Bananas,50,1,12,0,3,0,73,low-calorie low-carb,official,yes
+Culver's,White Milk,110,8,13,2.5,0,130,66,low-calorie low-carb,official,yes
+Culver's,Milk,110,8,13,2.5,0,130,66,low-calorie low-carb,official,yes
+Culver's,Garden Side Salad,50,3,5,2.5,2,100,64,low-calorie low-carb,official,yes
+Culver's,"Wisconsin Swiss Melt, Single",480,27,41,24,4,560,62,high-protein glp1-friendly,official,yes
+Culver's,"Wisconsin Swiss Melt, Double",730,47,42,43,4,700,62,high-protein,official,yes
+Culver's,"Wisconsin Swiss Melt, Triple",980,67,43,62,4,840,62,high-protein,official,yes
+Culver's,Beef Pot Roast Sandwich,410,31,40,13,1,740,62,high-protein,official,yes
+Culver's,Mott's® Applesauce,50,0,12,0,2,10,62,low-calorie low-carb,official,yes
+Culver's,"ButterBurger®, Double",560,34,38,30,1,580,61,high-protein,official,yes
+Culver's,"ButterBurger®, Triple",730,48,38,43,1,680,61,high-protein,official,yes
+Culver's,"ButterBurger®, Single",390,20,38,17,1,480,60,low-calorie,official,yes
+Culver's,"Mushroom & Swiss ButterBurger®, Double",780,47,42,47,2,790,60,high-protein,official,yes
+Culver's,"Mushroom & Swiss ButterBurger®, Triple",1030,67,43,66,2,930,60,high-protein,official,yes
+Culver's,"Sourdough Melt, Single",490,26,42,25,3,600,60,high-protein glp1-friendly,official,yes
+Culver's,"Sourdough Melt, Double",740,45,42,44,3,840,60,high-protein,official,yes
+Culver's,"Sourdough Melt, Triple",990,64,42,64,3,1080,59,high-protein,official,yes
+Culver's,Chopped Steak Dinner*,560,33,24,36,2,550,59,high-protein,official,yes
+Culver's,Chocolate Milk,160,8,27,2.5,0,220,59,low-calorie,official,yes
+Culver's,Chicken Cashew Salad with Grilled Chicken,430,41,17,23,6,1080,59,high-protein high-fiber low-carb glp1-friendly,official,yes
+Culver's,Garden Fresco Salad with Grilled Chicken,330,39,19,12,5,1150,59,high-protein low-calorie high-fiber low-carb glp1-friendly,official,yes
+Culver's,Peaches,35,0,9,0,1,10,59,low-calorie low-carb,official,yes
+Culver's,"Mushroom & Swiss ButterBurger®, Single",530,27,41,28,2,650,58,high-protein,official,yes
+Culver's,Blueberries,40,0,10,0,1,0,58,low-calorie low-carb,official,yes
+Culver's,Brownie Pieces,100,1,18,4,2,60,58,low-calorie low-carb,official,yes
+Culver's,Raspberries,40,0,9,0,1,0,58,low-calorie low-carb,official,yes
+Culver's,North Atlantic Cod Dinner* - 3 Piece,760,42,51,42,3,1020,57,high-protein,official,yes
+Culver's,Pork Loin Sandwich,580,31,68,20,2,990,57,high-protein,official,yes
+Culver's,Strawberry Fields Salad with Grilled Chicken,370,35,12,20,7,1060,57,high-protein low-calorie high-fiber low-carb glp1-friendly,official,yes
+Culver's,North Atlantic Cod Dinner* - 2 Piece,550,29,41,30,2,750,56,high-protein,official,yes
+Culver's,"Chocolate, Waffle Cone, 1 Scoop",400,8,61,15,2,150,56,low-calorie,official,yes
+Culver's,Butterfinger® Pieces,140,3,20,6,1,75,56,low-calorie low-carb,official,yes
+Culver's,"ButterBurger® Cheese, Single",460,24,39,23,1,700,55,,official,yes
+Culver's,"ButterBurger® Cheese, Double",700,41,40,42,1,1020,55,high-protein,official,yes
+Culver's,"ButterBurger® Cheese, Triple",940,59,41,61,1,1340,55,high-protein,official,yes
+Culver's,North Atlantic Cod Dinner* - 1 Piece,350,16,31,18,1,490,55,low-calorie,official,yes
+Culver's,"Chocolate, Waffle Cone, 2 Scoop",660,13,93,28,3,240,55,,official,yes
+Culver's,"Chocolate, Waffle Cone, 3 Scoop",800,16,111,35,4,280,55,,official,yes
+Culver's,ButterBurger Deluxe (Double),680,41,37,40,2,1090,55,high-protein,curated,no
+Culver's,Beef Pot Roast Dinner*,500,32,45,20,1,1100,54,high-protein,official,yes
+Culver's,"Chocolate Cake Cone, 1 Scoop",310,6,41,14,1,105,54,low-calorie,official,yes
+Culver's,"Chocolate Cake Cone, 2 Scoop",570,11,73,27,2,190,54,,official,yes
+Culver's,"Chocolate, Dish, 1 Scoop",290,6,36,14,1,120,54,low-calorie,official,yes
+Culver's,"Vanilla, Waffle Cone, 1 Scoop",420,8,56,19,1,140,54,,official,yes
+Culver's,"Create Your Own Chocolate Custard Concrete Mixer®, Mini",340,7,43,17,2,150,54,low-calorie,official,yes
+Culver's,"Culver's® Root Beer Float, Small",440,6,65,19,2,150,54,,official,yes
+Culver's,"Culver's® Root Beer Float, Medium",490,6,79,19,2,180,54,,official,yes
+Culver's,"Culver's® Root Beer Float, Large",520,6,87,19,2,190,54,,official,yes
+Culver's,"Chocolate Malt, Small",780,13,106,35,4,290,54,,official,yes
+Culver's,"Chocolate Malt, Medium",980,17,129,46,5,360,54,high-fiber,official,yes
+Culver's,"Chocolate Shake, Small",750,12,100,35,4,270,54,,official,yes
+Culver's,"Concrete Mixer (Chocolate, 1 scoop)",520,11,66,24,1,290,54,,curated,no
+Culver's,Cranberry Bacon Bleu Salad with Grilled Chicken,390,46,18,16,5,1540,53,high-protein low-calorie high-fiber low-carb glp1-friendly,official,yes
+Culver's,"Chocolate Cake Cone, 3 Scoop",710,14,91,35,3,240,53,,official,yes
+Culver's,"Chocolate, Dish, 2 Scoop",550,11,68,27,2,180,53,,official,yes
+Culver's,"Chocolate, Dish, 3 Scoop",690,14,86,35,3,230,53,,official,yes
+Culver's,"Vanilla, Waffle Cone, 3 Scoop",860,16,100,45,6,260,53,high-fiber,official,yes
+Culver's,"Caramel Cashew Sundae, 1 Scoop",730,12,92,35,3,410,53,,official,yes
+Culver's,"Chocolate Malt, Large",1290,23,163,63,7,460,53,high-fiber,official,yes
+Culver's,"Chocolate Shake, Medium",920,16,117,45,5,320,53,high-fiber,official,yes
+Culver's,"Chocolate Shake, Large",1200,21,145,62,7,400,53,high-fiber,official,yes
+Culver's,Oreo® Cookies,90,1,14,3.5,0,80,53,low-calorie low-carb,official,yes
+Culver's,Reese's® Peanut Butter Cups,140,3,16,8,1,85,53,low-calorie low-carb,official,yes
+Culver's,"The Culver's® Deluxe, Triple",1060,59,43,72,1,1560,52,high-protein,official,yes
+Culver's,Grilled Chicken Sandwich,480,36,40,19,2,1340,52,high-protein,official,yes
+Culver's,North Atlantic Cod Sandwich,600,23,51,34,2,830,52,,official,yes
+Culver's,Harvest Veggie Burger,610,19,74,26,5,1030,52,high-fiber,official,yes
+Culver's,"Banana Split, 2 Scoop",1260,17,150,66,11,480,52,high-fiber,official,yes
+Culver's,"Banana Split, 3 Scoop",1420,20,166,76,12,520,52,high-fiber,official,yes
+Culver's,"Vanilla, Waffle Cone, 2 Scoop",710,13,85,36,1,220,52,,official,yes
+Culver's,"Caramel Cashew Sundae, 2 Scoop",1010,17,121,52,5,480,52,high-fiber,official,yes
+Culver's,"Caramel Cashew Sundae, 3 Scoop",1170,20,136,61,6,530,52,high-fiber,official,yes
+Culver's,"Vanilla Malt, Medium",800,16,86,45,4,260,52,,official,yes
+Culver's,"Vanilla Malt, Large",1120,22,121,63,5,370,52,high-fiber,official,yes
+Culver's,Chocolate Chip Cookie Dough,120,1,18,4.5,0,45,52,low-calorie low-carb,official,yes
+Culver's,Dove® Chocolate Pieces,120,1,13,7,2,0,52,low-calorie low-carb,official,yes
+Culver's,Hot Caramel,120,1,25,1.5,0,105,52,low-calorie,official,yes
+Culver's,Hot Fudge,120,1,21,4,0,95,52,low-calorie,official,yes
+Culver's,Snickers® Candy Bar Pieces,130,2,17,6,0,65,52,low-calorie low-carb,official,yes
+Culver's,"The Culver's® Deluxe, Double",820,41,42,53,1,1240,51,high-protein,official,yes
+Culver's,"Vanilla Cake Cone, 3 Scoop",770,14,80,45,5,220,51,high-fiber,official,yes
+Culver's,"Vanilla, Dish, 1 Scoop",310,6,31,19,2,85,51,low-calorie,official,yes
+Culver's,"Vanilla, Dish, 2 Scoop",600,11,60,35,4,160,51,,official,yes
+Culver's,"Vanilla, Dish, 3 Scoop",750,14,75,45,5,210,51,high-fiber,official,yes
+Culver's,"Turtle Sundae, 2 Scoop",1050,16,111,61,7,470,51,high-fiber,official,yes
+Culver's,"Turtle Sundae, 3 Scoop",1210,18,126,70,8,520,51,high-fiber,official,yes
+Culver's,"Create Your Own Vanilla Custard Concrete Mixer®, Mini",380,7,38,22,2,105,51,low-calorie,official,yes
+Culver's,"Create Your Own Vanilla Custard Concrete Mixer®, Small",630,11,63,37,4,170,51,,official,yes
+Culver's,"Create Your Own Vanilla Custard Concrete Mixer®, Medium",820,15,82,48,5,220,51,high-fiber,official,yes
+Culver's,"Create Your Own Vanilla Custard Concrete Mixer®, Large",940,17,94,56,6,260,51,high-fiber,official,yes
+Culver's,"Vanilla Malt, Small",600,12,63,35,3,190,51,,official,yes
+Culver's,"Vanilla Shake, Small",570,11,57,34,3,170,51,,official,yes
+Culver's,"Vanilla Shake, Medium",740,15,74,45,4,220,51,,official,yes
+Culver's,"Vanilla Shake, Large",1030,21,103,62,5,310,51,high-fiber,official,yes
+Culver's,Crinkle Cut Fries (Regular),330,3,39,18,3,220,51,low-calorie,curated,no
+Culver's,"The Culver's® Deluxe, Single",580,24,41,34,1,920,50,,official,yes
+Culver's,"The Culver's® Bacon Deluxe, Triple",1150,68,44,78,1,1940,50,high-protein,official,yes
+Culver's,Mott's® 100% Apple Juice,100,0,24,0,0,10,50,low-calorie,official,yes
+Culver's,Pretzel Bites with Cheese Sauce,440,15,53,19,2,810,50,,official,yes
+Culver's,Malt Vinegar,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Culver's,"Vanilla Cake Cone, 1 Scoop",330,6,36,19,0,95,50,low-calorie,official,yes
+Culver's,"Vanilla Cake Cone, 2 Scoop",620,11,65,35,0,170,50,,official,yes
+Culver's,"Turtle Sundae, 1 Scoop",770,10,82,44,5,400,50,high-fiber,official,yes
+Culver's,Candy Sprinkles,110,0,23,2,0,0,50,low-calorie,official,yes
+Culver's,Chocolate Syrup,90,0,21,0,0,45,50,low-calorie,official,yes
+Culver's,Eli's® Cheesecake Pieces,100,1,11,5,0,85,50,low-calorie low-carb,official,yes
+Culver's,Maraschino Cherry,10,0,2,0,0,0,50,low-calorie low-carb,official,yes
+Culver's,Marshmallow Creme,100,0,26,0,0,20,50,low-calorie,official,yes
+Culver's,Mint Syrup,100,0,25,0,0,105,50,low-calorie,official,yes
+Culver's,Root Beer Syrup,60,0,17,0,0,20,50,low-calorie low-carb,official,yes
+Culver's,Wild Cherries,60,0,16,0,0,45,50,low-calorie low-carb,official,yes
+Culver's,Bottled Water,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Culver's,"Coca-Cola®, Small",200,0,54,0,0,55,50,low-calorie,official,yes
+Culver's,"Coca-Cola®, Medium",270,0,74,0,0,75,50,low-calorie,official,yes
+Culver's,"Coca-Cola®, Large",390,0,107,0,0,105,50,low-calorie,official,yes
+Culver's,"Coffee, 8 fl. oz.",0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Culver's,"Culver's® Root Beer, Small",220,0,59,0,0,110,50,low-calorie,official,yes
+Culver's,"Culver's® Root Beer, Medium",300,0,81,0,0,150,50,low-calorie,official,yes
+Culver's,"Culver's® Root Beer, Large",430,0,118,0,0,220,50,,official,yes
+Culver's,"Dr Pepper®, Small",190,0,52,0,0,60,50,low-calorie,official,yes
+Culver's,"Dr Pepper®, Medium",260,0,72,0,0,85,50,low-calorie,official,yes
+Culver's,"Dr Pepper®, Large",380,0,104,0,0,120,50,low-calorie,official,yes
+Culver's,"Fanta® Orange, Small",210,0,53,0,0,55,50,low-calorie,official,yes
+Culver's,"Fanta® Orange, Medium",280,0,73,0,0,75,50,low-calorie,official,yes
+Culver's,"Fanta® Orange, Large",410,0,106,0,0,105,50,,official,yes
+Culver's,"Fresh Brewed Sweet Tea, Small",130,0,33,0,0,0,50,low-calorie,official,yes
+Culver's,"Fresh Brewed Sweet Tea, Medium",180,0,45,0,0,0,50,low-calorie,official,yes
+Culver's,"Fresh Brewed Sweet Tea, Large",260,0,66,0,0,0,50,low-calorie,official,yes
+Culver's,"Fresh Brewed Unsweetened Iced Tea, Small",0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Culver's,"Fresh Brewed Unsweetened Iced Tea, Medium",0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Culver's,"Fresh Brewed Unsweetened Iced Tea, Large",0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+Culver's,"Hi-C® Flashin Fruit Punch, Small",210,0,57,0,0,100,50,low-calorie,official,yes
+Culver's,"Hi-C® Flashin Fruit Punch, Medium",300,0,78,0,0,135,50,low-calorie,official,yes
+Culver's,"Hi-C® Flashin Fruit Punch, Large",430,0,113,0,0,200,50,,official,yes
+Culver's,"Mello Yello®, Small",220,0,58,0,0,65,50,low-calorie,official,yes
+Culver's,"Mello Yello®, Medium",300,0,80,0,0,95,50,low-calorie,official,yes
+Culver's,"Mello Yello®, Large",440,0,116,0,0,135,50,,official,yes
+Culver's,"Minute Maid® Lemonade, Small",180,0,48,0,0,130,50,low-calorie,official,yes
+Culver's,"Minute Maid® Lemonade, Medium",250,0,66,0,0,180,50,low-calorie,official,yes
+Culver's,"Minute Maid® Lemonade, Large",370,0,96,0,0,260,50,low-calorie,official,yes
+Culver's,Mott's® Apple Juice,100,0,24,0,0,10,50,low-calorie,official,yes
+Culver's,"Sprite®, Small",190,0,50,0,0,95,50,low-calorie,official,yes
+Culver's,"Sprite®, Medium",250,0,68,0,0,130,50,low-calorie,official,yes
+Culver's,"Sprite®, Large",370,0,99,0,0,190,50,low-calorie,official,yes
+Culver's,"The Culver's® Bacon Deluxe, Double",910,50,43,59,1,1620,49,high-protein,official,yes
+Culver's,"Chicken Tenders, Original - 2 Piece",260,19,21,11,1,780,49,low-calorie,official,yes
+Culver's,"Chicken Tenders, Original - 8 Piece",1040,78,83,45,5,3120,49,high-protein high-fiber,official,yes
+Culver's,Andes® Creme De Menthe Thins,120,1,12,7,1,10,49,low-calorie low-carb,official,yes
+Culver's,Reese's® Peanut Butter Sauce,210,7,7,18,2,170,49,low-calorie low-carb,official,yes
+Culver's,"The Culver's® Bacon Deluxe, Single",670,33,42,40,1,1300,48,high-protein,official,yes
+Culver's,Grilled Cheese,360,14,39,16,2,800,48,low-calorie,official,yes
+Culver's,Heath® Bar Pieces,150,1,17,9,1,95,48,low-calorie low-carb,official,yes
+Culver's,"Powerade® Mountain Berry Blast, Small",120,0,29,0,0,150,48,low-calorie,official,yes
+Culver's,"Crinkle Cut Fries, Small",220,3,32,9,2,410,47,low-calorie,official,yes
+Culver's,"Crinkle Cut Fries, Medium",350,4,50,14,4,650,47,low-calorie,official,yes
+Culver's,Cashews,160,4,8,13,1,110,47,low-calorie low-carb,official,yes
+Culver's,Eli's® Chocolate Cake Pieces,100,1,11,6,0,55,47,low-calorie low-carb,official,yes
+Culver's,"Powerade® Mountain Berry Blast, Medium",160,0,40,0,0,210,47,low-calorie,official,yes
+Culver's,"Powerade® Mountain Berry Blast, Large",230,0,59,0,0,300,47,low-calorie,official,yes
+Culver's,North Atlantic Cod Filet Sandwich,580,22,53,30,2,1140,47,,curated,no
+Culver's,Spicy Crispy Chicken Sandwich,680,32,65,33,3,1680,46,high-protein,official,yes
+Culver's,"Crinkle Cut Fries, Large",430,5,62,18,4,810,46,,official,yes
+Culver's,Crispy Chicken Sandwich,690,28,65,35,2,1590,45,high-protein,official,yes
+Culver's,Grilled Reuben Melt,660,37,43,38,4,1840,43,high-protein,official,yes
+Culver's,"Chicken Tenders, Buffalo - 2 Piece",270,20,20,12,2,1010,42,low-calorie low-carb,official,yes
+Culver's,Chili Cheddar Fries,610,14,70,31,6,1430,42,high-fiber,official,yes
+Culver's,Whipped Cream,15,0,1,1,0,0,42,low-calorie low-carb,official,yes
+Culver's,"Chicken Tenders, Buffalo - 8 Piece",1070,78,81,48,6,4030,41,high-protein high-fiber,official,yes
+Culver's,Butterfly Jumbo Shrimp Dinner* - 6 Piece,470,13,55,22,2,1180,41,,official,yes
+Culver's,"Coleslaw, Medium",200,1,15,16,2,240,41,low-calorie low-carb,official,yes
+Culver's,"Coleslaw, Large",600,3,45,48,6,720,41,high-fiber,official,yes
+Culver's,"Mashed Potatoes & Gravy, Medium",130,4,25,1.5,2,410,41,low-calorie,official,yes
+Culver's,Wisconsin Cheese Curds (Regular),510,22,36,30,0,1240,41,,curated,no
+Culver's,Butterfly Jumbo Shrimp Dinner* - 10 Piece,690,19,78,32,3,1820,40,,official,yes
+Culver's,Corn Dog,240,6,23,14,0,500,40,low-calorie,official,yes
+Culver's,Salted Caramel,120,1,25,1.5,0,260,40,low-calorie,official,yes
+Culver's,"Onion Rings, Medium",420,5,49,23,4,930,39,,official,yes
+Culver's,Pecan Halves,200,2,3,20,2,110,39,low-calorie low-carb,official,yes
+Culver's,"George's® Chili Supreme, Medium",430,22,33,23,7,1590,37,high-fiber glp1-friendly,official,yes
+Culver's,Ken's® Raspberry Vinaigrette,50,0,12,0,0,115,37,low-calorie low-carb,official,yes
+Culver's,Butterfly Jumbo Shrimp** - 6 Piece,320,9,35,16,1,960,35,low-calorie,official,yes
+Culver's,Butterfly Jumbo Shrimp** - 10 Piece,540,15,58,27,2,1600,35,,official,yes
+Culver's,"Wisconsin Cheese Curds, Medium",490,17,46,27,3,1520,35,,official,yes
+Culver's,"Wisconsin Cheese Curds, Large",980,34,91,54,5,3030,35,high-protein high-fiber,official,yes
+Culver's,Ken's® Country French,190,0,13,15,0,300,33,low-calorie low-carb,official,yes
+Culver's,Wisconsin Cheddar Cheese Sauce,130,6,3,11,0,350,32,low-calorie low-carb,official,yes
+Culver's,Tartar Sauce Cup,360,1,3,39,0,340,32,low-calorie low-carb,official,yes
+Culver's,"George's® Chili, Medium",310,18,31,13,6,1490,31,low-calorie high-fiber,official,yes
+Culver's,"Mashed Potatoes & Gravy, Large",410,11,73,8,5,1730,28,high-fiber,official,yes
+Culver's,Ken's® Boom Boom Sauce,310,1,5,32,0,490,28,low-calorie low-carb,official,yes
+Culver's,Honey Mustard Dressing,130,0,20,6,0,400,27,low-calorie low-carb,official,yes
+Culver's,Ken's® Blue Cheese Dressing,200,1,2,21,0,320,27,low-calorie low-carb,official,yes
+Culver's,"Potato with Bacon, Medium",270,10,33,11,2,1230,25,low-calorie,official,yes
+Culver's,Culver's® Signature Sauce,260,3,3,27,0,520,25,low-calorie low-carb,official,yes
+Culver's,"Wild and Brown Rice with Chicken, Medium",300,11,31,15,1,1310,24,low-calorie,official,yes
+Culver's,Sweet Baby Ray's® BBQ Sauce,110,1,28,0,1,450,24,low-calorie,official,yes
+Culver's,Buttermilk Ranch Dressing,180,1,2,19,0,380,22,low-calorie low-carb,official,yes
+Culver's,"Broccoli Cheese, Medium",250,11,22,13,1,1250,19,low-calorie,official,yes
+Culver's,"Boston Clam Chowder, Medium",290,13,32,12,1,1620,16,low-calorie,official,yes
+Culver's,Culver's® Vinaigrette,120,0,3,13,0,330,14,low-calorie low-carb,official,yes
+Culver's,"Vegetable Beef, Medium",190,9,27,4.5,2,1370,3,low-calorie,official,yes
+Culver's,Side of Dill Pickles,5,0,0,0,0,570,0,low-calorie low-carb,official,yes
+Culver's,"Chicken Noodle, Medium",130,7,20,2.5,1,1190,0,low-calorie low-carb,official,yes
+Culver's,"Stuffed Green Pepper with Beef, Medium",170,6,29,2.5,1,1260,0,low-calorie,official,yes
+Culver's,"Tomato Florentine, Medium",140,5,27,1.5,2,1370,0,low-calorie,official,yes
+Culver's,Cocktail Sauce,50,1,13,0,1,400,0,low-calorie low-carb,official,yes
+Culver's,Marinara Cup,40,1,9,0,1,370,0,low-calorie low-carb,official,yes
+Culver's,Dip & Squeeze Ketchup,30,0,8,0,0,250,0,low-calorie low-carb,official,yes
+Culver's,Frank's RedHot® Buffalo Sauce,5,0,1,0,0,390,0,low-calorie low-carb,official,yes
+Culver's,Hot Sauce,0,0,0,0,0,110,0,low-calorie low-carb,official,yes
+Culver's,Spicy Brown Mustard Packet,0,0,0,0,0,120,0,low-calorie low-carb,official,yes
+Culver's,Yellow Mustard Packet,0,0,0,0,0,65,0,low-calorie low-carb,official,yes
+Culver's,"Coca-Cola® Zero Sugar, Small",0,0,0,0,0,55,0,low-calorie low-carb,official,yes
+Culver's,"Coca-Cola® Zero Sugar, Medium",0,0,0,0,0,75,0,low-calorie low-carb,official,yes
+Culver's,"Coca-Cola® Zero Sugar, Large",0,0,0,0,0,105,0,low-calorie low-carb,official,yes
+Culver's,"Culver's® Diet Root Beer, Small",0,0,0,0,0,110,0,low-calorie low-carb,official,yes
+Culver's,"Culver's® Diet Root Beer, Medium",0,0,0,0,0,150,0,low-calorie low-carb,official,yes
+Culver's,"Culver's® Diet Root Beer, Large",0,0,0,0,0,220,0,low-calorie low-carb,official,yes
+Culver's,"Diet Dr Pepper®, Small",0,0,0,0,0,95,0,low-calorie low-carb,official,yes
+Culver's,"Diet Dr Pepper®, Medium",0,0,0,0,0,130,0,low-calorie low-carb,official,yes
+Culver's,"Diet Dr Pepper®, Large",0,0,0,0,0,190,0,low-calorie low-carb,official,yes
+Shake Shack,Crinkle Cut Fries,420,5,54,20,5,480,53,high-fiber,curated,no
+Shake Shack,Chocolate Shake,670,13,93,33,2,360,53,,curated,no
+Shake Shack,Vanilla Shake,610,11,80,31,0,310,51,,curated,no
+Shake Shack,Chicken Shack,580,29,47,30,2,1290,48,high-protein,curated,no
+Shake Shack,ShackBurger (Double),770,47,27,50,1,1640,47,high-protein,curated,no
+Shake Shack,Cheese Fries,590,12,56,35,5,1000,45,high-fiber,curated,no
+Shake Shack,ShackBurger (Single),520,28,26,33,1,1200,44,high-protein,curated,no
+Shake Shack,Veggie Shack,490,14,54,24,5,1150,44,high-fiber,curated,no
+Shake Shack,SmokeShack (Single),600,30,27,39,1,1540,40,high-protein,curated,no
+Shake Shack,Shack-cago Dog,360,13,30,21,1,1110,34,low-calorie,curated,no
+White Castle,Impossible Slider,210,12,18,11,2,380,55,low-calorie low-carb,curated,no
+White Castle,French Fries (Small),270,3,34,14,3,260,53,low-calorie,curated,no
+White Castle,Chicken Breast Slider,200,11,16,10,1,480,48,low-calorie low-carb,curated,no
+White Castle,Original Slider,140,7,14,7,1,360,46,low-calorie low-carb,curated,no
+White Castle,Fish Slider,200,8,20,10,1,440,46,low-calorie low-carb,curated,no
+White Castle,Cheese Slider,170,9,14,9,1,460,44,low-calorie low-carb,curated,no
+White Castle,6 Sack of Cheese Sliders,1020,54,84,54,6,2760,44,high-protein high-fiber,curated,no
+White Castle,Chicken Rings (6 pc),300,14,20,18,1,720,43,low-calorie low-carb,curated,no
+White Castle,Mozzarella Cheese Sticks (3 pc),260,10,24,14,1,650,42,low-calorie,curated,no
+White Castle,Bacon Cheese Slider,200,10,14,12,1,560,40,low-calorie low-carb,curated,no
+Checkers/Rally's,Banana Milkshake (Regular),570,10,82,23,0,310,54,,curated,no
+Checkers/Rally's,Big Buford,620,34,35,39,2,1120,50,high-protein,curated,no
+Checkers/Rally's,Baconzilla!,860,47,36,58,2,1620,48,high-protein,curated,no
+Checkers/Rally's,Checkerburger,320,15,26,18,1,670,47,low-calorie,curated,no
+Checkers/Rally's,Fry Lovers Burger,520,18,48,28,3,1040,46,,curated,no
+Checkers/Rally's,Classic Mother Cruncher Chicken Sandwich,540,22,45,30,2,1190,45,,curated,no
+Checkers/Rally's,Medium Famous Seasoned Fries,380,4,46,20,4,810,41,low-calorie,curated,no
+Checkers/Rally's,Spicy Chicken Sandwich,510,18,50,27,2,1350,40,,curated,no
+Checkers/Rally's,4 pc Boneless Wings,350,15,26,21,1,950,39,low-calorie,curated,no
+Checkers/Rally's,Medium Fully Loaded Fries,530,14,47,32,4,1370,37,,curated,no
+Del Taco,Grilled Chicken Taco (2 pc),300,20,26,12,3,720,55,low-calorie glp1-friendly,curated,no
+Del Taco,Bean & Cheese Burrito,420,17,54,14,9,1020,52,high-fiber,curated,no
+Del Taco,Del Taco (Regular),210,9,20,10,2,420,51,low-calorie low-carb,curated,no
+Del Taco,Crinkle Cut Fries (Medium),340,4,42,18,3,380,51,low-calorie,curated,no
+Del Taco,Churro Dipper,210,2,30,10,0,170,50,low-calorie,curated,no
+Del Taco,Epic Cali Steak & Guac Burrito,890,38,79,44,7,1960,48,high-protein high-fiber,curated,no
+Del Taco,The Del Taco,560,23,50,30,5,1160,48,high-fiber glp1-friendly,curated,no
+Del Taco,Chicken Cheddar Roller,260,14,24,12,1,680,47,low-calorie,curated,no
+Del Taco,Fresh Guacamole (side),70,1,4,6,3,140,44,low-calorie low-carb,curated,no
+Del Taco,Breakfast Toasted Wrap,330,15,25,19,1,760,44,low-calorie,curated,no
+Del Taco,Queso Loaded Fries,470,10,44,28,3,920,42,,curated,no
+Noodles & Company,Zucchini Pesto with Grilled Chicken (Regular),480,35,24,28,5,840,59,high-protein high-fiber glp1-friendly,curated,no
+Noodles & Company,Cauliflower Rigatoni Fresca (Regular),450,18,54,18,8,820,57,high-fiber,curated,no
+Noodles & Company,Penne Rosa with Grilled Chicken (Regular),710,43,73,26,5,1650,54,high-protein high-fiber,curated,no
+Noodles & Company,Med Salad with Grilled Chicken,370,31,20,19,4,980,54,high-protein low-calorie low-carb glp1-friendly,curated,no
+Noodles & Company,Chinese Chop Salad with Grilled Chicken,380,28,28,18,5,1040,53,high-protein low-calorie high-fiber glp1-friendly,curated,no
+Noodles & Company,Rice Crispy Treat,380,3,60,14,0,310,52,low-calorie,curated,no
+Noodles & Company,Japanese Pan Noodles (Regular),510,15,83,13,5,1100,49,high-fiber,curated,no
+Noodles & Company,Wisconsin Mac & Cheese (Regular),900,36,94,41,3,1780,49,high-protein,curated,no
+Noodles & Company,Spaghetti & Meatballs (Regular),840,36,98,32,6,2050,48,high-protein high-fiber,curated,no
+Noodles & Company,Pad Thai (Regular),590,17,78,23,4,1560,43,,curated,no
+Noodles & Company,Tomato Bisque Soup (Regular),360,7,32,24,2,1350,22,low-calorie,curated,no
+CAVA,Grilled Chicken Greens & Grains Bowl,540,40,38,24,7,920,64,high-protein high-fiber glp1-friendly,curated,no
+CAVA,Grilled Chicken Grain Bowl,630,42,52,28,8,1040,62,high-protein high-fiber,curated,no
+CAVA,Grilled Chicken Pita,520,38,48,18,5,1060,61,high-protein high-fiber glp1-friendly,curated,no
+CAVA,Harissa Lamb Grain Bowl,720,36,54,38,8,1180,56,high-protein high-fiber,curated,no
+CAVA,Greens + Grains Bowl (Veggie),450,14,48,22,9,780,54,high-fiber,curated,no
+CAVA,RightRice Bowl with Braised Lamb,610,30,46,34,6,1100,53,high-protein high-fiber,curated,no
+CAVA,Pita Chips,250,5,32,12,2,320,52,low-calorie,curated,no
+CAVA,Falafel Pita,580,18,64,28,10,1150,51,high-fiber,curated,no
+CAVA,Fresh Juice Lemonade,180,0,46,0,0,10,50,low-calorie,curated,no
+CAVA,Crazy Feta Dip,110,5,4,9,0,370,26,low-calorie low-carb,curated,no
+Waba Grill,WaBa Salad with Chicken,260,30,14,10,4,580,71,high-protein low-calorie low-carb glp1-friendly,curated,no
+Waba Grill,WaBa Salad with Steak,300,28,14,14,4,640,64,high-protein low-calorie low-carb glp1-friendly,curated,no
+Waba Grill,Chicken Bowl,570,36,68,14,3,920,61,high-protein glp1-friendly,curated,no
+Waba Grill,Chicken & Steak Combo Bowl,600,38,68,16,3,960,61,high-protein glp1-friendly,curated,no
+Waba Grill,Chicken Plate,710,36,86,22,4,1050,60,high-protein,curated,no
+Waba Grill,Salmon Bowl,590,32,68,18,3,870,60,high-protein glp1-friendly,curated,no
+Waba Grill,Chicken Rice Bowl (Kids),380,22,48,10,2,620,60,low-calorie,curated,no
+Waba Grill,Steak Bowl,620,34,68,20,3,980,59,high-protein,curated,no
+Waba Grill,Veggie Bowl (Brown Rice),430,12,72,10,8,640,58,high-fiber,curated,no
+Waba Grill,Dumplings (6 pc),320,12,34,14,1,720,46,low-calorie,curated,no
+Qdoba Mexican Eats,Grilled Chicken Protein Bowl (no rice),410,42,16,20,8,1080,62,high-protein high-fiber low-carb glp1-friendly,curated,no
+Qdoba Mexican Eats,Grilled Chicken Burrito Bowl,640,44,54,26,10,1420,59,high-protein high-fiber,curated,no
+Qdoba Mexican Eats,Grilled Steak Burrito,880,45,88,34,11,1870,55,high-protein high-fiber,curated,no
+Qdoba Mexican Eats,Street-Style Chicken Tacos (3),540,33,42,24,5,1180,55,high-protein high-fiber glp1-friendly,curated,no
+Qdoba Mexican Eats,Taco Salad with Chicken,710,40,48,38,12,1550,53,high-protein high-fiber,curated,no
+Qdoba Mexican Eats,Impossible Fajita Burrito,820,30,92,34,13,1960,49,high-protein high-fiber,curated,no
+Qdoba Mexican Eats,Chicken Quesadilla,850,48,54,48,3,2010,47,high-protein,curated,no
+Qdoba Mexican Eats,Mexican Street Corn,200,5,20,12,2,370,45,low-calorie low-carb,curated,no
+Qdoba Mexican Eats,Chips & Queso (Regular),640,14,60,38,3,1240,42,,curated,no
+Qdoba Mexican Eats,Chicken Loaded Tortilla Soup,340,22,24,18,5,1350,37,low-calorie high-fiber glp1-friendly,curated,no
+Qdoba Mexican Eats,Tortilla Soup (Bowl),250,14,22,12,4,1120,32,low-calorie,curated,no
+Firehouse Subs,Side Salad,90,4,8,5,3,120,63,low-calorie low-carb,curated,no
+Firehouse Subs,Chocolate Chip Brownie,410,4,58,18,2,220,53,,curated,no
+Firehouse Subs,Chicken Salad (Medium),490,24,48,22,2,1120,49,,curated,no
+Firehouse Subs,Veggie (Medium),430,18,50,18,4,1060,48,,curated,no
+Firehouse Subs,Hook & Ladder (Medium),530,30,51,22,3,1480,47,high-protein glp1-friendly,curated,no
+Firehouse Subs,Firehouse Hero (Medium),570,34,50,24,3,1760,45,high-protein glp1-friendly,curated,no
+Firehouse Subs,Turkey Bacon Ranch (Medium),540,32,48,24,2,1640,44,high-protein,curated,no
+Firehouse Subs,Chopped Brisket (Medium),680,36,55,34,3,1880,44,high-protein,curated,no
+Firehouse Subs,Meatball (Medium),710,30,62,36,5,1820,44,high-protein high-fiber,curated,no
+Firehouse Subs,Chili (Cup),210,14,18,10,5,840,41,low-calorie high-fiber low-carb,curated,no
+Firehouse Subs,Italian (Medium),620,30,52,32,3,1960,38,high-protein,curated,no
+Jersey Mike's,"#7 Turkey & Provolone (Regular, on wheat)",530,34,52,20,4,1420,52,high-protein glp1-friendly,curated,no
+Jersey Mike's,Chocolate Chip Cookie,350,4,48,16,1,250,52,low-calorie,curated,no
+Jersey Mike's,#6 Roast Beef & Provolone (Regular),540,32,52,22,3,1340,51,high-protein glp1-friendly,curated,no
+Jersey Mike's,#17 Mike's Famous Philly (Regular),610,36,50,28,3,1580,48,high-protein,curated,no
+Jersey Mike's,#14 The Veggie (Regular),520,22,56,22,5,1280,48,high-fiber glp1-friendly,curated,no
+Jersey Mike's,Chicken Caesar Wrap,580,36,40,28,3,1560,48,high-protein glp1-friendly,curated,no
+Jersey Mike's,#9 Club Sub with Mayo (Regular),640,36,52,30,3,1680,47,high-protein,curated,no
+Jersey Mike's,#56 Big Kahuna Chicken Cheese Steak (Regular),660,40,54,30,3,1820,47,high-protein,curated,no
+Jersey Mike's,Turkey & Provolone Sub in a Tub,280,30,8,14,2,1080,47,high-protein low-calorie low-carb,curated,no
+Jersey Mike's,#13 The Original Italian (Regular),680,30,54,38,3,2060,37,high-protein,curated,no
+Jimmy John's,#4 Turkey Tom (Regular),520,22,52,24,2,1140,48,,curated,no
+Jimmy John's,#1 The Pepe (Regular),680,26,54,38,2,1340,46,high-protein,curated,no
+Jimmy John's,#6 The Veggie (Regular),640,20,56,38,3,1120,46,,curated,no
+Jimmy John's,Jimmy Chips (Regular),160,2,15,10,1,210,46,low-calorie low-carb,curated,no
+Jimmy John's,#7 Spicy East (Regular),560,28,52,26,2,1480,45,high-protein,curated,no
+Jimmy John's,Unwich #12 Beach Club (Lettuce Wrap),330,30,6,22,2,1060,45,high-protein low-calorie low-carb,curated,no
+Jimmy John's,J.J.B.L.T. (Regular),690,20,52,44,2,1400,41,,curated,no
+Jimmy John's,#5 Vito (Regular),730,28,54,44,2,1820,40,high-protein,curated,no
+Jimmy John's,#9 Italian Night Club (Regular),860,38,58,52,3,2480,37,high-protein,curated,no
+Jimmy John's,Unwich Turkey Tom (Lettuce Wrap),200,16,4,14,1,860,30,low-calorie low-carb,curated,no
+Jimmy John's,Jumbo Kosher Dill Pickle,10,0,2,0,1,910,0,low-calorie low-carb,curated,no
+Jason's Deli,Fresh Fruit Cup,80,1,20,0,2,5,61,low-calorie low-carb,curated,no
+Jason's Deli,Nutty Mixed Up Salad,560,34,32,34,7,940,56,high-protein high-fiber glp1-friendly,curated,no
+Jason's Deli,Amy's Turkey-O (Whole),510,32,48,20,3,1340,51,high-protein glp1-friendly,curated,no
+Jason's Deli,Bird is the Word Sandwich,580,36,48,26,3,1460,50,high-protein glp1-friendly,curated,no
+Jason's Deli,Turkey Wrap,490,28,42,22,4,1280,49,high-protein glp1-friendly,curated,no
+Jason's Deli,The Big Chef Salad,380,30,14,24,4,1120,47,high-protein low-calorie low-carb glp1-friendly,curated,no
+Jason's Deli,Club Royale (Whole),790,44,52,44,4,2140,44,high-protein,curated,no
+Jason's Deli,Reuben the Great (Whole),940,42,60,58,4,2880,36,high-protein,curated,no
+Jason's Deli,Broccoli Cheese Soup (Cup),240,10,14,16,2,780,33,low-calorie low-carb,curated,no
+Jason's Deli,Organic Vegetable Soup (Cup),90,3,16,2,3,680,3,low-calorie low-carb,curated,no
+Blaze Pizza,S'more Dough,360,5,52,15,1,280,54,low-calorie,curated,no
+Blaze Pizza,Simple Pie Pizza (6 slices),840,36,108,28,5,1740,52,high-protein high-fiber,curated,no
+Blaze Pizza,Keto Crust Simple Pie (6 slices),620,42,28,38,14,1580,52,high-protein high-fiber,curated,no
+Blaze Pizza,Veg Out Pizza (6 slices),900,38,110,34,7,1960,51,high-protein high-fiber,curated,no
+Blaze Pizza,Chocolate Chip Cookie,320,4,44,16,1,260,51,low-calorie,curated,no
+Blaze Pizza,Art Lover Pizza (6 slices),920,40,108,36,5,2020,50,high-protein high-fiber,curated,no
+Blaze Pizza,Green Stripe Pizza (6 slices),880,44,90,36,6,2080,50,high-protein high-fiber,curated,no
+Blaze Pizza,Classic Salad,180,5,14,12,3,280,49,low-calorie low-carb,curated,no
+Blaze Pizza,Meat Eater Pizza (6 slices),1140,54,110,52,5,2880,46,high-protein high-fiber,curated,no
+Blaze Pizza,Caesar Salad,290,8,16,22,3,620,39,low-calorie low-carb,curated,no
+MOD Pizza,Lucy Sunshine Pizza (11-inch),840,42,98,30,5,1840,52,high-protein high-fiber,curated,no
+MOD Pizza,"Cauliflower Crust (11-inch, plain)",480,20,52,22,8,1040,52,high-fiber glp1-friendly,curated,no
+MOD Pizza,Cinnamon Strips,290,6,42,12,1,380,52,low-calorie,curated,no
+MOD Pizza,Chocolate Chip Cookie,310,3,44,14,1,240,52,low-calorie,curated,no
+MOD Pizza,Caspian Pizza (11-inch),820,34,100,28,6,1780,51,high-protein high-fiber,curated,no
+MOD Pizza,No Name Cake,380,4,48,20,1,340,50,low-calorie,curated,no
+MOD Pizza,Tristan Pizza (11-inch),880,36,104,34,5,2020,49,high-protein high-fiber,curated,no
+MOD Pizza,Mad Dog Pizza (11-inch),1050,52,102,46,5,2680,47,high-protein high-fiber,curated,no
+MOD Pizza,Garden Salad (Full),190,5,14,14,4,320,47,low-calorie low-carb,curated,no
+MOD Pizza,Caesar Salad (Full),350,10,18,28,3,640,40,low-calorie low-carb,curated,no
+The Cheesecake Factory,Fresh Mushrooms,15,2,2,0,1,10,100,low-calorie low-carb,official,yes
+The Cheesecake Factory,Spinach,5,1,1,0,1,20,100,low-calorie low-carb,official,yes
+The Cheesecake Factory,Grilled Shrimp,90,18,2,1,0,115,97,low-calorie low-carb,official,yes
+The Cheesecake Factory,Bell Peppers,15,1,4,0,1,1,87,low-calorie low-carb,official,yes
+The Cheesecake Factory,Sliced Tomatoes,25,1,5,0,2,5,84,low-calorie low-carb,official,yes
+The Cheesecake Factory,Grilled Chicken,220,39,0,7,0,470,83,high-protein low-calorie low-carb,official,yes
+The Cheesecake Factory,Chargrilled Steak,200,34,0,7,0,410,82,high-protein low-calorie low-carb,official,yes
+The Cheesecake Factory,Fresh Tomato,10,0,2,0,1,2,80,low-calorie low-carb,official,yes
+The Cheesecake Factory,Roasted Peppers,20,1,4,0,1,10,78,low-calorie low-carb,official,yes
+The Cheesecake Factory,Grilled Salmon,220,26,2,12,0,105,75,high-protein low-calorie low-carb,official,yes
+The Cheesecake Factory,Tuscan Chicken,590,81,19,21,5,1560,70,high-protein high-fiber low-carb glp1-friendly,official,yes
+The Cheesecake Factory,Kids’ Non-Fat Milk,120,12,17,0,0,180,70,low-calorie low-carb,official,yes
+The Cheesecake Factory,Jamaican Black Pepper Chicken,1390,90,192,29,14,1710,67,high-protein high-fiber,official,yes
+The Cheesecake Factory,Café Cortadito (PR),15,1,2,0.5,0,15,67,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Fresh Fruit,50,1,13,0,2,0,67,low-calorie low-carb,official,yes
+The Cheesecake Factory,Cappuccino,100,7,11,3,0,110,66,low-calorie low-carb,official,yes
+The Cheesecake Factory,Cafe Latte,140,10,16,4.5,0,160,66,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Milk,200,13,20,7,0,200,66,low-calorie low-carb,official,yes
+The Cheesecake Factory,Bang-Bang Chicken and Shrimp,1370,75,144,56,8,1370,65,high-protein high-fiber,official,yes
+The Cheesecake Factory,Black Beans (PR),340,20,59,2.5,20,940,65,low-calorie high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Jamaican Black Pepper Chicken and Shrimp,1340,72,195,30,17,1720,64,high-protein high-fiber,official,yes
+The Cheesecake Factory,SkinnyLicious® Chicken Soft Tacos,520,32,64,16,13,1050,63,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,SkinnyLicious® Shrimp Soft Tacos,520,31,67,15,13,1010,63,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Thai Glazed Salmon (PR),840,52,89,31,4,1240,62,high-protein,official,yes
+The Cheesecake Factory,Jamaican Black Pepper Shrimp,1290,67,195,27,17,1940,62,high-protein high-fiber,official,yes
+The Cheesecake Factory,Matcha Latte,170,7,29,3,1,105,62,low-calorie,official,yes
+The Cheesecake Factory,Filet Mignon,840,67,56,38,7,1680,61,high-protein high-fiber,official,yes
+The Cheesecake Factory,Kids’ Chocolate Milk,330,12,60,5,2,210,61,low-calorie,official,yes
+The Cheesecake Factory,Macadamia Crusted Fresh Hawaiian Fish - Ahi (HI),1420,79,103,80,6,1440,60,high-protein high-fiber,official,yes
+The Cheesecake Factory,Carne Asada Steak,1290,57,132,61,8,1350,60,high-protein high-fiber,official,yes
+The Cheesecake Factory,Asparagus,25,2,3,1,1,80,60,low-calorie low-carb,official,yes
+The Cheesecake Factory,Café con Leche (PR),100,5,9,5,0,85,60,low-calorie low-carb,official,yes
+The Cheesecake Factory,Macadamia Crusted Fresh Hawaiian Fish - Mahi (HI),1340,64,102,75,6,1310,59,high-protein high-fiber,official,yes
+The Cheesecake Factory,Macadamia Crusted Fresh Hawaiian Fish - Ono (HI),1410,75,102,81,6,1500,59,high-protein high-fiber,official,yes
+The Cheesecake Factory,Swiss Cheese,220,17,0,17,0,115,59,low-calorie low-carb,official,yes
+The Cheesecake Factory,Baja Bowl Grilled Chicken,1080,64,132,34,15,2200,59,high-protein high-fiber,official,yes
+The Cheesecake Factory,SkinnyLicious® Grilled Salmon,590,45,22,36,7,1020,59,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Edamame,360,26,22,16,8,880,59,high-protein low-calorie high-fiber glp1-friendly,curated,no
+The Cheesecake Factory,Stella 0.0 Non- Alcoholic Beer,60,2,13,0,0,0,58,low-calorie low-carb,official,yes
+The Cheesecake Factory,Wheat Baguette,370,12,73,5,6,560,58,low-calorie high-fiber,official,yes
+The Cheesecake Factory,Beet and Avocado Salad,290,7,41,12,8,480,57,low-calorie high-fiber,official,yes
+The Cheesecake Factory,Miso Salmon,1000,46,96,48,2,1260,57,high-protein,official,yes
+The Cheesecake Factory,B.B.Q. Kalua Pork (HI),930,59,71,45,3,1650,57,high-protein,official,yes
+The Cheesecake Factory,Baja Chicken Tacos,1410,80,137,61,16,2680,57,high-protein high-fiber,official,yes
+The Cheesecake Factory,Steamed White Rice (PR),440,10,98,1.5,2,80,57,,official,yes
+The Cheesecake Factory,Grilled Steak Medallions,440,45,24,19,4,1320,57,high-protein glp1-friendly,official,yes
+The Cheesecake Factory,Kids’ Grilled Salmon,540,32,40,28,5,910,57,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Chicken Madeira,1300,89,72,73,9,2390,56,high-protein high-fiber,official,yes
+The Cheesecake Factory,Rice and Beans (PR),510,14,82,14,9,830,56,high-fiber,official,yes
+The Cheesecake Factory,Fried Chicken & Waffles,1190,44,118,61,1,1260,56,high-protein,official,yes
+The Cheesecake Factory,Strawberry Fruit Smoothie,340,2,74,6,5,25,56,low-calorie high-fiber,official,yes
+The Cheesecake Factory,Strawberry Fruit Smoothie (HI),350,2,76,6,5,25,56,low-calorie high-fiber,official,yes
+The Cheesecake Factory,Fresh Orange Juice,170,3,39,0.5,1,3,56,low-calorie,official,yes
+The Cheesecake Factory,Ahi Tuna Poke* with Rice,830,38,124,22,7,1470,56,high-protein high-fiber,official,yes
+The Cheesecake Factory,Kids’ Fried Chicken Strips,460,24,28,28,2,550,56,,official,yes
+The Cheesecake Factory,Orange Juice,40,1,10,0,0,0,56,low-calorie low-carb,official,yes
+The Cheesecake Factory,Grilled Salmon with Green Beans,1150,59,61,74,6,1380,56,high-protein high-fiber,official,yes
+The Cheesecake Factory,Roasted Sweet Potatoes,450,5,63,21,8,430,56,high-fiber,official,yes
+The Cheesecake Factory,SkinnyLicious Grilled Chicken,590,52,32,26,6,1640,56,high-protein high-fiber glp1-friendly,curated,no
+The Cheesecake Factory,Sangria,160,1,24,0,2,10,55,low-calorie,official,yes
+The Cheesecake Factory,Passion Mint Fizz,110,1,27,0,1,15,55,low-calorie,official,yes
+The Cheesecake Factory,Thai Lettuce Wraps with Satay Chicken Strips - Serves 2-4,850,51,105,27,9,1990,55,high-protein high-fiber,official,yes
+The Cheesecake Factory,Tossed Green Salad,190,6,19,11,3,230,55,low-calorie low-carb,official,yes
+The Cheesecake Factory,Pasta da Vinci,1050,48,85,57,8,1540,55,high-protein high-fiber,official,yes
+The Cheesecake Factory,Orange Chicken,1330,42,170,54,4,1810,55,high-protein,official,yes
+The Cheesecake Factory,Plantains (PR),630,6,134,9,12,810,55,high-fiber,official,yes
+The Cheesecake Factory,Grilled Steak & Eggs,720,50,2,60,0,740,55,high-protein low-carb,official,yes
+The Cheesecake Factory,Loco Moco (HI),1750,81,112,108,4,1960,55,high-protein,official,yes
+The Cheesecake Factory,English Muffin,190,6,37,1.5,2,310,55,low-calorie,official,yes
+The Cheesecake Factory,Baja Bowl Chipotle-Honey Shrimp,940,43,131,29,16,2010,55,high-protein high-fiber,official,yes
+The Cheesecake Factory,Asian Chicken Lettuce Wrap Tacos,450,29,49,15,3,1040,55,high-protein glp1-friendly,official,yes
+The Cheesecake Factory,Lunch Grilled Salmon with Corn Succotash,1020,50,67,61,6,1400,55,high-protein high-fiber,official,yes
+The Cheesecake Factory,Lunch Grilled Salmon with Green Beans,850,46,42,55,5,1100,55,high-protein high-fiber,official,yes
+The Cheesecake Factory,Grilled Salmon with Fresh Corn,1330,63,86,80,8,1680,55,high-protein high-fiber,official,yes
+The Cheesecake Factory,Island Time Sangria,230,1,33,0,2,5,54,low-calorie,official,yes
+The Cheesecake Factory,Hazy IPA Non- Alcoholic Beer,70,1,16,0,0,0,54,low-calorie low-carb,official,yes
+The Cheesecake Factory,Grilled Chicken Mini Tacos (MDR),650,46,43,32,5,1480,54,high-protein high-fiber,official,yes
+The Cheesecake Factory,Green Chile Chicken Enchiladas,1420,65,143,67,21,2760,54,high-protein high-fiber,official,yes
+The Cheesecake Factory,Crispy Pineapple Chicken and Shrimp,1630,54,242,50,7,2500,54,high-protein high-fiber,official,yes
+The Cheesecake Factory,Cajun Jambalaya Pasta,1270,83,125,49,7,3000,54,high-protein high-fiber,official,yes
+The Cheesecake Factory,Shrimp and Chicken Gumbo,1450,84,93,82,2,2280,54,high-protein,official,yes
+The Cheesecake Factory,Wheat Toast,270,10,49,4,5,560,54,low-calorie high-fiber,official,yes
+The Cheesecake Factory,Peach Smoothie,330,2,82,0,3,15,54,low-calorie,official,yes
+The Cheesecake Factory,Peach Smoothie (HI),340,2,85,0,3,15,54,low-calorie,official,yes
+The Cheesecake Factory,Peach Lemonade,330,1,83,0,4,15,54,low-calorie,official,yes
+The Cheesecake Factory,Chicken & Waffle Skewers,730,25,74,38,2,840,54,high-protein,official,yes
+The Cheesecake Factory,Chicken Katsu,1380,57,190,44,10,2520,54,high-protein high-fiber,official,yes
+The Cheesecake Factory,Teriyaki Salmon,1130,44,162,33,7,2030,54,high-protein high-fiber,official,yes
+The Cheesecake Factory,Lava Flow,490,2,79,9,4,35,53,,official,yes
+The Cheesecake Factory,Zero Proof Mojito,100,0,24,0,1,10,53,low-calorie,official,yes
+The Cheesecake Factory,Guava Sparkler (HI),160,1,39,0,1,15,53,low-calorie,official,yes
+The Cheesecake Factory,Roadside Sliders - Serves 2-4,800,48,70,35,1,1720,53,high-protein,official,yes
+The Cheesecake Factory,Thai Chicken Salad,1210,73,93,63,14,2670,53,high-protein high-fiber,official,yes
+The Cheesecake Factory,Grilled Chicken and Avocado Club,1180,71,79,81,5,1860,53,high-protein high-fiber,official,yes
+The Cheesecake Factory,Hawaiian Fish Sandwich - Ahi (HI),760,44,71,33,5,1690,53,high-protein high-fiber,official,yes
+The Cheesecake Factory,Crispy Hand Battered Fish Tacos,1610,60,156,80,17,2740,53,high-protein high-fiber,official,yes
+The Cheesecake Factory,Grilled Steak Tacos,1580,67,147,81,17,2720,53,high-protein high-fiber,official,yes
+The Cheesecake Factory,Grilled Branzino,1410,72,66,94,7,1910,53,high-protein high-fiber,official,yes
+The Cheesecake Factory,Macadamia Crusted Fresh Hawaiian Fish - Salmon (HI),1660,65,103,110,6,1260,53,high-protein high-fiber,official,yes
+The Cheesecake Factory,Bagel,360,11,74,1.5,2,580,53,low-calorie,official,yes
+The Cheesecake Factory,Green Chilaquiles with Carnitas and Eggs,1650,85,100,102,12,2560,53,high-protein high-fiber,official,yes
+The Cheesecake Factory,Warm Apple Crisp,1000,9,170,33,3,390,53,,official,yes
+The Cheesecake Factory,Bowl of Fresh Strawberries,250,3,26,15,5,15,53,low-calorie high-fiber,official,yes
+The Cheesecake Factory,Tropical Smoothie,400,2,87,5,2,35,53,low-calorie,official,yes
+The Cheesecake Factory,Frozen Iced Mango,360,2,80,4,2,20,53,low-calorie,official,yes
+The Cheesecake Factory,Tropical Smoothie (HI),410,2,90,5,2,35,53,,official,yes
+The Cheesecake Factory,Frozen Iced Mango (HI),370,2,83,4,2,20,53,low-calorie,official,yes
+The Cheesecake Factory,SkinnyLicious® Hamburger,570,35,41,30,3,1180,53,high-protein glp1-friendly,official,yes
+The Cheesecake Factory,SkinnyLicious® Grilled Turkey Burger,560,29,45,30,5,1030,53,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,SkinnyLicious® Chicken Pasta,590,46,75,13,7,1760,53,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Kids’ Roadside Sliders,360,22,30,16,0,750,53,low-calorie,official,yes
+The Cheesecake Factory,Grilled Salmon with Sauteed Spinach,1190,62,63,76,8,1850,53,high-protein high-fiber,official,yes
+The Cheesecake Factory,Factory Peach Bellini,250,1,46,0,1,10,52,low-calorie,official,yes
+The Cheesecake Factory,Georgia Peach,350,1,55,0,1,10,52,low-calorie,official,yes
+The Cheesecake Factory,Georgia Peach (UT),330,1,55,0,1,10,52,low-calorie,official,yes
+The Cheesecake Factory,SkinnyLicious ® Sangria,130,0,19,0,1,10,52,low-calorie low-carb,official,yes
+The Cheesecake Factory,Piña Colada,520,1,75,8,2,35,52,,official,yes
+The Cheesecake Factory,Pineapple Cherry Limeade,150,0,37,0,1,15,52,low-calorie,official,yes
+The Cheesecake Factory,Mojito,240,0,30,0,2,115,52,low-calorie,official,yes
+The Cheesecake Factory,Mojito (PR),260,0,31,0,2,15,52,low-calorie,official,yes
+The Cheesecake Factory,Coconut Mojito,300,1,44,2,1,35,52,low-calorie,official,yes
+The Cheesecake Factory,Coconut Mojito (PR),310,1,45,2,1,30,52,low-calorie,official,yes
+The Cheesecake Factory,Coconut Mojito (UT),270,1,40,1.5,1,95,52,low-calorie,official,yes
+The Cheesecake Factory,Sheila’s Chicken and Avocado Salad,1820,56,134,124,22,2150,52,high-protein high-fiber,official,yes
+The Cheesecake Factory,Herb Crusted Filet of Salmon,1150,48,42,86,4,1140,52,high-protein,official,yes
+The Cheesecake Factory,Hawaiian Fish Sandwich - Mahi (HI),750,41,71,33,5,1680,52,high-protein high-fiber,official,yes
+The Cheesecake Factory,Grilled Fish Tacos,1320,50,141,62,17,2580,52,high-protein high-fiber,official,yes
+The Cheesecake Factory,Monte Cristo Sandwich,1960,74,145,121,6,2470,52,high-protein high-fiber,official,yes
+The Cheesecake Factory,Linda’s Fudge Cake,1450,13,233,66,9,1040,52,high-fiber,official,yes
+The Cheesecake Factory,Strawberry Milkshake,1210,19,154,59,4,320,52,,official,yes
+The Cheesecake Factory,Strawberry Lemonade,330,1,87,0,1,15,52,low-calorie,official,yes
+The Cheesecake Factory,Cucumber Lemonade,340,1,90,0,1,45,52,low-calorie,official,yes
+The Cheesecake Factory,Baja Bowl Carnitas,1150,48,140,46,17,2630,52,high-protein high-fiber,official,yes
+The Cheesecake Factory,SkinnyLicious® Sangria,130,0,19,0,1,10,52,low-calorie low-carb,official,yes
+The Cheesecake Factory,SkinnyLicious® Grilled Branzino,530,36,30,29,5,1250,52,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Kids’ Quesadilla with Chicken,940,59,48,58,2,1670,52,high-protein,official,yes
+The Cheesecake Factory,Bloody Mary,360,6,51,4,23,1180,51,low-calorie high-fiber,official,yes
+The Cheesecake Factory,Raspberry Lemon Drop,270,0,32,0,1,2,51,low-calorie,official,yes
+The Cheesecake Factory,Pineapple Moscow Mule,320,0,49,0,1,20,51,low-calorie,official,yes
+The Cheesecake Factory,Pineapple Moscow Mule (UT),280,0,45,0,1,20,51,low-calorie,official,yes
+The Cheesecake Factory,J.W.’s Pink Lemonade™,300,0,49,0,1,10,51,low-calorie,official,yes
+The Cheesecake Factory,J.W.’s Pink Lemonade™ (UT),290,0,50,0,1,10,51,low-calorie,official,yes
+The Cheesecake Factory,J.W.’s Pink Lemonade™ (PR),270,0,45,0,1,10,51,low-calorie,official,yes
+The Cheesecake Factory,Lava Flow 2.0,350,0,38,1.5,1,20,51,low-calorie,official,yes
+The Cheesecake Factory,Maui Mule,310,0,47,0,1,10,51,low-calorie,official,yes
+The Cheesecake Factory,Tahitian Pineapple,280,0,31,0,1,1,51,low-calorie,official,yes
+The Cheesecake Factory,Mai Tai (HI),310,1,39,0,0,25,51,low-calorie,official,yes
+The Cheesecake Factory,Blue Hawaiian,290,0,42,0,1,10,51,low-calorie,official,yes
+The Cheesecake Factory,Mango Colada (HI),530,1,62,7,1,25,51,,official,yes
+The Cheesecake Factory,Coconut Lime Daiquiri,280,0,37,1.5,1,15,51,low-calorie,official,yes
+The Cheesecake Factory,Pineapple Coconut Dream,390,1,62,16,1,45,51,low-calorie,official,yes
+The Cheesecake Factory,Coconut Vanilla Dr Pepper ® (UT),400,1,66,15,0,40,51,low-calorie,official,yes
+The Cheesecake Factory,Pineapple Mezcal,290,0,36,0,1,250,51,low-calorie,official,yes
+The Cheesecake Factory,Pineapple Mezcal (PR),270,0,36,0,1,250,51,low-calorie,official,yes
+The Cheesecake Factory,Passion Fruit Mojito,270,0,34,0,1,20,51,low-calorie,official,yes
+The Cheesecake Factory,Passion Fruit Mojito (PR),260,0,34,0,1,20,51,low-calorie,official,yes
+The Cheesecake Factory,Southern Peach Lemonade,280,0,32,0,1,3,51,low-calorie,official,yes
+The Cheesecake Factory,Whiskey Smash (PR),220,0,31,0,1,10,51,low-calorie,official,yes
+The Cheesecake Factory,Quesadilla with Chicken (ABQ) - Serves 2-4,1240,69,61,81,7,2180,51,high-protein high-fiber,official,yes
+The Cheesecake Factory,Avocado Eggrolls - Serves 2-4,930,14,111,48,14,1300,51,high-fiber,official,yes
+The Cheesecake Factory,Small Thai Lettuce Wraps with Satay Chicken Strips,500,27,65,16,5,1270,51,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Factory Nachos with Kalua Pork (HI) - Serves 2-4,2880,88,174,204,21,3070,51,high-protein high-fiber,official,yes
+The Cheesecake Factory,Kalua Pig Flatbread (HI),1100,65,93,51,4,2490,51,high-protein,official,yes
+The Cheesecake Factory,Caesar Salad with Chicken,1090,59,30,81,8,1640,51,high-protein high-fiber,official,yes
+The Cheesecake Factory,Santa Fe Salad,1670,68,108,112,19,2450,51,high-protein high-fiber,official,yes
+The Cheesecake Factory,Avocado,160,2,8,14,6,5,51,low-calorie high-fiber low-carb,official,yes
+The Cheesecake Factory,Fettuccini Alfredo with Chicken,1570,63,113,96,5,2230,51,high-protein high-fiber,official,yes
+The Cheesecake Factory,Spicy Crispy Chicken Sandwich - Chipotle Mayo,1170,60,62,74,2,1790,51,high-protein,official,yes
+The Cheesecake Factory,Hawaiian Fish Sandwich - Ono (HI),740,40,71,33,5,1670,51,high-protein high-fiber,official,yes
+The Cheesecake Factory,Parmesan-Herb Crusted Chicken,1370,105,62,78,6,3350,51,high-protein high-fiber,official,yes
+The Cheesecake Factory,Grilled Rib-Eye Steak,1360,86,57,88,7,2610,51,high-protein high-fiber,official,yes
+The Cheesecake Factory,Farm Fresh Eggs with Old Smokehouse® Bacon,480,25,4,40,0,220,51,high-protein low-carb,official,yes
+The Cheesecake Factory,Green Chilaquiles with Chicken and Eggs,1620,90,88,100,11,3040,51,high-protein high-fiber,official,yes
+The Cheesecake Factory,Fresh Strawberry Shortcake,1340,25,143,76,3,1140,51,high-protein,official,yes
+The Cheesecake Factory,Chocolate Milkshake,1260,22,143,67,2,410,51,,official,yes
+The Cheesecake Factory,The Cheesecake Factory Signature Lemonade,310,1,84,0,0,15,51,low-calorie,official,yes
+The Cheesecake Factory,Kids’ Strawberry Shortcake,450,8,48,25,1,380,51,,official,yes
+The Cheesecake Factory,Farm Fresh Eggs with Old Smokehouse ® Bacon,480,25,4,40,0,220,51,high-protein low-carb,official,yes
+The Cheesecake Factory,Peach Bellini Spritz,280,0,37,0,0,2,50,low-calorie,official,yes
+The Cheesecake Factory,Peach Bellini Spritz (UT),250,0,34,0,0,2,50,low-calorie,official,yes
+The Cheesecake Factory,Tropical Mimosa,250,0,34,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Tropical Mimosa (PR),230,0,32,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Tropical Mimosa (UT),240,0,34,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,White Sangria,250,0,33,0,0,1,50,low-calorie,official,yes
+The Cheesecake Factory,White Sangria (NC),210,0,28,0,0,1,50,low-calorie,official,yes
+The Cheesecake Factory,White Sangria (PR),230,0,30,0,0,1,50,low-calorie,official,yes
+The Cheesecake Factory,White Sangria (HI),270,0,36,0,0,1,50,low-calorie,official,yes
+The Cheesecake Factory,Espresso Old Fashioned,340,0,40,0,0,25,50,low-calorie,official,yes
+The Cheesecake Factory,Espresso Old Fashioned (PR),340,0,41,0,0,30,50,low-calorie,official,yes
+The Cheesecake Factory,Espresso Old Fashioned (UT),260,0,29,0,0,20,50,low-calorie,official,yes
+The Cheesecake Factory,Coconut Aperol Spritz (HI),260,0,36,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Lilikoi Mimosa (HI),240,0,34,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Lemon Drop,270,0,28,0,0,2,50,low-calorie,official,yes
+The Cheesecake Factory,Cucumber Martini (PR),260,0,28,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Yuzu Lemon Drop,260,0,30,0,0,1,50,low-calorie,official,yes
+The Cheesecake Factory,Yuzu Lemon Drop (PR),240,0,27,0,0,1,50,low-calorie,official,yes
+The Cheesecake Factory,Mai Tai,310,0,31,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Mai Tai (UT),290,0,31,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Mai Tai (PR),300,0,33,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Coconut Margarita,220,0,31,0,0,210,50,low-calorie,official,yes
+The Cheesecake Factory,Ohana Punch,290,0,42,0,0,3,50,low-calorie,official,yes
+The Cheesecake Factory,Zero Proof PIneapple Mule,150,0,37,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Paradise Punch,120,0,31,0,0,3,50,low-calorie,official,yes
+The Cheesecake Factory,Coconut Limeade,190,0,44,0.5,0,20,50,low-calorie,official,yes
+The Cheesecake Factory,Sparkling Yuzu Lemonade,130,0,34,0,0,4,50,low-calorie,official,yes
+The Cheesecake Factory,Tropical Ginger Cooler,140,0,36,0,0,15,50,low-calorie,official,yes
+The Cheesecake Factory,Peaches & Cream Soda,330,1,49,15,1,30,50,low-calorie,official,yes
+The Cheesecake Factory,Cherry-Licious Soda,380,1,36,15,0,15,50,low-calorie,official,yes
+The Cheesecake Factory,Matcha Cream (UT),330,1,48,15,1,30,50,low-calorie,official,yes
+The Cheesecake Factory,Coconut Margarita (PR),300,0,33,0,0,170,50,low-calorie,official,yes
+The Cheesecake Factory,Coconut Margarita (UT),250,0,27,0,0,160,50,low-calorie,official,yes
+The Cheesecake Factory,Passion Fruit Margarita,270,0,29,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Raspberry Sour,300,0,32,0,0,0,50,low-calorie,official,yes
+The Cheesecake Factory,Whiskey Smash,190,0,22,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Japanese Whisky Sour,250,0,26,0,0,1,50,low-calorie,official,yes
+The Cheesecake Factory,Japanese Whisky Sour (UT),240,0,26,0,0,1,50,low-calorie,official,yes
+The Cheesecake Factory,Whisky & Ginger,220,0,29,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Whisky & Ginger (UT),200,0,29,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Whisky & Ginger (PR),230,0,29,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Quesadilla with Chicken - Serves 2-4,1230,69,62,81,7,2300,50,high-protein high-fiber,official,yes
+The Cheesecake Factory,Eggroll Sampler - Serves 2-4,1320,44,114,76,17,2320,50,high-protein high-fiber,official,yes
+The Cheesecake Factory,Luau Salad (HI),1370,45,110,86,11,1930,50,high-protein high-fiber,official,yes
+The Cheesecake Factory,Hawaiian Fish Sandwich - Salmon (HI),870,37,71,48,5,1600,50,high-protein high-fiber,official,yes
+The Cheesecake Factory,Chicken Parmesan “Pizza Style”,1940,120,90,123,5,3730,50,high-protein high-fiber,official,yes
+The Cheesecake Factory,Chicken Tenders,1500,62,145,76,9,2900,50,high-protein high-fiber,official,yes
+The Cheesecake Factory,Orange Cauliflower,1390,22,205,54,10,2280,50,high-fiber,official,yes
+The Cheesecake Factory,Fresh Corn,270,8,28,14,8,610,50,low-calorie high-fiber,official,yes
+The Cheesecake Factory,Red Onions,10,0,3,0,0,1,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Green Onions,5,0,1,0,0,2,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Vanilla Milkshake,1210,21,132,66,0,370,50,,official,yes
+The Cheesecake Factory,Oreo® Milkshake,1630,26,182,90,2,770,50,high-protein,official,yes
+The Cheesecake Factory,Caramel Royale Macchiato,660,9,79,34,0,140,50,,official,yes
+The Cheesecake Factory,Freshly Brewed Coffee,5,0,1,0,0,0,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Sweet Tea,110,0,28,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Arnold Palmer,160,0,42,0,0,15,50,low-calorie,official,yes
+The Cheesecake Factory,Coke ®,100,0,27,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Fanta Orange Soda (PR),100,0,30,0,0,15,50,low-calorie,official,yes
+The Cheesecake Factory,Fanta Fruit Punch (HI),100,0,28,0,0,20,50,low-calorie,official,yes
+The Cheesecake Factory,Barq’s® Root Beer,110,0,29,0,0,20,50,low-calorie,official,yes
+The Cheesecake Factory,Sprite®,100,0,26,0,0,30,50,low-calorie,official,yes
+The Cheesecake Factory,Dr. Pepper®,100,0,27,0,0,40,50,low-calorie,official,yes
+The Cheesecake Factory,Fever Tree® Ginger Ale,70,0,17,0,0,15,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Fiji Natural Artesian Water,0,0,0,0,0,0,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Apple Juice,190,0,44,0,0,25,50,low-calorie,official,yes
+The Cheesecake Factory,SkinnyLicious® Margarita,150,0,17,0,0,125,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Grilled Cheese Sandwich (Queens/ Philly),450,15,35,28,2,620,50,,official,yes
+The Cheesecake Factory,Kids’ Coke ®,60,0,17,0,0,5,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Fanta Orange Soda (PR),60,0,18,0,0,10,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Fanta Fruit Punch (HI),60,0,17,0,0,15,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Barq’s® Root Beer,70,0,18,0,0,10,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Sprite®,60,0,16,0,0,20,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Dr. Pepper®,60,0,17,0,0,25,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Apple Juice,170,0,40,0,0,20,50,low-calorie,official,yes
+The Cheesecake Factory,Kids’ Lemonade,190,0,52,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Margarita,210,0,25,0,0,125,50,low-calorie,official,yes
+The Cheesecake Factory,Margarita (UT),200,0,25,0,0,125,50,low-calorie,official,yes
+The Cheesecake Factory,Long Island Iced Tea,240,0,28,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Long Island Iced Tea (UT),240,0,28,0,0,10,50,low-calorie,official,yes
+The Cheesecake Factory,Coke®,35,0,10,0,0,0,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Ginger Ale,35,0,9,0,0,10,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Cranberry Juice,45,0,11,0,0,3,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Pineapple Juice,50,0,12,0,0,1,50,low-calorie low-carb,official,yes
+The Cheesecake Factory,Quesadilla with Kalua Pork (HI) - Serves 2-4,1340,73,63,90,7,2450,49,high-protein high-fiber,official,yes
+The Cheesecake Factory,Factory Nachos - Serves 2-4,2670,63,173,192,21,2680,49,high-protein high-fiber,official,yes
+The Cheesecake Factory,Factory Nachos with Spicy Chicken - Serves 2-4,2950,83,180,211,22,3350,49,high-protein high-fiber,official,yes
+The Cheesecake Factory,Margherita Flatbread,760,34,85,30,4,1770,49,high-protein,official,yes
+The Cheesecake Factory,Barbeque Ranch Chicken Salad,1950,56,151,124,22,2920,49,high-protein high-fiber,official,yes
+The Cheesecake Factory,Cajun Salmon,1250,46,59,92,6,1540,49,high-protein high-fiber,official,yes
+The Cheesecake Factory,Crispy Chicken Costoletta,1800,77,104,120,12,2990,49,high-protein high-fiber,official,yes
+The Cheesecake Factory,Farfalle with Chicken and Roasted Garlic,1870,95,153,97,13,4130,49,high-protein high-fiber,official,yes
+The Cheesecake Factory,Steak Diane,1150,76,67,65,6,2750,49,high-protein high-fiber,official,yes
+The Cheesecake Factory,Reese’s® Peanut Butter Chocolate Cake Cheesecake,1510,23,154,95,8,940,49,high-fiber,official,yes
+The Cheesecake Factory,A La Mode,400,8,36,24,0,110,49,low-calorie,official,yes
+The Cheesecake Factory,Chicken & Biscuits,1240,44,71,88,1,1460,49,high-protein,official,yes
+The Cheesecake Factory,Kids’ French Fries (Queens/ Philly),240,3,30,11,3,390,49,low-calorie,official,yes
+The Cheesecake Factory,Kids’ Brunch with Buttermilk Pancakes,680,14,75,37,4,930,49,,official,yes
+The Cheesecake Factory,Root Beer “Float” Soda,310,1,44,15,0,25,48,low-calorie,official,yes
+The Cheesecake Factory,SkinnyLicious® Mojito,150,0,16,0,1,210,48,low-calorie low-carb,official,yes
+The Cheesecake Factory,Stuffed Mushrooms,510,15,19,42,4,500,48,low-carb,official,yes
+The Cheesecake Factory,Crispy Fish Mini Tacos (MDR),530,15,49,30,5,920,48,high-fiber,official,yes
+The Cheesecake Factory,Tex Mex Eggrolls - Serves 2-4,930,43,72,53,10,2030,48,high-protein high-fiber,official,yes
+The Cheesecake Factory,Fried Calamari - Serves 2-4,1520,44,98,105,5,1850,48,high-protein high-fiber,official,yes
+The Cheesecake Factory,Hot Spinach and Cheese Dip - Serves 2-4,1730,31,115,126,13,1590,48,high-protein high-fiber,official,yes
+The Cheesecake Factory,Old Fashioned Burger,990,46,64,60,3,1880,48,high-protein,official,yes
+The Cheesecake Factory,Spicy Chicken Chipotle Pasta,1290,48,123,68,10,2620,48,high-protein high-fiber,official,yes
+The Cheesecake Factory,Truffle-Honey Chicken,1700,71,115,107,9,3030,48,high-protein high-fiber,official,yes
+The Cheesecake Factory,Farm Fresh Eggs,280,13,1,25,0,150,48,low-calorie low-carb,official,yes
+The Cheesecake Factory,Breakfast Potatoes,630,8,66,37,6,790,48,high-fiber,official,yes
+The Cheesecake Factory,Brunch Combo,1110,26,81,77,2,1010,48,high-protein,official,yes
+The Cheesecake Factory,Oreo ® Dream Extreme Cheesecake,1510,15,166,93,7,800,48,high-fiber,official,yes
+The Cheesecake Factory,Adam’s Peanut Butter Cup Fudge Ripple,1250,18,118,82,5,750,48,high-fiber,official,yes
+The Cheesecake Factory,Salted Caramel Cheesecake,1240,15,130,73,2,750,48,,official,yes
+The Cheesecake Factory,Low-Licious Cheesecake,570,10,37,44,7,460,48,high-fiber,official,yes
+The Cheesecake Factory,Low-Licious Cheesecake with Strawberries,580,10,39,44,8,460,48,high-fiber,official,yes
+The Cheesecake Factory,Chocolate Tower Truffle Cake™,1770,20,192,111,11,970,48,high-fiber,official,yes
+The Cheesecake Factory,Hot Fudge Sundae,1280,20,116,86,6,220,48,high-fiber,official,yes
+The Cheesecake Factory,Godiva ® Chocolate Brownie Sundae - Serves 2-4,1750,25,168,118,10,420,48,high-protein high-fiber,official,yes
+The Cheesecake Factory,Factory Hot Chocolate,820,12,77,54,4,160,48,,official,yes
+The Cheesecake Factory,Kids’ Pasta with Butter and Parmesan,460,13,60,19,3,950,48,,official,yes
+The Cheesecake Factory,Kids’ Quesadilla,820,40,48,54,2,1440,48,high-protein,official,yes
+The Cheesecake Factory,Mushroom Burger,1300,61,73,86,8,2370,48,high-protein high-fiber,official,yes
+The Cheesecake Factory,Quesadilla (ABQ) - Serves 2-4,1120,49,61,78,7,1950,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Sweet Corn Tamale Cakes - Serves 2-4,1340,16,119,88,19,1710,47,high-fiber,official,yes
+The Cheesecake Factory,Macaroni and Cheese Burger,1340,60,81,85,4,2430,47,high-protein,official,yes
+The Cheesecake Factory,Factory Turkey Burger,1060,53,59,69,7,2110,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Factory Chopped Salad,780,34,34,59,10,1360,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Seared Tuna Tataki Salad,450,34,16,29,5,1280,47,high-protein high-fiber low-carb glp1-friendly,official,yes
+The Cheesecake Factory,Fettuccini Alfredo,1450,39,113,94,5,2000,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Pasta Carbonara with Chicken,1540,61,112,94,8,2870,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Crusted Chicken Romano,1100,57,96,55,9,2810,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Chicken Piccata,1340,66,85,82,5,2750,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Korean Fried Chicken,1810,51,239,72,12,3930,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Steak Frites,1530,58,121,90,9,2860,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Brioche Breakfast Sandwich,1030,48,59,67,5,1920,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,California Omelette,1090,55,13,91,4,1570,47,high-protein low-carb,official,yes
+The Cheesecake Factory,White Toast,330,10,64,5,2,730,47,low-calorie,official,yes
+The Cheesecake Factory,Giant Belgian Waffle,690,6,77,41,1,680,47,,official,yes
+The Cheesecake Factory,Bruléed French Toast with Grilled Ham,2290,62,141,165,6,2740,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Bruléed French Toast with Chicken Sausage,2370,57,141,175,6,2410,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Lemon Meringue Cheesecake,1170,13,117,73,1,510,47,,official,yes
+The Cheesecake Factory,Hershey’s® Chocolate Bar Cheesecake,1320,14,135,85,7,610,47,high-fiber,official,yes
+The Cheesecake Factory,Hot Fudge,280,3,27,20,3,20,47,low-calorie,official,yes
+The Cheesecake Factory,Cafe Mocha,630,11,48,46,3,150,47,,official,yes
+The Cheesecake Factory,SkinnyLicious® Factory Chopped Salad,530,34,36,29,11,1660,47,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,SkinnyLicious® Turkey & Avocado Sandwich,550,38,43,26,4,1650,47,high-protein glp1-friendly,official,yes
+The Cheesecake Factory,Kids’ Scoop of Ice Cream,320,6,26,21,0,80,47,low-calorie,official,yes
+The Cheesecake Factory,Kids’ Mini Hot Fudge Sundae,480,7,44,32,2,90,47,,official,yes
+The Cheesecake Factory,Lunch Pasta Carbonara with Chicken,1610,50,119,103,5,2390,47,high-protein high-fiber,official,yes
+The Cheesecake Factory,Crispy Brussels Sprouts,570,8,30,46,8,410,46,high-fiber,official,yes
+The Cheesecake Factory,Crispy Crab Bites,410,15,19,31,2,600,46,low-carb,official,yes
+The Cheesecake Factory,Quesadilla - Serves 2-4,1120,49,62,77,7,2070,46,high-protein high-fiber,official,yes
+The Cheesecake Factory,Sweet Potato Fries,510,4,78,20,11,1150,46,high-fiber,official,yes
+The Cheesecake Factory,Classic Burger,1280,61,69,83,4,2520,46,high-protein,official,yes
+The Cheesecake Factory,Smokehouse B.B.Q. Burger,1580,68,106,97,3,3070,46,high-protein,official,yes
+The Cheesecake Factory,Green Chile Cheeseburger (ABQ),1270,61,73,80,4,2570,46,high-protein,official,yes
+The Cheesecake Factory,Louisiana Chicken Pasta,1380,53,113,80,7,2790,46,high-protein high-fiber,official,yes
+The Cheesecake Factory,Chicken Parmesan Sandwich,1830,87,100,121,5,3600,46,high-protein high-fiber,official,yes
+The Cheesecake Factory,Cheddar Cheese,230,13,1,19,0,380,46,low-calorie low-carb,official,yes
+The Cheesecake Factory,Sourdough Baguette,260,9,55,1,2,660,46,low-calorie,official,yes
+The Cheesecake Factory,Bacon And Avocado Benedict,1520,36,62,125,7,1070,46,high-protein high-fiber,official,yes
+The Cheesecake Factory,Cookie Dough Lover’s Cheesecake with Pecans,1550,15,145,105,5,650,46,high-fiber,official,yes
+The Cheesecake Factory,Cinnabon® Cinnamon Swirl Cheesecake,1370,10,141,85,2,710,46,,official,yes
+The Cheesecake Factory,Mango Key Lime Cheesecake,1300,13,123,85,2,520,46,,official,yes
+The Cheesecake Factory,Chocolate Caramelicious Cheesecake Made With Snickers®,1370,19,116,96,6,400,46,high-fiber,official,yes
+The Cheesecake Factory,Caramel Pecan Turtle Cheesecake,1300,15,124,88,6,450,46,high-fiber,official,yes
+The Cheesecake Factory,Bowl of Vanilla Ice Cream,750,13,60,51,0,180,46,,official,yes
+The Cheesecake Factory,Asian Chicken Nachos,820,31,75,44,3,1710,46,high-protein,official,yes
+The Cheesecake Factory,Mediterranean Bowl,1430,58,125,78,6,3040,46,high-protein high-fiber,official,yes
+The Cheesecake Factory,Southern Fried Chicken,1540,58,122,92,8,3000,46,high-protein high-fiber,official,yes
+The Cheesecake Factory,Ahi Tuna Poke* with Salad,600,32,54,30,7,1650,46,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Ahi Tartare (HI),240,14,17,14,4,680,46,low-calorie low-carb,official,yes
+The Cheesecake Factory,SkinnyLicious® Crispy Chicken Sandwich,560,25,57,27,3,1330,46,high-protein glp1-friendly,official,yes
+The Cheesecake Factory,Kids’ Pasta with Alfredo Sauce,910,25,69,60,5,1370,46,high-protein high-fiber,official,yes
+The Cheesecake Factory,Kids’ Grilled Chicken,460,33,38,19,5,1600,46,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Kids’ Brunch with French Toast,1210,22,83,88,4,590,46,,official,yes
+The Cheesecake Factory,Lunch Spicy Chicken Chipotle Pasta,1270,37,118,74,8,2340,46,high-protein high-fiber,official,yes
+The Cheesecake Factory,Glamburgers Bacon-Bacon Cheeseburger,1550,72,58,112,3,2680,46,high-protein,curated,no
+The Cheesecake Factory,Fresh Strawberry Cheesecake (1 slice),860,11,76,58,2,440,46,,curated,no
+The Cheesecake Factory,Chicken Taquitos,470,17,35,29,7,1050,45,high-fiber,official,yes
+The Cheesecake Factory,Ahi Poke Nachos* - Serves 2-4,1020,27,85,63,7,1740,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Thai Lettuce Wraps with Grilled Avocado - Serves 2-4,830,15,110,42,18,1910,45,high-fiber,official,yes
+The Cheesecake Factory,Cheese Flatbread,1000,49,86,50,4,2530,45,high-protein,official,yes
+The Cheesecake Factory,"Fresh Basil, Tomato and Cheese",850,42,84,38,4,2300,45,high-protein,official,yes
+The Cheesecake Factory,Hawaiian Flatbread (HI),970,54,97,40,4,2900,45,high-protein,official,yes
+The Cheesecake Factory,Vegan Cobb Salad,1060,16,55,89,19,1310,45,high-fiber,official,yes
+The Cheesecake Factory,Chinese Chicken Salad,1630,50,135,102,11,2960,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Cobb Salad,1480,66,30,124,11,2460,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,"Fresh Basil, Tomato and Cheese Flatbread",850,42,84,38,4,2300,45,high-protein,official,yes
+The Cheesecake Factory,Evelyn’s Favorite Pasta,940,24,102,49,8,1920,45,high-fiber,official,yes
+The Cheesecake Factory,Shepherd’s Pie,1030,55,66,60,10,2670,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Chicken Bellagio,2020,98,144,116,7,4660,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Shrimp Scampi,1260,41,105,76,7,2340,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Fontina Cheese,180,13,1,14,0,400,45,low-calorie low-carb,official,yes
+The Cheesecake Factory,Shakshuka Omelette,1020,44,64,64,7,2140,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,"Spinach, Mushroom, Bacon and Cheese Omelette",1050,48,14,90,3,1570,45,high-protein low-carb,official,yes
+The Cheesecake Factory,Lemon-Ricotta Pancakes,2110,37,255,105,5,3670,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Bruléed French Toast with Bacon,2330,43,143,176,6,1190,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Fried Chicken & Waffles Benedict,1670,33,96,128,3,1440,45,high-protein,official,yes
+The Cheesecake Factory,Jambalaya Hash & Eggs,1750,44,106,128,8,2370,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Original,830,12,63,59,1,510,45,,official,yes
+The Cheesecake Factory,Fresh Strawberry,1000,12,82,69,2,550,45,,official,yes
+The Cheesecake Factory,Godiva® Chocolate Cheesecake,1400,15,110,105,8,260,45,high-fiber,official,yes
+The Cheesecake Factory,Peach Perfect With Raspberry Drizzle,1450,13,129,98,2,550,45,,official,yes
+The Cheesecake Factory,Triple Berry Bliss,1300,11,122,86,2,580,45,,official,yes
+The Cheesecake Factory,Pineapple Upside-Down Cheesecake,1260,10,109,83,1,510,45,,official,yes
+The Cheesecake Factory,Toasted Marshmallow S’mores Galore™,1550,14,141,108,6,570,45,high-fiber,official,yes
+The Cheesecake Factory,Fresh Banana Cream Cheesecake,1250,14,99,90,3,510,45,,official,yes
+The Cheesecake Factory,Lemon Raspberry Cream Cheesecake,1040,10,87,73,2,420,45,,official,yes
+The Cheesecake Factory,Pumpkin Pecan,1270,14,105,90,4,450,45,,official,yes
+The Cheesecake Factory,SkinnyLicious® Spicy Crispy Chicken Sandwich,580,25,58,28,3,1420,45,high-protein glp1-friendly,official,yes
+The Cheesecake Factory,Sesame Ginger Chicken,590,46,55,23,9,2320,45,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Kids’ Cheese Flatbread Pizza,1000,49,86,50,4,2530,45,high-protein,official,yes
+The Cheesecake Factory,Lunch Cobb Salad,1160,43,22,100,7,1590,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Lunch Pasta with Chicken and Roasted Garlic,1180,41,120,60,6,2550,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Lunch Evelyn’s Favorite Pasta,830,11,92,47,6,1330,45,high-fiber,official,yes
+The Cheesecake Factory,Lunch Shepherd’s Pie,1030,55,66,60,10,2670,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Pasta with Chicken and Roasted Garlic,1900,67,164,109,10,3970,45,high-protein high-fiber,official,yes
+The Cheesecake Factory,Original Cheesecake (1 slice),830,12,62,60,2,480,45,,curated,no
+The Cheesecake Factory,Cheeseburger Spring Rolls,980,43,47,69,3,1890,44,high-protein,official,yes
+The Cheesecake Factory,Thai Chili Shrimp - Serves 2-4,700,18,35,52,1,950,44,,official,yes
+The Cheesecake Factory,One-Half Fresh Turkey Sandwich,790,32,69,43,4,1860,44,high-protein,official,yes
+The Cheesecake Factory,One-Half Chicken-Almond Salad Sandwich,850,23,49,62,5,1280,44,high-fiber,official,yes
+The Cheesecake Factory,Fish & Chips,1720,51,125,109,9,3090,44,high-protein high-fiber,official,yes
+The Cheesecake Factory,Spicy Crispy Chicken Sandwich - Spicy Buffalo Sauce,1090,62,62,66,2,2710,44,high-protein,official,yes
+The Cheesecake Factory,Sesame Crusted Fresh Hawaiian Fish - Ahi (HI),1490,96,130,67,15,5060,44,high-protein high-fiber,official,yes
+The Cheesecake Factory,Green Beans,140,3,10,10,4,300,44,low-calorie low-carb,official,yes
+The Cheesecake Factory,Jack Cheese,210,12,1,18,0,380,44,low-calorie low-carb,official,yes
+The Cheesecake Factory,Cinnamon Roll Pancakes,2370,31,281,125,5,3920,44,high-protein high-fiber,official,yes
+The Cheesecake Factory,Bruléed French Toast,2120,31,139,161,6,1120,44,high-protein high-fiber,official,yes
+The Cheesecake Factory,Breakfast Burrito,2080,88,121,139,20,4580,44,high-protein high-fiber,official,yes
+The Cheesecake Factory,Brownie Crunch Choc-A-Lot Cheesecake,1500,16,121,111,5,580,44,high-fiber,official,yes
+The Cheesecake Factory,Coconut Cream Pie Cheesecake,1370,12,114,98,5,530,44,high-fiber,official,yes
+The Cheesecake Factory,Celebration Cheesecake,1380,15,114,98,1,740,44,,official,yes
+The Cheesecake Factory,White Chocolate Raspberry Truffle®,1220,13,92,89,1,550,44,,official,yes
+The Cheesecake Factory,Chocolate Tuxedo Cream® Cheesecake,1250,11,109,90,5,400,44,high-fiber,official,yes
+The Cheesecake Factory,Tiramisu Cheesecake,980,11,75,70,1,450,44,,official,yes
+The Cheesecake Factory,Key Lime Cheesecake,1160,13,92,86,1,430,44,,official,yes
+The Cheesecake Factory,Carrot Cake,1720,15,146,122,5,1060,44,high-fiber,official,yes
+The Cheesecake Factory,Baked Brie With Truffle-Honey Butter,610,14,47,41,1,860,44,,official,yes
+The Cheesecake Factory,Kids’ Cheese Flatbread Pizza (Queens/Philly),830,39,82,38,4,2230,44,high-protein,official,yes
+The Cheesecake Factory,Kids’ Pepperoni Pizza (Queens/Philly),840,38,84,38,4,2280,44,high-protein,official,yes
+The Cheesecake Factory,Kids’ Strawberries,180,1,13,14,2,15,44,low-calorie low-carb,official,yes
+The Cheesecake Factory,Paloma Rosa,320,0,36,0,1,560,43,low-calorie,official,yes
+The Cheesecake Factory,Paloma Rosa (PR),320,0,36,0,1,560,43,low-calorie,official,yes
+The Cheesecake Factory,Street Corn,710,14,48,54,5,1000,43,high-fiber,official,yes
+The Cheesecake Factory,Fried Macaroni and Cheese - Serves 2-4,1310,40,70,96,6,2140,43,high-protein high-fiber,official,yes
+The Cheesecake Factory,Small Thai Lettuce Wraps with Grilled Avocado,500,8,68,24,10,1230,43,high-fiber,official,yes
+The Cheesecake Factory,Bistro Burger,1330,55,106,74,4,3190,43,high-protein,official,yes
+The Cheesecake Factory,Four Cheese Pasta with Chicken,1060,59,111,43,9,3470,43,high-protein high-fiber,official,yes
+The Cheesecake Factory,Pasta Carbonara,1430,36,112,92,8,2630,43,high-protein high-fiber,official,yes
+The Cheesecake Factory,Chicken Salad Sandwich,1180,41,77,78,7,2320,43,high-protein high-fiber,official,yes
+The Cheesecake Factory,Cuban Sandwich,1170,70,66,69,3,3210,43,high-protein,official,yes
+The Cheesecake Factory,The Club,1290,56,112,68,6,3240,43,high-protein high-fiber,official,yes
+The Cheesecake Factory,Mashed Potatoes,450,5,49,25,4,820,43,,official,yes
+The Cheesecake Factory,Macaroni & Cheese,1550,50,92,109,5,2690,43,high-protein high-fiber,official,yes
+The Cheesecake Factory,Ultimate Red Velvet Cake Cheesecake™,1580,14,125,116,1,630,43,,official,yes
+The Cheesecake Factory,Chocolate Mousse Cheesecake,1220,13,85,94,4,480,43,,official,yes
+The Cheesecake Factory,Vanilla Bean Cheesecake,1170,11,84,88,1,480,43,,official,yes
+The Cheesecake Factory,Pumpkin,1040,10,76,79,2,500,43,,official,yes
+The Cheesecake Factory,Tiramisu,1270,13,91,94,1,340,43,,official,yes
+The Cheesecake Factory,Double Smash Cheeseburger Bites,610,31,36,38,1,1470,43,high-protein,official,yes
+The Cheesecake Factory,Lunch Four Cheese Pasta with Chicken,950,46,99,41,6,2860,43,high-protein high-fiber,official,yes
+The Cheesecake Factory,Lunch Pasta Carbonara,1500,26,119,101,5,2160,43,high-protein high-fiber,official,yes
+The Cheesecake Factory,Crab Wontons,550,14,48,34,2,1050,42,,official,yes
+The Cheesecake Factory,Mini Crabcakes (HI),530,20,15,42,2,930,42,low-carb,official,yes
+The Cheesecake Factory,Warm Crab Dip - Serves 2-4,1220,25,69,92,3,1720,42,high-protein,official,yes
+The Cheesecake Factory,Mini Crab Cakes (HI) - Serves 2-4,530,20,15,42,2,930,42,low-carb,official,yes
+The Cheesecake Factory,Bacon-Bacon Cheeseburger,1610,75,78,110,3,3530,42,high-protein,official,yes
+The Cheesecake Factory,Small Caesar Salad,440,8,15,38,4,570,42,low-carb,official,yes
+The Cheesecake Factory,Crispy Fish Sandwich,1460,53,71,104,4,2760,42,high-protein,official,yes
+The Cheesecake Factory,Modern Cheesesteak,1490,76,83,98,5,3610,42,high-protein high-fiber,official,yes
+The Cheesecake Factory,Tomato Basil Pasta,1720,72,162,88,18,4910,42,high-protein high-fiber,official,yes
+The Cheesecake Factory,Sesame Crusted Fresh Hawaiian Fish - Mahi (HI),1470,88,130,66,15,5010,42,high-protein high-fiber,official,yes
+The Cheesecake Factory,Sesame Crusted Fresh Hawaiian Fish - Salmon (HI),1720,83,130,96,15,4880,42,high-protein high-fiber,official,yes
+The Cheesecake Factory,Farm Fresh Eggs with Chicken Sausage,520,40,3,39,0,1440,42,high-protein low-carb,official,yes
+The Cheesecake Factory,Buttermilk Pancakes,1670,30,214,78,8,3650,42,high-protein high-fiber,official,yes
+The Cheesecake Factory,Eggs Benedict with Canadian Bacon and Hollandaise,1350,48,51,105,3,2270,42,high-protein,official,yes
+The Cheesecake Factory,Dulce De Leche Caramel Cheesecake,1390,14,107,110,2,600,42,,official,yes
+The Cheesecake Factory,New Orleans Cajun Shrimp,600,18,27,47,2,980,42,,official,yes
+The Cheesecake Factory,Sweet-Soy Glazed Ribs,490,26,34,27,1,1340,42,high-protein,official,yes
+The Cheesecake Factory,Kids’ Macaroni and Cheese,1160,29,84,79,5,2040,42,high-protein high-fiber,official,yes
+The Cheesecake Factory,Kids’ Pepperoni Flatbread Pizza,990,47,86,50,4,2720,42,high-protein,official,yes
+The Cheesecake Factory,Bee Sting Flatbread,1170,54,97,62,5,3280,41,high-protein high-fiber,official,yes
+The Cheesecake Factory,French Fries,530,6,76,23,5,1250,41,high-fiber,official,yes
+The Cheesecake Factory,Caesar Salad,860,15,30,75,8,1100,41,high-fiber,official,yes
+The Cheesecake Factory,Broccoli,260,8,15,18,8,710,41,low-calorie high-fiber low-carb,official,yes
+The Cheesecake Factory,Plain Omelette,630,22,2,60,0,790,41,low-carb,official,yes
+The Cheesecake Factory,Mexican Tortilla Salad,550,29,59,23,12,2080,41,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Little House Salad,260,2,10,25,3,250,40,low-calorie low-carb,official,yes
+The Cheesecake Factory,Crispy Fried Cheese,1070,45,49,78,3,2320,40,high-protein,official,yes
+The Cheesecake Factory,Cup of Cream of Chicken Soup,390,17,25,25,3,1030,40,low-calorie,official,yes
+The Cheesecake Factory,Bowl of Cream of Chicken Soup,630,28,40,40,4,1650,40,high-protein,official,yes
+The Cheesecake Factory,Pepperoni Flatbread with Hot Honey,1200,56,96,66,5,3430,40,high-protein high-fiber,official,yes
+The Cheesecake Factory,Green Salad,130,1,5,12,1,125,40,low-calorie low-carb,official,yes
+The Cheesecake Factory,Americana Cheeseburger,1390,60,82,90,4,3410,40,high-protein,official,yes
+The Cheesecake Factory,Tossed Green Salad with Balsamic Vinaigrette,660,7,25,60,4,680,40,,official,yes
+The Cheesecake Factory,Tossed Green Salad with Blue Cheese Dressing,530,12,25,42,4,900,40,,official,yes
+The Cheesecake Factory,Fried Chicken Club Salad,1530,49,64,119,7,2920,40,high-protein high-fiber,official,yes
+The Cheesecake Factory,Citrus Honey Dressing,60,0,4,4.5,0,50,40,low-calorie low-carb,official,yes
+The Cheesecake Factory,Small Green Salad,260,2,9,25,3,250,40,low-calorie low-carb,official,yes
+The Cheesecake Factory,Pasta with Shrimp and Sausage (HI),1310,50,116,71,9,3600,40,high-protein high-fiber,official,yes
+The Cheesecake Factory,Café (PR),10,0,1,0,0,20,40,low-calorie low-carb,official,yes
+The Cheesecake Factory,Double Espresso,5,0,1,0,0,10,40,low-calorie low-carb,official,yes
+The Cheesecake Factory,Spicy Jambalaya Arancini,730,12,39,59,4,1060,40,,official,yes
+The Cheesecake Factory,BBQ Pork Belly Buns,1080,28,58,81,1,1820,40,high-protein,official,yes
+The Cheesecake Factory,Meatball Sliders,480,21,42,25,2,1390,40,,official,yes
+The Cheesecake Factory,Kids’ Spaghetti with Meatball,680,29,72,31,7,2180,40,high-protein high-fiber,official,yes
+The Cheesecake Factory,Kids’ Spaghetti with Meatball (Queens/Philly),680,29,72,31,7,2180,40,high-protein high-fiber,official,yes
+The Cheesecake Factory,Spicy Ahi Tempura Roll (HI) - Serves 2-4,770,32,45,51,3,1910,39,high-protein,official,yes
+The Cheesecake Factory,Pepperoni Flatbread,1170,56,88,66,5,3420,39,high-protein high-fiber,official,yes
+The Cheesecake Factory,Double Smash Cheeseburger,1140,54,72,70,3,3180,39,high-protein,official,yes
+The Cheesecake Factory,French Dip Cheeseburger,1620,59,79,118,5,3470,39,high-protein high-fiber,official,yes
+The Cheesecake Factory,Tossed Green Salad with Ranch Dressing,610,6,26,51,4,840,39,,official,yes
+The Cheesecake Factory,Caesar Dressing,80,1,1,7,0,90,39,low-calorie low-carb,official,yes
+The Cheesecake Factory,Four Cheese Pasta,950,35,111,41,9,3040,39,high-protein high-fiber,official,yes
+The Cheesecake Factory,Spaghetti and Meatballs,1390,49,140,72,14,4030,39,high-protein high-fiber,official,yes
+The Cheesecake Factory,Famous Factory Meatloaf,1400,52,105,84,7,3660,39,high-protein high-fiber,official,yes
+The Cheesecake Factory,SkinnyLicious® Veggie Burger,550,14,84,18,9,1780,39,high-fiber,official,yes
+The Cheesecake Factory,“Happy Hour” Burger,1140,54,72,70,3,3180,39,high-protein,official,yes
+The Cheesecake Factory,Lunch Shrimp with Rotini,1000,27,74,66,8,2250,39,high-protein high-fiber,official,yes
+The Cheesecake Factory,Pretzel Bites with Cheddar Cheese Fondue - Serves 2-4,1010,29,84,61,3,2470,38,high-protein,official,yes
+The Cheesecake Factory,Tossed Green Salad with Thousand Island Dressing,630,6,31,52,4,900,38,,official,yes
+The Cheesecake Factory,Cilantro Dressing,60,1,1,6,0,60,38,low-calorie low-carb,official,yes
+The Cheesecake Factory,Bacon,140,5,0,13,0,230,38,low-calorie low-carb,official,yes
+The Cheesecake Factory,Fire-Roasted Artichoke,490,4,27,40,13,1000,38,high-fiber,official,yes
+The Cheesecake Factory,Kids’ Pasta with Marinara Sauce,470,15,73,13,6,1600,38,high-fiber,official,yes
+The Cheesecake Factory,Shrimp with Rotini,1390,37,107,91,11,3320,38,high-protein high-fiber,official,yes
+The Cheesecake Factory,Spicy Tuna* - Serves 2-4,460,20,46,22,2,1490,37,,official,yes
+The Cheesecake Factory,Spicy Tuna (HI) - Serves 2-4,460,20,46,22,2,1490,37,,official,yes
+The Cheesecake Factory,Veggie Burger,1040,19,129,50,10,2920,37,high-fiber,official,yes
+The Cheesecake Factory,Chicken Shawarma,1890,59,163,106,12,5350,37,high-protein high-fiber,official,yes
+The Cheesecake Factory,Farm Fresh Eggs with Grilled Ham,440,44,2,29,0,1770,37,high-protein low-carb,official,yes
+The Cheesecake Factory,Spicy Tuna*,460,20,46,22,2,1490,37,,official,yes
+The Cheesecake Factory,Caesar Salad (Side),360,8,14,30,2,640,37,low-calorie low-carb,curated,no
+The Cheesecake Factory,Korean Fried Cauliflower,1150,11,113,71,7,2570,36,high-fiber,official,yes
+The Cheesecake Factory,Fried Zucchini,1000,21,58,76,4,2050,36,,official,yes
+The Cheesecake Factory,Blackened Fish Sandwich,1270,38,62,94,4,2900,36,high-protein,official,yes
+The Cheesecake Factory,Kids’ Grilled Cheese Sandwich,700,18,73,37,4,1960,36,,official,yes
+The Cheesecake Factory,Kids’ French Fries,300,3,45,11,3,870,36,low-calorie,official,yes
+The Cheesecake Factory,Tossed Green Salad with French Mustard Vinaigrette,630,3,13,62,3,640,36,low-carb,official,yes
+The Cheesecake Factory,Lunch Four Cheese Pasta,930,24,106,46,6,2760,36,high-fiber,official,yes
+The Cheesecake Factory,ParmesanTruffle Fries,940,8,85,62,6,2020,35,high-fiber,official,yes
+The Cheesecake Factory,Lemon-Garlic Shrimp,550,32,51,21,4,2320,35,high-protein glp1-friendly,official,yes
+The Cheesecake Factory,Buffalo Wings - Serves 2-4,1120,109,16,69,2,5020,34,high-protein low-carb,official,yes
+The Cheesecake Factory,Bowl of Clam Chowder,500,18,39,30,4,1580,34,,official,yes
+The Cheesecake Factory,Balsamic Vinaigrette,80,0,1,8,0,75,34,low-calorie low-carb,official,yes
+The Cheesecake Factory,Blue Cheese Dressing,60,1,1,5,0,110,34,low-calorie low-carb,official,yes
+The Cheesecake Factory,Shallot Vinaigrette,90,0,1,9,0,55,34,low-calorie low-carb,official,yes
+The Cheesecake Factory,Spicy Rigatoni Vodka,1080,22,86,71,9,2890,34,high-fiber,official,yes
+The Cheesecake Factory,Buffalo Chicken Strips - Serves 2-4,1090,76,87,48,7,4950,33,high-protein high-fiber,official,yes
+The Cheesecake Factory,Cup of Clam Chowder,310,11,24,19,2,990,33,low-calorie,official,yes
+The Cheesecake Factory,Grilled Asparagus,120,5,8,8,3,450,33,low-calorie low-carb,official,yes
+The Cheesecake Factory,Barbeque Ranch Dressing,80,0,3,7,0,130,31,low-calorie low-carb,official,yes
+The Cheesecake Factory,Sauteed Spinach,650,7,10,67,5,1100,31,high-fiber low-carb,official,yes
+The Cheesecake Factory,SkinnyLicious® Asian Chicken Salad,570,37,54,25,11,2810,31,high-protein high-fiber glp1-friendly,official,yes
+The Cheesecake Factory,Cold Brew Iced Coffee,5,0,0,0,0,15,30,low-calorie low-carb,official,yes
+The Cheesecake Factory,Ranch Dressing,70,0,1,7,0,100,29,low-calorie low-carb,official,yes
+The Cheesecake Factory,Pigs in a Blanket,730,18,66,44,1,2340,29,,official,yes
+The Cheesecake Factory,Thousand Island Dressing,70,0,2,7,0,110,28,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Pigs in a Blanket,420,12,24,31,1,1270,28,,official,yes
+The Cheesecake Factory,Buffalo Blasts ® - Serves 2-4,1670,78,129,93,10,7080,27,high-protein high-fiber,official,yes
+The Cheesecake Factory,Spicy Peanut Vinaigrette,60,1,4,4,0,180,27,low-calorie low-carb,official,yes
+The Cheesecake Factory,Ahi Poke (HI) - Serves 2,470,50,46,10,3,3030,24,high-protein glp1-friendly,official,yes
+The Cheesecake Factory,Cup of Mexican Chicken and Vegetable Soup,340,14,27,19,4,1530,24,low-calorie,official,yes
+The Cheesecake Factory,Bowl of Mexican Chicken and Vegetable Soup,680,29,54,39,7,3070,24,high-protein high-fiber,official,yes
+The Cheesecake Factory,Tossed Green Salad with SK Mustard Vinaigrette,280,6,28,16,4,1130,24,low-calorie,official,yes
+The Cheesecake Factory,Pickle Fries,520,3,18,47,1,1230,24,low-carb,official,yes
+The Cheesecake Factory,Sparkling Grapefruit Cooler,150,0,36,0,0,560,23,low-calorie,official,yes
+The Cheesecake Factory,Tossed Green Salad with SK Sesame Soy Dressing,300,8,39,13,5,1710,13,low-calorie high-fiber,official,yes
+The Cheesecake Factory,Chicken Pot Stickers - Serves 2-4,380,27,38,12,1,2550,11,high-protein low-calorie,official,yes
+The Cheesecake Factory,Chicken Pot Stickers,380,27,38,12,1,2550,11,high-protein low-calorie,official,yes
+The Cheesecake Factory,Kids’ Coca-Cola® Zero Sugar,0,0,0,0,0,5,10,low-calorie low-carb,official,yes
+The Cheesecake Factory,Ham,60,12,0,1.5,0,610,8,low-calorie low-carb,official,yes
+The Cheesecake Factory,Chinese Plum Dressing,60,0,6,4.5,0,260,7,low-calorie low-carb,official,yes
+The Cheesecake Factory,Ketchup,20,0,5,0,0,160,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,SkinnyLicious ® Mustard Vinaigrette,15,0,1,1,0,150,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,SkinnyLicious® Sesame Soy Dressing,20,0,3,0,0,250,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,Certified Organic Black and Herb Teas,0,0,0,0,0,10,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,"Freshly Brewed Black, Green or Tropical Iced Teas",0,0,0,0,0,10,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,Diet Coke®,0,0,0,0,0,20,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,Coca-Cola® Zero Sugar,0,0,0,0,0,15,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,Sprite Zero® (PR),0,0,0,0,0,15,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,Diet Dr. Pepper® (TX & OK),0,0,0,0,0,45,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,San Pellegrino Water,0,0,0,0,0,50,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Diet Coke®,0,0,0,0,0,10,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Sprite Zero® (PR),0,0,0,0,0,10,0,low-calorie low-carb,official,yes
+The Cheesecake Factory,Kids’ Diet Dr. Pepper® (TX & OK),0,0,0,0,0,25,0,low-calorie low-carb,official,yes
+Applebee's,Grilled Chicken Breast,390,44,20,14,4,1280,58,high-protein low-calorie low-carb glp1-friendly,curated,no
+Applebee's,Blackened Cajun Salmon,580,46,36,26,6,1740,51,high-protein high-fiber glp1-friendly,curated,no
+Applebee's,Oriental Chicken Salad (Full),790,38,66,40,7,1780,49,high-protein high-fiber,curated,no
+Applebee's,Classic Burger,770,42,52,40,3,1680,49,high-protein,curated,no
+Applebee's,Triple Chocolate Meltdown,810,8,92,46,3,280,49,,curated,no
+Applebee's,Cedar Grilled Lemon Chicken,570,52,32,24,6,2100,48,high-protein high-fiber glp1-friendly,curated,no
+Applebee's,Chicken Wonton Tacos,640,32,64,26,3,1640,48,high-protein,curated,no
+Applebee's,Riblet Platter,960,44,66,56,4,2580,41,high-protein,curated,no
+Applebee's,Quesadilla Burger,1090,54,56,72,4,2820,40,high-protein,curated,no
+Applebee's,Caesar Side Salad,230,7,10,18,2,440,40,low-calorie low-carb,curated,no
+Applebee's,"Classic Wings (Bone-In, Traditional)",740,52,2,58,0,2240,37,high-protein low-carb,curated,no
+Applebee's,Double Crunch Shrimp,720,30,64,38,3,2420,34,high-protein,curated,no
+Chili's Grill & Bar,6 oz Sirloin with Grilled Avocado,350,38,8,18,4,910,61,high-protein low-calorie low-carb glp1-friendly,curated,no
+Chili's Grill & Bar,Grilled Chicken Salad,430,38,22,20,5,1350,52,high-protein high-fiber glp1-friendly,curated,no
+Chili's Grill & Bar,Molten Chocolate Cake,1130,14,142,58,4,680,51,,curated,no
+Chili's Grill & Bar,Ancho Salmon,590,42,38,28,6,1860,47,high-protein high-fiber glp1-friendly,curated,no
+Chili's Grill & Bar,Oldtimer with Cheese,1050,48,58,68,3,2240,44,high-protein,curated,no
+Chili's Grill & Bar,Original Full Rack Ribs,1280,76,42,88,2,3020,44,high-protein,curated,no
+Chili's Grill & Bar,Cajun Chicken Pasta,1340,66,88,78,6,3560,42,high-protein high-fiber,curated,no
+Chili's Grill & Bar,Chicken Crispers (Original),1200,44,84,72,5,2870,41,high-protein high-fiber,curated,no
+Chili's Grill & Bar,Big Mouth Crispy Chicken Sandwich,1340,46,100,82,4,3280,39,high-protein,curated,no
+Chili's Grill & Bar,Skillet Queso (appetizer),680,22,48,44,4,2040,33,,curated,no
+Chili's Grill & Bar,Chicken Fajitas,360,40,16,14,4,2180,31,high-protein low-calorie low-carb glp1-friendly,curated,no
+Buffalo Wild Wings,Grilled Chicken Salad,520,42,18,32,4,1320,51,high-protein low-carb glp1-friendly,curated,no
+Buffalo Wild Wings,Chocolate Fudge Cake,900,10,110,48,3,580,50,,curated,no
+Buffalo Wild Wings,Classic Cheeseburger,840,46,48,52,3,1620,49,high-protein,curated,no
+Buffalo Wild Wings,Street Tacos (Chicken),520,28,44,24,4,1280,49,high-protein glp1-friendly,curated,no
+Buffalo Wild Wings,Grilled Chicken Buffalito,620,38,48,30,4,1680,48,high-protein,curated,no
+Buffalo Wild Wings,Garden Burger,740,24,68,42,8,1440,47,high-fiber,curated,no
+Buffalo Wild Wings,Cheese Curd Bacon Burger,1140,56,54,78,3,2240,45,high-protein,curated,no
+Buffalo Wild Wings,Nashville Hot Chicken Sandwich,910,40,62,54,3,2480,39,high-protein,curated,no
+Buffalo Wild Wings,Mozzarella Sticks,680,28,52,40,2,1820,39,high-protein,curated,no
+Buffalo Wild Wings,Traditional Wings - Medium (12 pc),780,66,2,54,0,2940,35,high-protein low-carb,curated,no
+Buffalo Wild Wings,Boneless Wings - Asian Zing (12 pc),960,48,72,52,2,3660,31,high-protein,curated,no
+Buffalo Wild Wings,Traditional Wings - Lemon Pepper (12 pc),840,66,4,60,0,3840,25,high-protein low-carb,curated,no
+IHOP,Grilled Tilapia,310,36,8,14,2,620,69,high-protein low-calorie low-carb,curated,no
+IHOP,Grilled Chicken & Veggie Salad,340,34,18,14,4,780,65,high-protein low-calorie low-carb glp1-friendly,curated,no
+IHOP,Fruit Bowl,60,1,14,0,2,10,64,low-calorie low-carb,curated,no
+IHOP,Simple & Fit 2-Egg Breakfast,390,24,34,16,4,920,54,low-calorie glp1-friendly,curated,no
+IHOP,"French Toast (Original, 3 slices)",540,14,72,22,1,780,52,,curated,no
+IHOP,Classic Steakburger,770,40,48,44,2,1380,51,high-protein,curated,no
+IHOP,Classic Omelette (Build Your Own - plain),360,28,4,26,0,780,49,high-protein low-calorie low-carb,curated,no
+IHOP,Mega Monster Cheeseburger,1320,72,50,92,3,2580,46,high-protein,curated,no
+IHOP,Chicken & Waffles,940,38,78,52,2,2020,45,high-protein,curated,no
+IHOP,Original Buttermilk Pancakes (3 stack),450,12,66,16,2,1080,44,,curated,no
+IHOP,Crispy Chicken Strips (4 pc),520,36,28,30,1,1480,44,high-protein,curated,no
+Denny's,Wild Alaska Salmon,470,40,22,24,4,780,64,high-protein glp1-friendly,curated,no
+Denny's,"Fit Slam (egg whites, turkey bacon, fruit)",390,28,44,12,4,1060,54,high-protein low-calorie glp1-friendly,curated,no
+Denny's,Chicken Deluxe Salad,420,38,20,22,4,1160,54,high-protein low-carb glp1-friendly,curated,no
+Denny's,Oreo Milkshake,780,14,106,34,1,540,54,,curated,no
+Denny's,Build Your Own Burger,730,36,44,44,2,1280,50,high-protein,curated,no
+Denny's,Fit Fare Veggie Skillet,340,22,28,16,6,1040,49,low-calorie high-fiber glp1-friendly,curated,no
+Denny's,Loaded Veggie Omelette,480,32,14,34,3,1100,47,high-protein low-carb glp1-friendly,curated,no
+Denny's,Grand Slam,770,34,66,42,2,1940,42,high-protein,curated,no
+Denny's,Moons Over My Hammy,780,46,48,44,2,2240,42,high-protein,curated,no
+Denny's,Buttermilk Pancakes (3 stack),470,11,70,16,2,1200,42,,curated,no
+Denny's,Country-Fried Steak & Eggs,1060,36,72,68,4,3420,31,high-protein,curated,no
+Red Lobster,Wood-Grilled Salmon,470,42,2,32,0,720,59,high-protein low-carb,curated,no
+Red Lobster,Garden Salad (Side),90,3,8,5,3,160,56,low-calorie low-carb,curated,no
+Red Lobster,"The Village Market, Red Lobster (per 100g)",357,7,83,0,0,12,55,low-calorie,openfoodfacts,no
+Red Lobster,"Live Maine Lobster (steamed, 1.25 lb)",350,46,0,16,0,1560,46,high-protein low-calorie low-carb,curated,no
+Red Lobster,Vanilla Bean Cheesecake,960,12,80,66,1,620,45,,curated,no
+Red Lobster,red lobster rolls (per 100g),437,6,59,19,10,1219,41,high-fiber,openfoodfacts,no
+Red Lobster,Cheddar Bay Biscuit (1),160,3,16,9,0,350,38,low-calorie low-carb,curated,no
+Red Lobster,Sailor's Platter (fried),1290,52,108,70,4,3880,37,high-protein,curated,no
+Red Lobster,Crunchy Popcorn Shrimp,560,20,46,34,2,1520,37,,curated,no
+Red Lobster,Rosemary garlic parmesan biscuit baking mix (per 100g),469,6,59,22,3,1219,37,,openfoodfacts,no
+Red Lobster,Bar Harbor Lobster Bake,690,56,52,26,5,3360,34,high-protein high-fiber,curated,no
+Red Lobster,Classic Caesar Salad (Side),260,5,10,22,2,540,34,low-calorie low-carb,curated,no
+Red Lobster,Broccoli (Side),45,3,7,1,3,280,34,low-calorie low-carb,curated,no
+Red Lobster,CHEDDAR BAY BISCUIT MIX (per 100g),444,7,59,19,4,1407,34,,openfoodfacts,no
+Red Lobster,Cheddar bay biscuit mix (per 100g),438,6,56,22,3,1312,32,,openfoodfacts,no
+Red Lobster,Garlic Shrimp Scampi,380,24,6,30,0,1800,18,low-calorie low-carb,curated,no
+Outback Steakhouse,6 oz Victoria's Filet Mignon,270,40,1,12,0,640,72,high-protein low-calorie low-carb,curated,no
+Outback Steakhouse,Perfectly Grilled Salmon,500,44,0,36,0,560,62,high-protein low-carb,curated,no
+Outback Steakhouse,Grilled Chicken on the Barbie,370,48,8,16,2,1180,61,high-protein low-calorie low-carb,curated,no
+Outback Steakhouse,12 oz Ribeye,620,56,2,44,0,840,60,high-protein low-carb,curated,no
+Outback Steakhouse,Steamed Broccoli (Side),60,4,8,2,4,240,57,low-calorie low-carb,curated,no
+Outback Steakhouse,Aussie Fries (Side),440,6,52,24,4,580,49,,curated,no
+Outback Steakhouse,Chocolate Thunder from Down Under,1550,16,168,92,4,860,48,,curated,no
+Outback Steakhouse,Baby Back Ribs (Full Rack),1190,72,48,78,2,2640,46,high-protein,curated,no
+Outback Steakhouse,Alice Springs Chicken,710,58,14,46,2,2080,45,high-protein low-carb,curated,no
+Outback Steakhouse,House Salad (Side),140,4,10,10,3,280,45,low-calorie low-carb,curated,no
+Outback Steakhouse,Bloomin' Onion,1950,18,160,134,8,3840,36,high-fiber,curated,no
+TGI Friday's,Grilled Chicken Breast,380,44,12,16,3,1120,61,high-protein low-calorie low-carb glp1-friendly,curated,no
+TGI Friday's,Grilled Chicken Caesar Salad,460,40,16,28,3,1280,50,high-protein low-carb glp1-friendly,curated,no
+TGI Friday's,Friday's Cheeseburger,810,44,46,50,2,1540,49,high-protein,curated,no
+TGI Friday's,Side House Salad,160,4,10,12,3,240,47,low-calorie low-carb,curated,no
+TGI Friday's,Vanilla Bean Cheesecake,870,10,74,60,1,520,45,,curated,no
+TGI Friday's,Sizzling Chicken & Shrimp,560,48,24,30,4,2260,39,high-protein glp1-friendly,curated,no
+TGI Friday's,Cajun Shrimp & Chicken Pasta,1200,52,92,68,5,3440,39,high-protein high-fiber,curated,no
+TGI Friday's,Loaded Potato Skins (appetizer),820,30,52,56,4,1960,39,high-protein,curated,no
+TGI Friday's,Jack Daniel's Chicken,750,46,48,38,3,2680,38,high-protein,curated,no
+TGI Friday's,Boneless Wings,680,38,42,38,2,2180,38,high-protein,curated,no
+TGI Friday's,Mozzarella Sticks (appetizer),760,30,56,46,2,2120,37,high-protein,curated,no
+Cracker Barrel,Grilled Sirloin Steak (8 oz),400,50,2,22,0,740,68,high-protein low-calorie low-carb,curated,no
+Cracker Barrel,Lemon Pepper Grilled Rainbow Trout,340,40,2,18,0,680,66,high-protein low-calorie low-carb,curated,no
+Cracker Barrel,Grilled Chicken Tenderloins,260,42,4,8,0,960,63,high-protein low-calorie low-carb,curated,no
+Cracker Barrel,Macaroni & Cheese Dinner Sharp Cheddar (per 100g),316,14,44,10,1,1,62,low-calorie,openfoodfacts,no
+Cracker Barrel,Pinto Beans (Side),180,10,30,2,10,680,53,low-calorie high-fiber,curated,no
+Cracker Barrel,Coca-Cola Chocolate Cake,820,8,104,42,3,640,50,,curated,no
+Cracker Barrel,Extra Sharp Yellow Cheddar Cheese Cuts (per 100g),424,21,0,36,0,606,46,low-carb,openfoodfacts,no
+Cracker Barrel,"Homestyle Chicken (fried, 2 pc)",720,44,36,42,2,1880,45,high-protein,curated,no
+Cracker Barrel,100% Parmesan (per 100g),400,33,0,30,0,1067,44,high-protein low-calorie low-carb,openfoodfacts,no
+Cracker Barrel,Cracker barrel sharp cheddar macaroni cheese single (per 100g),321,11,48,10,2,872,43,low-calorie,openfoodfacts,no
+Cracker Barrel,Extra Old Cheddar Natural Cheese (per 100g),400,23,0,37,0,700,42,low-calorie low-carb,openfoodfacts,no
+Cracker Barrel,Biscuit (1),160,3,20,8,1,380,40,low-calorie low-carb,curated,no
+Cracker Barrel,Sunrise Sampler Breakfast,840,38,52,52,3,2380,38,high-protein,curated,no
+Cracker Barrel,Loaded Hashbrown Casserole (Side),210,6,16,14,1,520,36,low-calorie low-carb,curated,no
+Cracker Barrel,Country Fried Steak,610,28,32,40,2,2080,31,high-protein,curated,no
+Cracker Barrel,Country Ham Breakfast,360,28,6,26,0,2480,2,high-protein low-calorie low-carb,curated,no
+Cracker Barrel,Turnip Greens (Side),50,3,6,2,3,480,0,low-calorie low-carb,curated,no

@@ -1,0 +1,51 @@
+rank,chain,slug,category,items_scored,avg_coach_score,best_item,best_item_score,avg_calories,avg_protein_g,pct_items_high_protein,verified_items
+1,Waba Grill,waba-grill,fast-casual,10,60,WaBa Salad with Chicken,71,478,28,70,0
+2,Starbucks,starbucks,cafe,12,58,Grande Caffe Latte (Nonfat),72,214,11,0,0
+3,McDonald's,mcdonalds,fast-food,12,54,Apple Slices,70,370,19,42,0
+4,Subway,subway,fast-casual,10,54,"6"" Oven Roasted Chicken Sub",63,385,20,10,0
+5,CAVA,cava,fast-casual,10,53,Grilled Chicken Greens & Grains Bowl,64,459,23,50,0
+6,Chick-fil-A,chick-fil-a,fast-food,12,53,Grilled Nuggets (12 ct),72,402,29,75,0
+7,IHOP,ihop,casual-dining,11,53,Grilled Tilapia,69,545,30,64,0
+8,Outback Steakhouse,outback-steakhouse,casual-dining,11,53,6 oz Victoria's Filet Mignon,72,709,33,55,0
+9,Carl's Jr,carls-jr,fast-food,11,52,Side Salad (no dressing),69,519,24,55,0
+10,Wendy's,wendys,fast-food,12,52,Grilled Chicken Sandwich,63,480,28,58,0
+11,Whataburger,whataburger,fast-food,11,52,Garden Salad with Grilled Chicken,66,477,25,64,0
+12,Burger King,burger-king,fast-food,12,51,Garden Side Salad,65,465,21,42,0
+13,In-N-Out Burger,in-n-out,fast-food,11,50,French Fries,54,532,21,27,0
+14,Taco Bell,taco-bell,fast-food,10,50,Crunchy Taco,52,424,16,20,0
+15,Blaze Pizza,blaze-pizza,fast-casual,10,49,S'more Dough,54,645,28,60,0
+16,Dairy Queen,dairy-queen,fast-food,11,49,Small Vanilla Cone,57,506,21,36,0
+17,Jack in the Box,jack-in-the-box,fast-food,12,49,Grilled Chicken Salad,61,466,22,33,0
+18,MOD Pizza,mod-pizza,fast-casual,10,49,Lucy Sunshine Pizza (11-inch),52,559,21,40,0
+19,Noodles & Company,noodles-and-company,fast-casual,11,49,Zucchini Pesto with Grilled Chicken (Regular),59,543,24,55,0
+20,Qdoba Mexican Eats,qdoba,fast-casual,11,49,Grilled Chicken Protein Bowl (no rice),62,571,31,64,0
+21,Zaxby's,zaxbys,fast-food,10,49,Grilled House Zalad,62,449,23,60,0
+22,Del Taco,del-taco,fast-food,11,48,Grilled Chicken Taco (2 pc),55,369,14,9,0
+23,Denny's,dennys,casual-dining,11,48,Wild Alaska Salmon,64,608,31,73,0
+24,Jersey Mike's,jersey-mikes,fast-casual,10,48,"#7 Turkey & Provolone (Regular, on wheat)",52,539,30,80,0
+25,Sonic Drive-In,sonic,fast-food,11,48,Grilled Chicken Sandwich,55,480,18,36,0
+26,Chipotle Mexican Grill,chipotle,fast-casual,79,47,Supergreens Salad Mix,100,246,8,11,67
+27,Firehouse Subs,firehouse-subs,fast-casual,11,47,Side Salad,63,480,23,55,0
+28,Raising Cane's,raising-canes,fast-food,10,47,Crinkle-Cut Fries (Regular),54,570,22,50,0
+29,The Cheesecake Factory,cheesecake-factory,casual-dining,567,47,Fresh Mushrooms,100,752,25,41,561
+30,Panda Express,panda-express,fast-food,10,46,Grilled Teriyaki Chicken,71,324,16,20,0
+31,Shake Shack,shake-shack,fast-food,10,46,Crinkle Cut Fries,53,561,20,40,0
+32,White Castle,white-castle,fast-food,10,46,Impossible Slider,55,297,14,10,0
+33,Applebee's,applebees,casual-dining,12,45,Grilled Chicken Breast,58,691,37,83,0
+34,Checkers/Rally's,checkers,fast-food,10,45,Banana Milkshake (Regular),54,520,20,20,0
+35,Culver's,culvers,fast-food,222,45,Steamed Broccoli,91,399,12,16,217
+36,Chili's Grill & Bar,chilis,casual-dining,11,44,6 oz Sirloin with Grilled Avocado,61,886,43,82,0
+37,TGI Friday's,tgi-fridays,casual-dining,11,44,Grilled Chicken Breast,61,677,35,82,0
+38,Cracker Barrel,cracker-barrel,casual-dining,17,43,Grilled Sirloin Steak (8 oz),68,401,24,47,0
+39,Jason's Deli,jasons-deli,fast-casual,10,43,Fresh Fruit Cup,61,466,26,70,0
+40,KFC,kfc,fast-food,12,43,Grilled Chicken Breast,71,329,18,50,0
+41,Panera Bread,panera-bread,fast-casual,324,43,Premium OJ 11.5 fl oz,100,291,8,11,315
+42,Arby's,arbys,fast-food,203,42,Honest Kids® Apple Juice Drink,76,353,13,18,198
+43,Buffalo Wild Wings,buffalo-wild-wings,casual-dining,12,42,Grilled Chicken Salad,51,788,41,83,0
+44,Olive Garden,olive-garden,casual-dining,10,42,Herb-Grilled Salmon,68,636,38,60,0
+45,Sweetgreen,sweetgreen,fast-casual,51,42,Kale Caesar (with chicken),64,713,22,49,46
+46,Five Guys,five-guys,fast-food,46,40,Eggs (2),64,357,11,13,35
+47,Red Lobster,red-lobster,casual-dining,16,40,Wood-Grilled Salmon,59,462,19,25,0
+48,Jimmy John's,jimmy-johns,fast-casual,11,39,#4 Turkey Tom (Regular),48,489,21,45,0
+49,Popeyes Louisiana Kitchen,popeyes,fast-food,84,36,Orange Juice,54,380,16,35,79
+50,Wingstop,wingstop,fast-food,10,36,Large Fries,52,476,28,60,0

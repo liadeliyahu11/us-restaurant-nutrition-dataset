@@ -1,0 +1,162 @@
+{
+  "title": "US Restaurant Chains Nutrition & Coach Score",
+  "id": "YOUR_KAGGLE_USERNAME/us-restaurant-chains-nutrition-coach-score",
+  "subtitle": "Macros, sodium, and 0-100 Coach Scores for 2,042 items across 50 US chains.",
+  "description": "Open, reproducible nutrition dataset of 2,042 menu items across 50 major US restaurant chains, published by Snackly (https://caloaiapp.com/coach-score-index) under CC BY 4.0.\n\nEach dish includes calories, protein (g), carbohydrates (g), fat (g), fiber (g), sodium (mg), dietary tags (low-calorie, high-protein, low-carb, high-fiber, glp1-friendly), per-row provenance (source and verified status), and a deterministic 0-100 Coach Score measuring nutrient density per calorie.\n\nProvenance transparency: 1,518 of the 2,042 items (71.4%) come directly from official published chain nutrition guides across 8 complete-menu chains (The Cheesecake Factory, Panera Bread, Culver's, Popeyes Louisiana Kitchen, Chipotle Mexican Grill, Sweetgreen, and Five Guys). The remaining 530 items are curated core-menu samples (514) and Open Food Facts supplements (10) covering 43 additional US chains. Because complete menus include desserts, sauces, and dressings omitted from core samples, complete-menu chains average a 42.9 Coach Score versus 48.0 for sampled chains; filter verified == 'yes' for strictly official published records.\n\nCanonical source & live explorer: https://caloaiapp.com/coach-score-index\n\nDisclaimer: General nutrition information compiled from published guides and curated references, not medical advice.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "nutrition",
+    "food",
+    "restaurants",
+    "fast food",
+    "health",
+    "calories",
+    "tabular",
+    "data visualization"
+  ],
+  "collaborators": [],
+  "data": [],
+  "resources": [
+    {
+      "path": "coach-score-index.csv",
+      "description": "Per-chain summary table for 50 major US restaurant chains ranked by average Coach Score, including item count, official verified item count, average calories, average protein, high-protein share, and highest-scoring item.",
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "description": "1-50 chain rank ordered by avg_coach_score descending, then chain name ascending",
+            "type": "integer"
+          },
+          {
+            "name": "chain",
+            "description": "Official US restaurant chain name",
+            "type": "string"
+          },
+          {
+            "name": "slug",
+            "description": "URL slug on caloaiapp.com/restaurants/<slug>",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "description": "Chain segment: fast-food, fast-casual, casual-dining, or cafe",
+            "type": "string"
+          },
+          {
+            "name": "items_scored",
+            "description": "Total number of scored menu items for this chain",
+            "type": "integer"
+          },
+          {
+            "name": "avg_coach_score",
+            "description": "Mean 0-100 Coach Score across all scored items for this chain",
+            "type": "integer"
+          },
+          {
+            "name": "best_item",
+            "description": "Name of the highest-scoring menu item for this chain",
+            "type": "string"
+          },
+          {
+            "name": "best_item_score",
+            "description": "Coach Score (0-100) of best_item",
+            "type": "integer"
+          },
+          {
+            "name": "avg_calories",
+            "description": "Mean calories (kcal) across scored items for this chain",
+            "type": "integer"
+          },
+          {
+            "name": "avg_protein_g",
+            "description": "Mean protein (grams) across scored items for this chain",
+            "type": "integer"
+          },
+          {
+            "name": "pct_items_high_protein",
+            "description": "Percentage (0-100) of scored items with >=25g protein",
+            "type": "integer"
+          },
+          {
+            "name": "verified_items",
+            "description": "Count of items sourced directly from official published chain nutrition guides",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "path": "coach-score-items.csv",
+      "description": "All 2,042 scored menu items across 50 US restaurant chains with full macronutrients, fiber, sodium, 0-100 Coach Score, dietary tags, and per-row source provenance.",
+      "schema": {
+        "fields": [
+          {
+            "name": "chain",
+            "description": "Restaurant chain name (joins with coach-score-index.csv on chain)",
+            "type": "string"
+          },
+          {
+            "name": "item",
+            "description": "Menu item name",
+            "type": "string"
+          },
+          {
+            "name": "calories",
+            "description": "Total calories (kcal)",
+            "type": "number"
+          },
+          {
+            "name": "protein_g",
+            "description": "Protein in grams",
+            "type": "number"
+          },
+          {
+            "name": "carbs_g",
+            "description": "Total carbohydrates in grams",
+            "type": "number"
+          },
+          {
+            "name": "fat_g",
+            "description": "Total fat in grams",
+            "type": "number"
+          },
+          {
+            "name": "fiber_g",
+            "description": "Dietary fiber in grams",
+            "type": "number"
+          },
+          {
+            "name": "sodium_mg",
+            "description": "Sodium in milligrams",
+            "type": "number"
+          },
+          {
+            "name": "coach_score",
+            "description": "Deterministic 0-100 nutrient-density Coach Score",
+            "type": "integer"
+          },
+          {
+            "name": "tags",
+            "description": "Space-separated dietary tags: low-calorie, high-protein, low-carb, high-fiber, glp1-friendly",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "description": "Provenance source: official, curated, or openfoodfacts",
+            "type": "string"
+          },
+          {
+            "name": "verified",
+            "description": "yes if from an official published chain nutrition guide, otherwise no",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
