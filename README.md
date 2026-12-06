@@ -172,7 +172,7 @@ If you use this dataset in an article, notebook, app, or research paper, please 
 **BibTeX:**
 ```bibtex
 @dataset{snackly_coach_score_index_2026,
-  author       = {Eliyahu, Liad and {Snackly}},
+  author       = {Liad and {Snackly}},
   title        = {The Coach Score Index: Nutritional Quality Scores for 2,059 Menu Items Across 50 US Restaurant Chains},
   year         = {2026},
   publisher    = {Snackly},
